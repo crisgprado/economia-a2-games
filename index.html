@@ -91,6 +91,22 @@
     padding:26px;text-align:center;color:var(--muted);font-size:1.02rem}
   .carregando{text-align:center;color:var(--muted);padding:34px 0;font-size:1.05rem}
 
+
+  /* Banner canal Economia A2 */
+  .banner-canal{margin-top:34px;text-align:center;
+    background:linear-gradient(135deg,rgba(255,212,0,.16),rgba(0,170,255,.14));
+    border:1px solid rgba(255,212,0,.45);border-radius:20px;padding:26px 22px;
+    box-shadow:0 12px 34px rgba(0,0,0,.4),0 0 24px rgba(255,212,0,.12)}
+  .banner-canal h2{font-size:clamp(1.3rem,3.6vw,1.8rem)}
+  .banner-canal h2 .destaque{color:var(--amarelo);text-shadow:0 0 16px rgba(255,212,0,.45)}
+  .banner-canal p{color:var(--muted);max-width:620px;margin:8px auto 0;line-height:1.55}
+  .banner-canal .canais{margin-top:18px}
+
+  /* Periféricos */
+  .capa .sem-imagem{width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+    font-size:4.2rem;background:radial-gradient(320px 160px at 50% 40%,rgba(0,170,255,.22),transparent 70%)}
+  .aviso-afiliado{color:var(--muted);font-size:.88rem;margin-top:16px;text-align:center}
+
   /* Chamada canais */
   .chamada{margin-top:52px;text-align:center;background:linear-gradient(135deg,rgba(0,170,255,.14),rgba(255,212,0,.1));
     border:1px solid var(--borda);border-radius:20px;padding:32px 22px}
@@ -121,6 +137,16 @@
     </div>
   </header>
 
+
+  <div class="banner-canal">
+    <h2>Quer ofertas de <span class="destaque">tudo</span>, não só games? 🛒</h2>
+    <p>Entre no canal <strong>Economia A2</strong> e receba as melhores promoções do Mercado Livre, Shopee e Amazon direto no celular.</p>
+    <div class="canais">
+      <a class="btn-canal btn-telegram" href="https://t.me/economiaA2" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn-canal btn-whatsapp" href="https://whatsapp.com/channel/0029Vb7IcRlI1rcbV3vScT2n" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+
   <section id="secao-gratis">
     <div class="secao-titulo"><h2><span class="icone">🎁</span>Grátis agora</h2></div>
     <p class="secao-sub">Jogos gratuitos da Epic Games Store. Resgate antes que acabe e fique na sua biblioteca para sempre!</p>
@@ -140,6 +166,14 @@
       <button class="filtro" data-preco="50">Até R$ 50</button>
     </div>
     <div id="ofertas" class="grid"><p class="carregando">Carregando ofertas…</p></div>
+  </section>
+
+
+  <section id="secao-perifericos" hidden>
+    <div class="secao-titulo"><h2><span class="icone">🎧</span>Periféricos e acessórios em oferta</h2></div>
+    <p class="secao-sub">Controle, headset, teclado e mais para completar seu setup pagando menos.</p>
+    <div id="perifericos" class="grid"></div>
+    <p class="aviso-afiliado">Links de afiliado: comprando por aqui você apoia o Economia A2 sem pagar nada a mais.</p>
   </section>
 
   <div class="chamada">
@@ -307,6 +341,50 @@ fetch("data.json", { cache: "no-cache" })
     document.getElementById("ofertas").innerHTML = msg;
     document.getElementById("atualizado").textContent = "";
   });
+
+function emojiProduto(titulo) {
+  var t = String(titulo || "").toLowerCase();
+  if (t.indexOf("headset") >= 0 || t.indexOf("fone") >= 0) return "🎧";
+  if (t.indexOf("teclado") >= 0) return "⌨️";
+  if (t.indexOf("mouse") >= 0) return "🖱️";
+  if (t.indexOf("cadeira") >= 0) return "🪑";
+  if (t.indexOf("gift") >= 0 || t.indexOf("cartão") >= 0 || t.indexOf("cartao") >= 0) return "💳";
+  if (t.indexOf("monitor") >= 0) return "🖥️";
+  if (t.indexOf("controle") >= 0 || t.indexOf("joystick") >= 0) return "🎮";
+  return "🛒";
+}
+
+function cardProduto(produto) {
+  var capa = produto.imagem
+    ? '<img src="' + escapar(produto.imagem) + '" alt="' + escapar(produto.titulo) + '" loading="lazy">'
+    : '<div class="sem-imagem" aria-hidden="true">' + emojiProduto(produto.titulo) + "</div>";
+  var precos = "";
+  if (produto.preco_antigo) precos += '<span class="preco-antigo">' + escapar(produto.preco_antigo) + "</span>";
+  if (produto.preco) precos += '<span class="preco-atual">' + escapar(produto.preco) + "</span>";
+  return '<article class="card">' +
+    '<div class="capa">' + capa + "</div>" +
+    '<div class="corpo">' +
+      '<span class="loja">' + escapar(produto.loja) + "</span>" +
+      '<h3 class="titulo">' + escapar(produto.titulo) + "</h3>" +
+      '<div class="precos">' + precos + "</div>" +
+      '<a class="btn-oferta" href="' + escapar(produto.link || "#") +
+        '" target="_blank" rel="nofollow sponsored noopener">Ver oferta</a>' +
+    "</div></article>";
+}
+
+fetch("produtos.json", { cache: "no-cache" })
+  .then(function (resp) {
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    return resp.json();
+  })
+  .then(function (dados) {
+    var produtos = (dados && dados.produtos) || [];
+    if (!produtos.length) return;
+    document.getElementById("perifericos").innerHTML =
+      produtos.map(cardProduto).join("");
+    document.getElementById("secao-perifericos").hidden = false;
+  })
+  .catch(function () { /* sem produtos: a seção continua escondida */ });
 </script>
 </body>
 </html>
