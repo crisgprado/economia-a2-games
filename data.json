@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T10:21:55-03:00",
+  "atualizado_em": "2026-12-13T11:18:47-03:00",
   "gratis_epic": [
     {
       "titulo": "Skull and Bones Deluxe Edition",
@@ -27,13 +27,13 @@
   ],
   "ofertas": [
     {
-      "titulo": "Dying Light 2: Reloaded Edition",
+      "titulo": "Spyro™ Reignited Trilogy",
       "loja": "Steam",
-      "preco_atual": 24.9,
-      "preco_antigo": 249.0,
+      "preco_atual": 21.99,
+      "preco_antigo": 219.9,
       "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg?t=1738590788",
-      "link": "https://store.steampowered.com/app/129576"
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
+      "link": "https://store.steampowered.com/app/996580"
     },
     {
       "titulo": "ASTRONEER",
@@ -45,13 +45,13 @@
       "link": "https://store.steampowered.com/app/361420"
     },
     {
-      "titulo": "Spyro™ Reignited Trilogy",
+      "titulo": "Dying Light 2: Reloaded Edition",
       "loja": "Steam",
-      "preco_atual": 21.99,
-      "preco_antigo": 219.9,
+      "preco_atual": 24.9,
+      "preco_antigo": 249.0,
       "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
-      "link": "https://store.steampowered.com/app/996580"
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg?t=1738590788",
+      "link": "https://store.steampowered.com/app/129576"
     },
     {
       "titulo": "Assassin's Creed Valhalla",
