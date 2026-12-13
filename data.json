@@ -1,0 +1,121 @@
+{
+  "atualizado_em": "2026-12-13T10:21:55-03:00",
+  "gratis_epic": [
+    {
+      "titulo": "Skull and Bones Deluxe Edition",
+      "loja": "Epic Games",
+      "status": "gratis_agora",
+      "preco_atual": 0.0,
+      "preco_antigo": null,
+      "desconto_pct": 100,
+      "imagem": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "link": "https://store.epicgames.com/pt-BR/p/skull-and-bones--deluxe-edition",
+      "fim": "2026-12-17T16:00:00.000Z"
+    },
+    {
+      "titulo": "Mystery Game 2 - Holiday Sale 2026",
+      "loja": "Epic Games",
+      "status": "em_breve",
+      "preco_atual": 0.0,
+      "preco_antigo": null,
+      "desconto_pct": 100,
+      "imagem": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "link": "https://store.epicgames.com/pt-BR/free-games",
+      "inicio": "2026-12-17T16:00:00.000Z",
+      "fim": "2026-12-18T16:00:00.000Z"
+    }
+  ],
+  "ofertas": [
+    {
+      "titulo": "Dying Light 2: Reloaded Edition",
+      "loja": "Steam",
+      "preco_atual": 24.9,
+      "preco_antigo": 249.0,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg?t=1738590788",
+      "link": "https://store.steampowered.com/app/129576"
+    },
+    {
+      "titulo": "ASTRONEER",
+      "loja": "Steam",
+      "preco_atual": 8.89,
+      "preco_antigo": 88.99,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg?t=1796940557",
+      "link": "https://store.steampowered.com/app/361420"
+    },
+    {
+      "titulo": "Spyro™ Reignited Trilogy",
+      "loja": "Steam",
+      "preco_atual": 21.99,
+      "preco_antigo": 219.9,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
+      "link": "https://store.steampowered.com/app/996580"
+    },
+    {
+      "titulo": "Assassin's Creed Valhalla",
+      "loja": "Steam",
+      "preco_atual": 19.99,
+      "preco_antigo": 199.99,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg?t=1795528347",
+      "link": "https://store.steampowered.com/app/2208920"
+    },
+    {
+      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
+      "loja": "Steam",
+      "preco_atual": 29.0,
+      "preco_antigo": 290.0,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/a50922cbeeb56493c347345af498adc585064317/capsule_616x353.jpg?t=1738590604",
+      "link": "https://store.steampowered.com/app/1150220"
+    },
+    {
+      "titulo": "Grand Theft Auto V Enhanced",
+      "loja": "Steam",
+      "preco_atual": 74.95,
+      "preco_antigo": 149.9,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "link": "https://store.steampowered.com/app/3240220"
+    },
+    {
+      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "loja": "Steam",
+      "preco_atual": 128.95,
+      "preco_antigo": 257.9,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
+      "link": "https://store.steampowered.com/app/1888160"
+    },
+    {
+      "titulo": "Resident Evil Requiem",
+      "loja": "Steam",
+      "preco_atual": 170.43,
+      "preco_antigo": 299.0,
+      "desconto_pct": 43,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
+      "link": "https://store.steampowered.com/app/3764200"
+    },
+    {
+      "titulo": "Project Zomboid",
+      "loja": "Steam",
+      "preco_atual": 50.39,
+      "preco_antigo": 83.99,
+      "desconto_pct": 40,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_616x353.jpg?t=1794338497",
+      "link": "https://store.steampowered.com/app/108600"
+    },
+    {
+      "titulo": "Hollow Knight: Silksong",
+      "loja": "Steam",
+      "preco_atual": 44.99,
+      "preco_antigo": 59.99,
+      "desconto_pct": 25,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238",
+      "link": "https://store.steampowered.com/app/1030300"
+    }
+  ],
+  "erros": []
+}
