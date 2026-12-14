@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T11:19:40-03:00",
+  "atualizado_em": "2026-12-14T04:20:48-03:00",
   "gratis_epic": [
     {
       "titulo": "Skull and Bones Deluxe Edition",
@@ -27,15 +27,6 @@
   ],
   "ofertas": [
     {
-      "titulo": "Spyro™ Reignited Trilogy",
-      "loja": "Steam",
-      "preco_atual": 21.99,
-      "preco_antigo": 219.9,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
-      "link": "https://store.steampowered.com/app/996580"
-    },
-    {
       "titulo": "ASTRONEER",
       "loja": "Steam",
       "preco_atual": 8.89,
@@ -43,6 +34,15 @@
       "desconto_pct": 90,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg?t=1796940557",
       "link": "https://store.steampowered.com/app/361420"
+    },
+    {
+      "titulo": "Spyro™ Reignited Trilogy",
+      "loja": "Steam",
+      "preco_atual": 21.99,
+      "preco_antigo": 219.9,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
+      "link": "https://store.steampowered.com/app/996580"
     },
     {
       "titulo": "Dying Light 2: Reloaded Edition",
@@ -63,15 +63,6 @@
       "link": "https://store.steampowered.com/app/2208920"
     },
     {
-      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
-      "loja": "Steam",
-      "preco_atual": 29.0,
-      "preco_antigo": 290.0,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/a50922cbeeb56493c347345af498adc585064317/capsule_616x353.jpg?t=1738590604",
-      "link": "https://store.steampowered.com/app/1150220"
-    },
-    {
       "titulo": "Grand Theft Auto V Enhanced",
       "loja": "Steam",
       "preco_atual": 74.95,
@@ -88,6 +79,15 @@
       "desconto_pct": 50,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
       "link": "https://store.steampowered.com/app/1888160"
+    },
+    {
+      "titulo": "Hollow Knight",
+      "loja": "Steam",
+      "preco_atual": 23.49,
+      "preco_antigo": 46.99,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/f30cc19e25cce7e46cd7dfe89f3ee7852e634232/capsule_616x353.jpg?t=1776125684",
+      "link": "https://store.steampowered.com/app/367520"
     },
     {
       "titulo": "Resident Evil Requiem",
