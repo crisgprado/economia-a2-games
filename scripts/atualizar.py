@@ -10,8 +10,10 @@ mantida e o erro é registrado em "erros" no JSON. Se TODAS as fontes
 falharem, o script sai com código != 0 SEM sobrescrever um data.json bom.
 """
 
+import html
 import json
 import os
+import re
 import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -187,10 +189,85 @@ def buscar_ofertas_steam():
     return ofertas
 
 
+TELEGRAM_URL = "https://t.me/s/economiaA2"
+LOJAS = {"melila.me": "Mercado Livre", "meli.la": "Mercado Livre",
+         "sshopee.me": "Shopee", "s.shopee.com.br": "Shopee",
+         "amzzn.me": "Amazon", "amzn.to": "Amazon"}
+
+
+def _preco(texto):
+    m = re.search(r"R\$\s*([0-9.]+,[0-9]{2}|[0-9]+)", texto)
+    if not m:
+        return None
+    return float(m.group(1).replace(".", "").replace(",", "."))
+
+
+def buscar_ofertas_canal():
+    """Lê as ofertas recentes do canal público do Telegram."""
+    req = urllib.request.Request(TELEGRAM_URL, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                      "AppleWebKit/537.36 Chrome/120 Safari/537.36"})
+    pagina = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+    blocos = re.split(r'tgme_widget_message_wrap', pagina)[1:]
+    ofertas = []
+    for bloco in blocos:
+        links = re.findall(r'href="(https://[^"]+)"', bloco)
+        link = next((l for l in links if any(d in l for d in LOJAS)), None)
+        if not link:
+            continue
+        m_texto = re.search(
+            r'tgme_widget_message_text[^>]*>(.*?)</div>', bloco, re.S)
+        bruto = m_texto.group(1) if m_texto else bloco
+        bruto = re.sub(r"<br\s*/?>", "\n", bruto)
+        texto = re.sub(r"<[^>]+>", " ", bruto)
+        texto = html.unescape(re.sub(r"[ \t]+", " ", texto))
+        if "Este grupo usa" in texto:
+            continue
+        def _valor(p):
+            return float(p.replace(".", "").replace(",", "."))
+        precos = [_valor(p) for p in
+                  re.findall(r"R\$\s*([0-9.]+,[0-9]{2})", texto)]
+        if not precos:
+            continue
+        m_por = re.search(r"[Pp]or:?\s*R\$\s*([0-9.]+(?:,[0-9]{2})?)", texto)
+        m_de = re.search(r"[Dd]e:?\s*R\$\s*([0-9.]+(?:,[0-9]{2})?)", texto)
+        preco_atual = _valor(m_por.group(1)) if m_por else min(precos)
+        preco_antigo = _valor(m_de.group(1)) if m_de else (
+            max(precos) if len(precos) > 1 and max(precos) > preco_atual else None)
+        linhas = [l.strip(" .>🚨🔥🛍️📣👷⚡🤩") for l in texto.split("\n")]
+        linhas = [l for l in linhas if len(l) > 12 and "R$" not in l
+                  and "proafiliados" not in l.lower()
+                  and "oferta relâmpago" not in l.lower()
+                  and "super descontos" not in l.lower()
+                  and "atenção" not in l.lower()
+                  and "sujeitas a alterações" not in l.lower()
+                  and "http" not in l.lower()
+                  and "compre aqui" not in l.lower()]
+        titulo = max(linhas, key=len)[:120] if linhas else "Oferta do canal"
+        loja = next(v for d, v in LOJAS.items() if d in link)
+        ofertas.append({
+            "titulo": titulo or "Oferta do canal",
+            "loja": loja,
+            "preco_atual": preco_atual,
+            "preco_antigo": preco_antigo if preco_antigo and preco_antigo > preco_atual else None,
+            "link": link,
+        })
+    # Mais recentes primeiro, sem duplicar link
+    vistos, unicas = set(), []
+    for oferta in reversed(ofertas):
+        if oferta["link"] in vistos:
+            continue
+        vistos.add(oferta["link"])
+        unicas.append(oferta)
+    return unicas[:24]
+
+
 def main():
     erros = []
     gratis_epic = []
     ofertas = []
+    ofertas_canal = []
+    cupons = []
     sucesso = 0
 
     try:
@@ -209,6 +286,13 @@ def main():
         erros.append(f"Steam: {exc}")
         print(f"ERRO Steam: {exc}", file=sys.stderr)
 
+    try:
+        ofertas_canal = buscar_ofertas_canal()
+        print(f"Telegram: {len(ofertas_canal)} oferta(s) do canal.")
+    except Exception as exc:  # noqa: BLE001
+        erros.append(f"Telegram: {exc}")
+        print(f"ERRO Telegram: {exc}", file=sys.stderr)
+
     if sucesso == 0:
         print("Todas as fontes falharam; data.json NÃO foi sobrescrito.",
               file=sys.stderr)
@@ -225,6 +309,17 @@ def main():
             if not ofertas and antigo.get("ofertas"):
                 ofertas = antigo["ofertas"]
                 print("Steam falhou: mantidas ofertas anteriores.")
+            if not ofertas_canal and antigo.get("ofertas_canal"):
+                ofertas_canal = antigo["ofertas_canal"]
+                print("Telegram falhou: mantidas ofertas do canal anteriores.")
+            cupons = antigo.get("cupons") or []
+        except (OSError, ValueError):
+            pass
+
+    if not cupons and os.path.exists(DATA_JSON):
+        try:
+            with open(DATA_JSON, encoding="utf-8") as fh:
+                cupons = json.load(fh).get("cupons") or []
         except (OSError, ValueError):
             pass
 
@@ -232,6 +327,8 @@ def main():
         "atualizado_em": datetime.now(FUSO_BR).isoformat(timespec="seconds"),
         "gratis_epic": gratis_epic,
         "ofertas": ofertas,
+        "ofertas_canal": ofertas_canal,
+        "cupons": cupons,
         "erros": erros,
     }
 

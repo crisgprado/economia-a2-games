@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T04:20:48-03:00",
+  "atualizado_em": "2026-12-14T09:52:11-03:00",
   "gratis_epic": [
     {
       "titulo": "Skull and Bones Deluxe Edition",
@@ -36,15 +36,6 @@
       "link": "https://store.steampowered.com/app/361420"
     },
     {
-      "titulo": "Spyro™ Reignited Trilogy",
-      "loja": "Steam",
-      "preco_atual": 21.99,
-      "preco_antigo": 219.9,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
-      "link": "https://store.steampowered.com/app/996580"
-    },
-    {
       "titulo": "Dying Light 2: Reloaded Edition",
       "loja": "Steam",
       "preco_atual": 24.9,
@@ -52,6 +43,15 @@
       "desconto_pct": 90,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg?t=1738590788",
       "link": "https://store.steampowered.com/app/129576"
+    },
+    {
+      "titulo": "Spyro™ Reignited Trilogy",
+      "loja": "Steam",
+      "preco_atual": 21.99,
+      "preco_antigo": 219.9,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
+      "link": "https://store.steampowered.com/app/996580"
     },
     {
       "titulo": "Assassin's Creed Valhalla",
@@ -63,6 +63,15 @@
       "link": "https://store.steampowered.com/app/2208920"
     },
     {
+      "titulo": "Red Dead Redemption",
+      "loja": "Steam",
+      "preco_atual": 99.8,
+      "preco_antigo": 249.5,
+      "desconto_pct": 60,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg?t=1781132266",
+      "link": "https://store.steampowered.com/app/2668510"
+    },
+    {
       "titulo": "Grand Theft Auto V Enhanced",
       "loja": "Steam",
       "preco_atual": 74.95,
@@ -70,15 +79,6 @@
       "desconto_pct": 50,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
       "link": "https://store.steampowered.com/app/3240220"
-    },
-    {
-      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
-      "loja": "Steam",
-      "preco_atual": 128.95,
-      "preco_antigo": 257.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
-      "link": "https://store.steampowered.com/app/1888160"
     },
     {
       "titulo": "Hollow Knight",
@@ -115,6 +115,109 @@
       "desconto_pct": 25,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/0af0738a69eb4d07967944805033efc5b38f8595/capsule_616x353.jpg?t=1797001238",
       "link": "https://store.steampowered.com/app/1030300"
+    }
+  ],
+  "ofertas_canal": [
+    {
+      "titulo": "Fonte ASRock Pro 650W 80 Plus Bronze ATX 3.1 PFC Ativo Preto PRO-650B",
+      "loja": "Shopee",
+      "preco_atual": 365.75,
+      "preco_antigo": null,
+      "link": "https://sshopee.me/0KzO51l9wnnn"
+    },
+    {
+      "titulo": "Ferro de Passar a Vapor Oster Aeroceramic, 127V",
+      "loja": "Amazon",
+      "preco_atual": 80.8,
+      "preco_antigo": 164.9,
+      "link": "https://amzzn.me/J9n0zol9wnnn"
+    },
+    {
+      "titulo": "Árvore De Natal Pinheiro Neve 1,80m 360 Galhos Pom Pom Verde Com Pontas Nevada  Grande Pinheiro Toque De Neve Cheia Luxo",
+      "loja": "Mercado Livre",
+      "preco_atual": 699.9,
+      "preco_antigo": null,
+      "link": "https://melila.me/Ws3HRtl9wnnn"
+    },
+    {
+      "titulo": "KIT 2 CALÇAS JOGGER TACTEL COM ELASTANO MASCULINA CASUAL #anúncio",
+      "loja": "Mercado Livre",
+      "preco_atual": 69.88,
+      "preco_antigo": null,
+      "link": "https://melila.me/qBvhAcl9wnnn"
+    },
+    {
+      "titulo": "Natura Una Corretivo Liquido Cobertura Extrema 24h 8ml",
+      "loja": "Mercado Livre",
+      "preco_atual": 59.0,
+      "preco_antigo": 83.83,
+      "link": "https://melila.me/uFdXqYl9wnnn"
+    },
+    {
+      "titulo": "Máscara Nutritiva Capilar Elizavecca Cer-100 Colágeno 100ml",
+      "loja": "Mercado Livre",
+      "preco_atual": 70.0,
+      "preco_antigo": 281.64,
+      "link": "https://melila.me/TrIvSLl9wnnn"
+    },
+    {
+      "titulo": "Barra Integralmédica Protein Crisp Bar Duo Crunch 12x45g 🔗",
+      "loja": "Mercado Livre",
+      "preco_atual": 87.09,
+      "preco_antigo": 154.8,
+      "link": "https://melila.me/UfJGsgl9wnnn"
+    },
+    {
+      "titulo": "📦 MIN: 3 / MAX: 15 un",
+      "loja": "Mercado Livre",
+      "preco_atual": 72.53,
+      "preco_antigo": 199.0,
+      "link": "https://melila.me/F6Lau9l9wnnn"
+    },
+    {
+      "titulo": "50/30/20/10Pcs Simulação De Natal Ramo De Bagas Vermelhas-Estame De Baga De Azevinho Artificial Enfeites De Guirlanda De",
+      "loja": "Shopee",
+      "preco_atual": 27.99,
+      "preco_antigo": 510.0,
+      "link": "https://sshopee.me/cgzSEil9wnnn"
+    },
+    {
+      "titulo": "Impressora 3D Bambu Lab P1S combo Ams · Preto",
+      "loja": "Mercado Livre",
+      "preco_atual": 660.0,
+      "preco_antigo": 5939.0,
+      "link": "https://melila.me/RyWN4tl9wnnn"
+    },
+    {
+      "titulo": "Conjunto De Três Peças De Verão: Pijama Fino Em Nuvem Para Mulheres, Lindo E Doce, Nó De Borboleta, Roupa De Casa",
+      "loja": "Shopee",
+      "preco_atual": 80.15,
+      "preco_antigo": 168.9,
+      "link": "https://sshopee.me/AaLdhel9wnnn"
+    },
+    {
+      "titulo": "Cupons Mercado Livre em Selecionados",
+      "loja": "Mercado Livre",
+      "preco_atual": 5171.0,
+      "preco_antigo": null,
+      "link": "https://melila.me/rdMe2Zl9wnnn"
+    }
+  ],
+  "cupons": [
+    {
+      "loja": "Mercado Livre",
+      "codigo": "CORREAQUI",
+      "descricao": "8% OFF acima de R$ 199, limite de R$ 100 OFF"
+    },
+    {
+      "loja": "Mercado Livre",
+      "codigo": "VALEHOJEMELI",
+      "descricao": "8% OFF acima de R$ 199, limite de R$ 100 OFF"
+    },
+    {
+      "loja": "Mercado Livre",
+      "codigo": "MELIRO",
+      "descricao": "R$ 40 OFF acima de R$ 399"
     }
   ],
   "erros": []

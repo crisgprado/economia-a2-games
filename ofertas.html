@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economia A2 — Ofertas do dia e cupons</title>
+<meta name="description" content="Ofertas e cupons de Amazon, Shopee e Mercado Livre selecionados pelo Economia A2. Vem economizar com a gente!">
+<style>
+:root{--azul:#0af;--amarelo:#ffd400;--fundo:#07101f;--card:#0d1b30;--texto:#eef4ff;--muted:#9db4d4}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--fundo);color:var(--texto)}
+header{text-align:center;padding:28px 16px 8px}h1{margin:0;font-size:2rem}h1 span{color:var(--amarelo)}
+.slogan{color:var(--muted);margin:6px 0 16px}
+.canais{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}
+.canais a{padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;color:#04101f}
+.tg{background:var(--azul)}.wa{background:#25d366}.games{background:var(--amarelo)}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h2{margin:26px 0 12px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.filtros button{background:var(--card);color:var(--texto);border:1px solid #1e3a5f;border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:600}
+.filtros button.ativo{background:var(--azul);color:#04101f}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid #1e3a5f;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.loja{align-self:flex-start;font-size:.75rem;font-weight:800;padding:3px 10px;border-radius:999px;background:#123;color:var(--azul)}
+.titulo{font-weight:600;line-height:1.35;flex:1}
+.antigo{color:var(--muted);text-decoration:line-through;font-size:.9rem}
+.preco{font-size:1.5rem;font-weight:800;color:var(--amarelo)}
+.off{color:#25d366;font-weight:800}
+.cupom{background:#12283f;border:1px dashed var(--amarelo);border-radius:8px;padding:8px;font-size:.9rem}
+.btn{display:block;text-align:center;background:var(--amarelo);color:#04101f;font-weight:800;text-decoration:none;padding:12px;border-radius:10px}
+.cupons{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.codigo{font-size:1.3rem;font-weight:900;letter-spacing:1px;color:var(--azul)}
+footer{text-align:center;color:var(--muted);padding:28px 16px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+<h1>Economia <span>A2</span></h1>
+<p class="slogan">Ofertas do dia e cupons — vem economizar com a gente!</p>
+<div class="canais">
+<a class="tg" href="https://t.me/economiaA2">📲 Canal no Telegram</a>
+<a class="wa" href="https://whatsapp.com/channel/0029Vb7IcRlI1rcbV3vScT2n">💬 Canal no WhatsApp</a>
+<a class="games" href="index.html">🎮 Economia A2 Games</a>
+</div>
+</header>
+<main>
+<h2>🎟️ Cupons ativos</h2>
+<div class="cupons" id="cupons"></div>
+<h2>🔥 Ofertas em destaque</h2>
+<div class="filtros" id="filtros"></div>
+<div class="grid" id="ofertas"></div>
+</main>
+<footer>Preços e cupons podem mudar a qualquer momento. Links de afiliado: você não paga nada a mais e ajuda o Economia A2. <span id="atualizado"></span></footer>
+<script>
+const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+let dados={ofertas_canal:[],cupons:[]},filtro='Todas';
+function render(){
+ const lojas=['Todas',...new Set(dados.ofertas_canal.map(o=>o.loja))];
+ document.getElementById('filtros').innerHTML=lojas.map(l=>`<button class="${l===filtro?'ativo':''}" onclick="filtro='${l}';render()">${l}</button>`).join('');
+ document.getElementById('cupons').innerHTML=dados.cupons.map(c=>`<div class="card"><span class="loja">${c.loja}</span><div class="codigo">${c.codigo}</div><div>${c.descricao}</div></div>`).join('')||'<p>Nenhum cupom ativo no momento.</p>';
+ document.getElementById('ofertas').innerHTML=dados.ofertas_canal.filter(o=>filtro==='Todas'||o.loja===filtro).map(o=>{
+  const off=o.preco_antigo?Math.round((1-o.preco_atual/o.preco_antigo)*100):0;
+  return `<div class="card"><span class="loja">${o.loja}</span><div class="titulo">${o.titulo}</div>
+  ${o.preco_antigo?`<div class="antigo">De ${fmt(o.preco_antigo)}</div>`:''}
+  <div><span class="preco">${fmt(o.preco_atual)}</span> ${off?`<span class="off">-${off}%</span>`:''}</div>
+  ${o.cupom?`<div class="cupom">🎟️ Cupom: <b>${o.cupom}</b></div>`:''}
+  <a class="btn" href="${o.link}" target="_blank" rel="noopener sponsored">🔥 Ver Oferta</a></div>`}).join('');
+}
+fetch('data.json').then(r=>r.json()).then(d=>{dados=d;
+ if(d.atualizado_em)document.getElementById('atualizado').textContent='Atualizado em '+new Date(d.atualizado_em).toLocaleString('pt-BR')+'.';
+ render();}).catch(()=>{document.getElementById('ofertas').innerHTML='<p>Não foi possível carregar as ofertas agora.</p>'});
+</script>
+</body>
+</html>
