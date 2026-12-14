@@ -8,7 +8,7 @@
 <script>try{var t=localStorage.getItem('ea2-tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--azul:#2563eb;--azul2:#1e40af;--amarelo:#fbbf24;--verde:#22c55e;--raio:16px}
 html[data-theme="dark"]{--fundo:#070d1a;--fundo2:#0d1730;--card:#101a30;--borda:rgba(148,184,255,.16);--texto:#eef2ff;--muted:#a3b4d4;--chip:#101a30;--sombra:rgba(0,0,0,.5);--topo:linear-gradient(120deg,rgba(6,12,28,.92),rgba(13,35,84,.88) 55%,rgba(29,78,216,.82));--topo-texto:#fff;--busca-bg:rgba(255,255,255,.1);--busca-texto:#fff;--link-bg:rgba(255,255,255,.09);--link-bg-hover:rgba(255,255,255,.18);--preco:#fff}
@@ -22,7 +22,7 @@ button,input,select{font-family:inherit}
 header.topo{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:16px;padding:10px 20px;background:var(--topo);color:var(--topo-texto);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--borda);box-shadow:0 10px 34px var(--sombra);flex-wrap:wrap}
 .marca{display:flex;align-items:center;gap:6px;text-decoration:none;font-family:"Sora","Inter",sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:-.02em;white-space:nowrap}
 .marca img{height:92px;width:92px;object-fit:cover;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.35)}
-.games-tag{font-style:normal;font-weight:900;letter-spacing:.14em;font-size:.92em;background:linear-gradient(90deg,#38bdf8,#a78bfa,#facc15);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 18px rgba(56,189,248,.45)}
+.games-tag{font-family:"Press Start 2P",monospace;font-style:normal;font-size:.78em;letter-spacing:.02em;color:#ffd91a;-webkit-text-stroke:2px #fff;paint-order:stroke fill;text-shadow:3px 3px 0 #e83e2e,6px 6px 0 #7b2d8b,9px 9px 14px rgba(0,0,0,.45);margin-left:8px;transform:translateY(2px);display:inline-block}
 .marca span{background:linear-gradient(90deg,#fbbf24,#f59e0b);-webkit-background-clip:text;background-clip:text;color:transparent}
 .busca{flex:1;min-width:170px;max-width:560px;display:flex}
 .busca input{width:100%;border:1px solid var(--borda);border-radius:999px;padding:12px 18px;font-size:.95rem;outline:none;background:var(--busca-bg);color:var(--busca-texto);transition:box-shadow .2s,border-color .2s}
