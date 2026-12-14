@@ -245,12 +245,15 @@ def buscar_ofertas_canal():
                   and "compre aqui" not in l.lower()]
         titulo = max(linhas, key=len)[:120] if linhas else "Oferta do canal"
         loja = next(v for d, v in LOJAS.items() if d in link)
+        m_img = re.search(r"background-image:url\('(https://cdn[^']+)'\)", bloco)
+        imagem = m_img.group(1) if m_img else ""
         ofertas.append({
             "titulo": titulo or "Oferta do canal",
             "loja": loja,
             "preco_atual": preco_atual,
             "preco_antigo": preco_antigo if preco_antigo and preco_antigo > preco_atual else None,
             "link": link,
+            "imagem": imagem,
         })
     # Mais recentes primeiro, sem duplicar link
     vistos, unicas = set(), []
