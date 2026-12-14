@@ -1,74 +1,245 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Economia A2 — Ofertas do dia e cupons</title>
 <meta name="description" content="Ofertas e cupons de Amazon, Shopee e Mercado Livre selecionados pelo Economia A2. Vem economizar com a gente!">
+<script>try{var t=localStorage.getItem('ea2-tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{--azul:#0af;--amarelo:#ffd400;--fundo:#07101f;--card:#0d1b30;--texto:#eef4ff;--muted:#9db4d4}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--fundo);color:var(--texto)}
-header{text-align:center;padding:28px 16px 8px}h1{margin:0;font-size:2rem}h1 span{color:var(--amarelo)}
-.slogan{color:var(--muted);margin:6px 0 16px}
-.canais{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}
-.canais a{padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;color:#04101f}
-.tg{background:var(--azul)}.wa{background:#25d366}.games{background:var(--amarelo)}
-main{max-width:1100px;margin:0 auto;padding:16px}
-h2{margin:26px 0 12px}
-.filtros{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.filtros button{background:var(--card);color:var(--texto);border:1px solid #1e3a5f;border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:600}
-.filtros button.ativo{background:var(--azul);color:#04101f}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid #1e3a5f;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.foto{width:100%;height:180px;object-fit:cover;border-radius:10px;background:#123}
-.loja{align-self:flex-start;font-size:.75rem;font-weight:800;padding:3px 10px;border-radius:999px;background:#123;color:var(--azul)}
+:root{--azul:#1d4ed8;--amarelo:#facc15;--verde:#22c55e}
+html[data-theme="dark"]{--fundo:#0b1220;--fundo2:#0f1930;--card:#141d33;--borda:#26335a;--texto:#e8ecff;--muted:#9db4d4;--chip:#141d33;--sombra:rgba(0,0,0,.45)}
+html[data-theme="light"]{--fundo:#f4f7ff;--fundo2:#e8efff;--card:#ffffff;--borda:#dbe4ff;--texto:#1e2a4a;--muted:#5b6b8c;--chip:#ffffff;--sombra:rgba(30,42,74,.14)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);transition:background .3s,color .3s}
+a{color:inherit}
+header.topo{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--azul);color:#fff;box-shadow:0 2px 12px var(--sombra);flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:1.15rem;white-space:nowrap}
+.marca img{height:42px;width:auto;border-radius:8px}
+.marca span{color:var(--amarelo)}
+.busca{flex:1;min-width:160px;display:flex}
+.busca input{width:100%;border:0;border-radius:9px;padding:10px 14px;font-size:.95rem;outline:none}
+nav.links{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav.links a{text-decoration:none;font-weight:700;font-size:.88rem;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.16)}
+nav.links a:hover{background:rgba(255,255,255,.3)}
+#temaBtn{border:0;border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;background:var(--amarelo);color:#111;font-size:.88rem}
+/* Banner rotativo */
+.banner{position:relative;width:100%;height:clamp(280px,46vw,480px);overflow:hidden;background:#0b1220}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;pointer-events:none}
+.slide.ativo{opacity:1;pointer-events:auto}
+.slide img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide .veu{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,10,25,.92) 0%,rgba(5,10,25,.72) 45%,rgba(5,10,25,.15) 100%)}
+.slide .conteudo{position:relative;z-index:2;height:100%;max-width:1200px;margin:0 auto;padding:24px 56px;display:flex;flex-direction:column;justify-content:center;color:#fff}
+.slide .selo{align-self:flex-start;background:var(--amarelo);color:#111;font-weight:900;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.slide h2{margin:0 0 10px;font-size:clamp(1.5rem,4.2vw,2.7rem);line-height:1.12;max-width:680px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.slide .precos{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.slide .preco{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:900;color:var(--amarelo)}
+.slide .antigo{text-decoration:line-through;opacity:.75;font-size:1.05rem}
+.slide .off{background:var(--verde);color:#06280f;font-weight:900;padding:3px 10px;border-radius:6px}
+.slide .cta{align-self:flex-start;background:var(--azul);color:#fff;text-decoration:none;font-weight:800;padding:13px 26px;border-radius:10px;font-size:1rem;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.slide .cta:hover{filter:brightness(1.15)}
+.slide .contagem{font-weight:800;color:#fff;background:rgba(0,0,0,.45);align-self:flex-start;padding:5px 12px;border-radius:8px;margin-bottom:14px}
+.seta{position:absolute;top:50%;transform:translateY(-50%);z-index:5;border:0;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.5);color:#fff;font-size:24px;cursor:pointer;line-height:1}
+.seta:hover{background:rgba(0,0,0,.75)}
+.seta.prev{left:12px}.seta.next{right:12px}
+.bolinhas{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:5}
+.bolinha{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.45);cursor:pointer;border:0;padding:0}
+.bolinha.ativo{background:var(--amarelo);transform:scale(1.25)}
+main{max-width:1200px;margin:0 auto;padding:8px 16px 24px}
+.barra{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0 6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;flex:1}
+.chip{background:var(--chip);color:var(--texto);border:1px solid var(--borda);border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:700;font-size:.9rem}
+.chip.ativo{background:var(--azul);color:#fff;border-color:var(--azul)}
+select{background:var(--card);color:var(--texto);border:1px solid var(--borda);border-radius:9px;padding:9px 10px;font-weight:600;font-size:.9rem}
+h2.secao{margin:26px 0 14px;font-size:1.35rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 14px var(--sombra);transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card .foto{width:100%;height:150px;object-fit:cover;background:var(--fundo2);display:block}
+.card .semfoto{width:100%;height:150px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,var(--azul),#0ea5e9)}
+.card .corpo{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.loja{align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:var(--fundo2);color:var(--azul)}
+html[data-theme="dark"] .loja{color:#7dd3fc}
 .titulo{font-weight:600;line-height:1.35;flex:1}
-.antigo{color:var(--muted);text-decoration:line-through;font-size:.9rem}
-.preco{font-size:1.5rem;font-weight:800;color:var(--amarelo)}
-.off{color:#25d366;font-weight:800}
-.cupom{background:#12283f;border:1px dashed var(--amarelo);border-radius:8px;padding:8px;font-size:.9rem}
-.btn{display:block;text-align:center;background:var(--amarelo);color:#04101f;font-weight:800;text-decoration:none;padding:12px;border-radius:10px}
-.cupons{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.codigo{font-size:1.3rem;font-weight:900;letter-spacing:1px;color:var(--azul)}
-footer{text-align:center;color:var(--muted);padding:28px 16px;font-size:.9rem}
+.antigo-card{color:var(--muted);text-decoration:line-through;font-size:.9rem}
+.linha-preco{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.preco-card{font-size:1.45rem;font-weight:900}
+.off-card{background:var(--verde);color:#06280f;font-weight:900;padding:2px 8px;border-radius:6px;font-size:.85rem}
+.gratis{color:var(--verde)}
+.contagem-card{font-weight:800;font-size:.88rem;color:var(--azul)}
+html[data-theme="dark"] .contagem-card{color:var(--amarelo)}
+.btn{display:block;text-align:center;background:var(--amarelo);color:#111;font-weight:800;text-decoration:none;padding:12px;border-radius:10px}
+.btn:hover{filter:brightness(1.06)}
+.cupons{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.cupom-card{background:var(--card);border:2px dashed var(--amarelo);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.codigo{font-size:1.35rem;font-weight:900;letter-spacing:1px;color:var(--azul)}
+html[data-theme="dark"] .codigo{color:#7dd3fc}
+.copiar{border:0;background:var(--azul);color:#fff;font-weight:800;padding:10px;border-radius:9px;cursor:pointer}
+.vazio{color:var(--muted);padding:24px 0;text-align:center}
+.canais{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:34px 0 6px}
+.canais a{padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:800;color:#04101f}
+.canais .tg{background:#38bdf8}.canais .wa{background:#25d366}.canais .outra{background:var(--amarelo)}
+footer{text-align:center;color:var(--muted);padding:26px 16px 34px;font-size:.9rem;line-height:1.6}
+@media(max-width:640px){
+ .slide .conteudo{padding:18px 48px}
+ .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+ .card .foto,.card .semfoto{height:110px}
+ .busca{order:3;flex-basis:100%}
+}
 </style>
 </head>
 <body>
-<header>
-<h1>Economia <span>A2</span></h1>
-<p class="slogan">Ofertas do dia e cupons — vem economizar com a gente!</p>
-<div class="canais">
-<a class="tg" href="https://t.me/economiaA2">📲 Canal no Telegram</a>
-<a class="wa" href="https://whatsapp.com/channel/0029Vb7IcRlI1rcbV3vScT2n">💬 Canal no WhatsApp</a>
-<a class="games" href="index.html">🎮 Economia A2 Games</a>
-</div>
+<header class="topo">
+<a class="marca" href="ofertas.html">Economia <span>A2</span></a>
+<div class="busca"><input id="busca" type="search" placeholder="🔍 Buscar pelo nome..." aria-label="Buscar"></div>
+<nav class="links"><a href="index.html">🎮 Games</a><a href="https://t.me/economiaA2" target="_blank" rel="noopener">Telegram</a><a href="https://whatsapp.com/channel/0029Vb7IcRlI1rcbV3vScT2n" target="_blank" rel="noopener">WhatsApp</a><button id="temaBtn" type="button">☀️ Claro</button></nav>
 </header>
+<section class="banner" id="banner" aria-label="Destaques"></section>
 <main>
-<h2>🎟️ Cupons ativos</h2>
+
+<h2 class="secao">🎟️ Cupons ativos</h2>
 <div class="cupons" id="cupons"></div>
-<h2>🔥 Ofertas em destaque</h2>
-<div class="filtros" id="filtros"></div>
-<div class="grid" id="ofertas"></div>
+<div id="controles"></div>
+<h2 class="secao">🔥 Ofertas em destaque</h2>
+<div class="grid" id="grade"></div>
+<p class="vazio" id="vazio" hidden>Nada encontrado com esses filtros. 😕</p>
+
+<div class="canais">
+<a class="tg" href="https://t.me/economiaA2" target="_blank" rel="noopener">📲 Canal no Telegram</a>
+<a class="wa" href="https://whatsapp.com/channel/0029Vb7IcRlI1rcbV3vScT2n" target="_blank" rel="noopener">💬 Canal no WhatsApp</a>
+</div>
 </main>
-<footer>Preços e cupons podem mudar a qualquer momento. Links de afiliado: você não paga nada a mais e ajuda o Economia A2. <span id="atualizado"></span></footer>
+<footer><span id="atualizado"></span>Preços e cupons podem mudar a qualquer momento, confira na loja antes de comprar.<br>
+Links de afiliado: você não paga nada a mais e ajuda o Economia A2 a continuar. Vem economizar com a gente! 💙💛</footer>
 <script>
-const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-let dados={ofertas_canal:[],cupons:[]},filtro='Todas';
-function render(){
- const lojas=['Todas',...new Set(dados.ofertas_canal.map(o=>o.loja))];
- document.getElementById('filtros').innerHTML=lojas.map(l=>`<button class="${l===filtro?'ativo':''}" onclick="filtro='${l}';render()">${l}</button>`).join('');
- document.getElementById('cupons').innerHTML=dados.cupons.map(c=>`<div class="card"><span class="loja">${c.loja}</span><div class="codigo">${c.codigo}</div><div>${c.descricao}</div></div>`).join('')||'<p>Nenhum cupom ativo no momento.</p>';
- document.getElementById('ofertas').innerHTML=dados.ofertas_canal.filter(o=>filtro==='Todas'||o.loja===filtro).map(o=>{
-  const off=o.preco_antigo?Math.round((1-o.preco_atual/o.preco_antigo)*100):0;
-  return `<div class="card">${o.imagem?`<img class="foto" src="${o.imagem}" alt="" loading="lazy">`:'' }<span class="loja">${o.loja}</span><div class="titulo">${o.titulo}</div>
-  ${o.preco_antigo?`<div class="antigo">De ${fmt(o.preco_antigo)}</div>`:''}
-  <div><span class="preco">${fmt(o.preco_atual)}</span> ${off?`<span class="off">-${off}%</span>`:''}</div>
-  ${o.cupom?`<div class="cupom">🎟️ Cupom: <b>${o.cupom}</b></div>`:''}
-  <a class="btn" href="${o.link}" target="_blank" rel="noopener sponsored">🔥 Ver Oferta</a></div>`}).join('');
+const fmt=v=>Number(v).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const parsePreco=s=>{if(typeof s==='number')return s;const n=parseFloat(String(s||'').replace(/[^\d,]/g,'').replace(',','.'));return isNaN(n)?null:n};
+function descontoDe(o){if(o.desconto_pct!=null)return Math.round(o.desconto_pct);if(o.preco_antigo&&o.preco_atual!=null&&o.preco_antigo>0)return Math.round((1-o.preco_atual/o.preco_antigo)*100);return 0}
+/* tema */
+const temaBtn=document.getElementById('temaBtn');
+function rotuloTema(){temaBtn.textContent=document.documentElement.dataset.theme==='dark'?'☀️ Claro':'🌙 Escuro'}
+temaBtn.addEventListener('click',()=>{const novo=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=novo;try{localStorage.setItem('ea2-tema',novo)}catch(e){}rotuloTema()});
+rotuloTema();
+/* carrossel */
+let slideAtual=0,slideTimer=null,totalSlides=0;
+function irSlide(i){if(!totalSlides)return;slideAtual=(i+totalSlides)%totalSlides;
+ document.querySelectorAll('.slide').forEach((s,j)=>s.classList.toggle('ativo',j===slideAtual));
+ document.querySelectorAll('.bolinha').forEach((b,j)=>b.classList.toggle('ativo',j===slideAtual));}
+function rodarBanner(){clearInterval(slideTimer);slideTimer=setInterval(()=>irSlide(slideAtual+1),5000)}
+function montarBanner(slides){
+ const el=document.getElementById('banner');
+ const validos=slides.filter(Boolean);
+ if(!validos.length){el.style.display='none';return}
+ totalSlides=validos.length;
+ el.innerHTML=validos.map((s,i)=>`<div class="slide${i===0?' ativo':''}">
+   ${s.imagem?`<img class="fundo" src="${esc(s.imagem)}" alt="">`:''}<div class="veu"></div>
+   <div class="conteudo"><span class="selo">${esc(s.selo)}</span><h2>${esc(s.titulo)}</h2>
+   ${s.contagem?`<div class="contagem" data-fim="${esc(s.contagem)}"></div>`:''}
+   <div class="precos">${s.preco!=null?`<span class="preco">${esc(s.preco)}</span>`:''}
+   ${s.antigo?`<span class="antigo">${esc(s.antigo)}</span>`:''}
+   ${s.off?`<span class="off">-${s.off}%</span>`:''}</div>
+   ${s.link?`<a class="cta" href="${esc(s.link)}"${s.link.startsWith('#')?'':' target="_blank" rel="noopener sponsored"'}>${esc(s.cta||'Ver oferta')}</a>`:''}
+   </div></div>`).join('')
+  +(totalSlides>1?`<button class="seta prev" aria-label="Anterior">‹</button><button class="seta next" aria-label="Próximo">›</button>
+   <div class="bolinhas">${validos.map((_,i)=>`<button class="bolinha${i===0?' ativo':''}" aria-label="Banner ${i+1}"></button>`).join('')}</div>`:'');
+ if(totalSlides>1){
+  el.querySelector('.prev').onclick=()=>{irSlide(slideAtual-1);rodarBanner()};
+  el.querySelector('.next').onclick=()=>{irSlide(slideAtual+1);rodarBanner()};
+  el.querySelectorAll('.bolinha').forEach((b,i)=>b.onclick=()=>{irSlide(i);rodarBanner()});
+  el.addEventListener('mouseenter',()=>clearInterval(slideTimer));
+  el.addEventListener('mouseleave',rodarBanner);
+  rodarBanner();
+ }
+ atualizarContagens();
 }
-fetch('data.json').then(r=>r.json()).then(d=>{dados=d;
- if(d.atualizado_em)document.getElementById('atualizado').textContent='Atualizado em '+new Date(d.atualizado_em).toLocaleString('pt-BR')+'.';
- render();}).catch(()=>{document.getElementById('ofertas').innerHTML='<p>Não foi possível carregar as ofertas agora.</p>'});
+function atualizarContagens(){
+ document.querySelectorAll('[data-fim]').forEach(el=>{
+  const fim=new Date(el.dataset.fim).getTime();if(isNaN(fim))return;
+  const tick=()=>{let d=fim-Date.now();
+   if(d<=0){el.textContent='⏰ Encerrado';return}
+   const dias=Math.floor(d/864e5),h=Math.floor(d/36e5)%24,m=Math.floor(d/6e4)%60,s=Math.floor(d/1e3)%60;
+   el.textContent='⏰ Termina em '+(dias?dias+'d ':'')+h+'h '+String(m).padStart(2,'0')+'m '+String(s).padStart(2,'0')+'s';};
+  tick();setInterval(tick,1000);});
+}
+function cardHTML(o){
+ const off=descontoDe(o);
+ return `<article class="card">
+  ${o.imagem?`<img class="foto" src="${esc(o.imagem)}" alt="${esc(o.titulo)}" loading="lazy">`:`<div class="semfoto">🛒</div>`}
+  <div class="corpo"><span class="loja">${esc(o.loja||'')}</span>
+  <div class="titulo">${esc(o.titulo)}</div>
+  ${o.fim?`<div class="contagem-card" data-fim="${esc(o.fim)}"></div>`:''}
+  ${o.preco_antigo?`<div class="antigo-card">De ${fmt(o.preco_antigo)}</div>`:''}
+  <div class="linha-preco"><span class="preco-card${o.preco_atual===0?' gratis':''}">${o.preco_atual===0?'GRÁTIS':fmt(o.preco_atual)}</span>
+  ${off?`<span class="off-card">-${off}%</span>`:''}</div>
+  <a class="btn" href="${esc(o.link||'#')}" target="_blank" rel="noopener sponsored">${o.preco_atual===0?'🎁 Pegar grátis':'🔥 Ver oferta'}</a>
+  </div></article>`;
+}
+function aplicarFiltros(itens,estado){
+ let lista=itens.filter(o=>{
+  if(estado.loja!=='Todas'&&o.categoria!==estado.loja)return false;
+  if(estado.busca&&!o.titulo.toLowerCase().includes(estado.busca))return false;
+  if(estado.faixa!=='todas'){const p=o.preco_atual;if(p==null)return false;
+   const [min,max]=estado.faixa.split('-').map(Number);
+   if(p<min||(max&&p>max))return false;}
+  return true;});
+ if(estado.ordem==='desconto')lista.sort((a,b)=>descontoDe(b)-descontoDe(a));
+ else if(estado.ordem==='menor')lista.sort((a,b)=>(a.preco_atual??1e18)-(b.preco_atual??1e18));
+ else if(estado.ordem==='maior')lista.sort((a,b)=>(b.preco_atual??-1)-(a.preco_atual??-1));
+ return lista;
+}
+function ligarControles(estado,render){
+ document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('ativo'));
+  c.classList.add('ativo');estado.loja=c.dataset.loja;render();});
+ document.getElementById('busca').addEventListener('input',e=>{estado.busca=e.target.value.trim().toLowerCase();render()});
+ document.getElementById('ordem').addEventListener('change',e=>{estado.ordem=e.target.value;render()});
+ document.getElementById('faixa').addEventListener('change',e=>{estado.faixa=e.target.value;render()});
+}
+const CONTROLES=lojas=>`<div class="barra"><div class="chips">${lojas.map((l,i)=>`<button class="chip${i===0?' ativo':''}" data-loja="${l}">${l}</button>`).join('')}</div>
+<select id="faixa" aria-label="Faixa de preço"><option value="todas">Qualquer preço</option><option value="0-50">Até R$ 50</option><option value="50-100">R$ 50 a R$ 100</option><option value="100-500">R$ 100 a R$ 500</option><option value="500-0">Acima de R$ 500</option></select>
+<select id="ordem" aria-label="Ordenar"><option value="relevancia">Ordenar: relevância</option><option value="desconto">Maior desconto</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></div>`;
+function rodapeAtualizado(d){if(d.atualizado_em)document.getElementById('atualizado').textContent='Atualizado em '+new Date(d.atualizado_em).toLocaleString('pt-BR')+'. '}
+
+
+document.getElementById('controles').innerHTML=CONTROLES(['Todas','Mercado Livre','Shopee','Amazon']);
+let itens=[];
+const estado={loja:'Todas',busca:'',ordem:'relevancia',faixa:'todas'};
+function render(){
+ const lista=aplicarFiltros(itens,estado);
+ document.getElementById('grade').innerHTML=lista.map(cardHTML).join('');
+ document.getElementById('vazio').hidden=lista.length>0;
+}
+ligarControles(estado,render);
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+ rodapeAtualizado(d);
+ itens=(d.ofertas_canal||[]).map(o=>({...o,categoria:o.loja}));
+ const cupons=d.cupons||[];
+ document.getElementById('cupons').innerHTML=cupons.length?cupons.map(c=>`
+  <div class="cupom-card"><span class="loja">${esc(c.loja)}</span>
+  <div class="codigo">${esc(c.codigo)}</div><div>${esc(c.descricao||'')}</div>
+  <button class="copiar" data-codigo="${esc(c.codigo)}">📋 Copiar cupom</button></div>`).join('')
+  :'<p class="vazio">Nenhum cupom ativo no momento.</p>';
+ document.querySelectorAll('.copiar').forEach(b=>b.onclick=async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.codigo);b.textContent='✅ Copiado!'}
+  catch(e){b.textContent=b.dataset.codigo}
+  setTimeout(()=>b.textContent='📋 Copiar cupom',2000);});
+ const cupom=cupons[0];
+ const maior=[...itens].sort((a,b)=>descontoDe(b)-descontoDe(a))[0];
+ const recente=itens.find(o=>o!==maior)||itens[0];
+ montarBanner([
+  cupom&&{selo:'🎟️ Cupom do dia · '+cupom.loja,titulo:cupom.codigo,preco:cupom.descricao||'',
+    imagem:maior?maior.imagem:'',link:'#cupons',cta:'🎟️ Ver cupons'},
+  maior&&{selo:'🔥 Maior desconto · '+maior.loja,titulo:maior.titulo,preco:fmt(maior.preco_atual),
+    antigo:maior.preco_antigo?fmt(maior.preco_antigo):'',off:descontoDe(maior),
+    imagem:maior.imagem,link:maior.link,cta:'🔥 Ver oferta'},
+  recente&&{selo:'🆕 Oferta recente · '+recente.loja,titulo:recente.titulo,preco:fmt(recente.preco_atual),
+    antigo:recente.preco_antigo?fmt(recente.preco_antigo):'',off:descontoDe(recente),
+    imagem:recente.imagem,link:recente.link,cta:'🔥 Ver oferta'}
+ ]);
+ render();
+}).catch(()=>{document.getElementById('grade').innerHTML='<p class="vazio">Não conseguimos carregar as ofertas agora. Recarregue a página em instantes.</p>'});
+
 </script>
 </body>
 </html>
