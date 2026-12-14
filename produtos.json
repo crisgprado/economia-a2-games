@@ -1,1 +1,29 @@
-{"produtos":[{"link":"#","loja":"Mercado Livre","preco":"R$ 149,90","preco_antigo":"R$ 229,90","titulo":"[EXEMPLO] Controle sem fio para PC e celular — troque pelo seu link de afiliado"},{"link":"#","loja":"Shopee","preco":"R$ 89,90","preco_antigo":"R$ 159,90","titulo":"[EXEMPLO] Headset gamer com microfone — troque pelo seu link de afiliado"},{"link":"#","loja":"Amazon","preco":"R$ 199,90","titulo":"[EXEMPLO] Teclado mecânico RGB — troque pelo seu link de afiliado"},{"link":"#","loja":"Mercado Livre","preco":"R$ 69,90","preco_antigo":"R$ 119,90","titulo":"[EXEMPLO] Mouse gamer 7200 DPI — troque pelo seu link de afiliado"}]}
+{
+  "produtos": [
+    {
+      "titulo": "Fonte ASRock Pro 650W 80 Plus Bronze ATX 3.1",
+      "loja": "Shopee",
+      "preco": "R$ 365,75",
+      "link": "https://sshopee.me/0KzO51l9wnnn"
+    },
+    {
+      "titulo": "Impressora 3D Bambu Lab P1S Combo AMS",
+      "loja": "Mercado Livre",
+      "preco": "R$ 660,00",
+      "preco_antigo": "R$ 5.939,00",
+      "link": "https://melila.me/RyWN4tl9wnnn"
+    },
+    {
+      "titulo": "Filamento PETG 1kg para impressora 3D",
+      "loja": "Mercado Livre",
+      "preco": "R$ 72,53",
+      "link": "https://melila.me/F6Lau9l9wnnn"
+    },
+    {
+      "titulo": "Bambu Lab A2L Combo com AMS",
+      "loja": "Mercado Livre",
+      "preco": "R$ 5.171,00",
+      "link": "https://melila.me/rdMe2Zl9wnnn"
+    }
+  ]
+}
