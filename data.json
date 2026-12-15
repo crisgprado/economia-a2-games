@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T16:42:23-03:00",
+  "atualizado_em": "2026-12-15T09:45:17-03:00",
   "gratis_epic": [
     {
       "titulo": "Skull and Bones Deluxe Edition",
@@ -27,24 +27,6 @@
   ],
   "ofertas": [
     {
-      "titulo": "ASTRONEER",
-      "loja": "Steam",
-      "preco_atual": 8.89,
-      "preco_antigo": 88.99,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg?t=1796940557",
-      "link": "https://store.steampowered.com/app/361420"
-    },
-    {
-      "titulo": "Spyro™ Reignited Trilogy",
-      "loja": "Steam",
-      "preco_atual": 21.99,
-      "preco_antigo": 219.9,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
-      "link": "https://store.steampowered.com/app/996580"
-    },
-    {
       "titulo": "Dying Light 2: Reloaded Edition",
       "loja": "Steam",
       "preco_atual": 24.9,
@@ -54,6 +36,24 @@
       "link": "https://store.steampowered.com/app/129576"
     },
     {
+      "titulo": "ASTRONEER",
+      "loja": "Steam",
+      "preco_atual": 8.89,
+      "preco_antigo": 88.99,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/4b8222a2811a517ba750e0515a1f3c15f2945223/capsule_616x353.jpg?t=1796940557",
+      "link": "https://store.steampowered.com/app/361420"
+    },
+    {
+      "titulo": "ICARUS",
+      "loja": "Steam",
+      "preco_atual": 10.99,
+      "preco_antigo": 109.99,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/948f601041a519520c966ba0d5d43a6559ef1a59/capsule_616x353.jpg?t=1796853765",
+      "link": "https://store.steampowered.com/app/1149460"
+    },
+    {
       "titulo": "Assassin's Creed Valhalla",
       "loja": "Steam",
       "preco_atual": 19.99,
@@ -61,6 +61,15 @@
       "desconto_pct": 90,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg?t=1795528347",
       "link": "https://store.steampowered.com/app/2208920"
+    },
+    {
+      "titulo": "Spyro™ Reignited Trilogy",
+      "loja": "Steam",
+      "preco_atual": 21.99,
+      "preco_antigo": 219.9,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
+      "link": "https://store.steampowered.com/app/996580"
     },
     {
       "titulo": "Red Dead Redemption",
@@ -95,7 +104,7 @@
       "preco_atual": 62.29,
       "preco_antigo": 88.99,
       "desconto_pct": 30,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/00d734574d232ce830d00f870f01dc44afd06b8b/capsule_616x353.jpg?t=1796970183",
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/c7db8cafc3678e0b64bdcfb9cb257997a51db11f/capsule_616x353_alt_assets_4.jpg?t=1797307552",
       "link": "https://store.steampowered.com/app/1623730"
     },
     {
@@ -106,65 +115,56 @@
       "desconto_pct": 20,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
       "link": "https://store.steampowered.com/app/5275590"
-    },
-    {
-      "titulo": "Standard Procedures",
-      "loja": "Steam",
-      "preco_atual": 30.59,
-      "preco_antigo": 33.99,
-      "desconto_pct": 10,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/815887f2931d3af1452abb9e7e4dab9c52284ebd/capsule_616x353.jpg?t=1797271228",
-      "link": "https://store.steampowered.com/app/3585490"
     }
   ],
   "ofertas_canal": [
     {
-      "titulo": "Fonte ASRock Pro 650W 80 Plus Bronze ATX 3.1 PFC Ativo Preto PRO-650B",
+      "titulo": "✨ Conjunto Feminino Saia Midi e Blusa Peplum Manga Curta com Babado Elegante Moda Modesta Evangélica Trabalho Estruturad",
       "loja": "Shopee",
-      "preco_atual": 365.75,
-      "preco_antigo": null,
-      "link": "https://sshopee.me/0KzO51l9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/meKyhh1ISKkfD1UbDTXR8durgJR8qqQYcu3zyEXNPlrHiezmUO9fEepi6vm7CIA6t0AgXMev6GprHeo52RjsYHduOQW20Ng41hRxZ0veWZg_K2e9n2xqoWh2m9cUd86x5iqE5ZzRCQKiMSzmTdm4uDESgnUaDKvdCCMh_xF8NwfLZiXNLeNaqoQfhOcyhINsuM_WGhXdWZbtj_AR_9_mMgcDg6Q3dsU7HCULppQUGLBE1tPzSmfZDK7_Eqkj37hock8DFWLYazYrPRZOrj3kf9bN7Ivek_rv1_06jytwkEFpWuh8jon3L5GK3RUXqnjVcr4W_JJ1FOcuhUeAjmbqDA.jpg"
+      "preco_atual": 129.0,
+      "preco_antigo": 148.28,
+      "link": "https://sshopee.me/Y9axeDl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/PxbDrDoBv1C0TYctCyGVDDiPPXrw954fBARFU49zwqEV1kI7OFhimqHE1m_nCWQg6s_z4ifl42gIZc2e1D42A5aF6Mr1bDXD-OuhmldvThaJG7kZUEuPQfo-oOdioPnfr721709CVapmmKRDb4B2hB0GEu_8HtmJQaUnxv9kFiIymYvknCmyvHcceLABXXOBy5KzdUsyTFslC4y3zmjv9bd8Ow-66nB2CO0hlXEBb71XakEhCRrbnSjGPXJ5-ADx1OsG0m13mUf5CqyG-loWpfy6xTo6Ww9AmiYAnlCtRJKjWhjnfiQSmGEqBK8oL-b7Ou-KZTG5clUZVnoDFqNJ5Q.jpg"
     },
     {
-      "titulo": "Ferro de Passar a Vapor Oster Aeroceramic, 127V",
+      "titulo": "Conjunto Feminino Body Regata + Short Alfaiataria - ENVIO IMEDIATOO!!!",
+      "loja": "Shopee",
+      "preco_atual": 89.9,
+      "preco_antigo": null,
+      "link": "https://sshopee.me/nULc0Bl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/FZ8pb73kokujcBfgPRTAlLEmR8K06T3nOQmmE3lgM9OhDa7wLo7AXNFK0JTIw3LGFavkGvbcHjYdYPVnL_44VFXZ27d-tgk5tQuS6w4ndHA9v1YSTbY1rmspRcRVM7MIq4XK12Sz15QXIkuDHsyH7z0XT_ijU-NG_-wobxudS3cuEP_j4USlM6Unjj-GBEcrZC53L6FwlOfNuAkTJFuJ2cEA3B_LeR8DeXYvoLxUocWddcFP5wvk2gztbvB_9X6KL902jUOM4UBJ4j4EnFgaxlYNVSMu1DSQJmj7BPsyXmHEcoPIrvdp5VL7JS1l3YkfMxD33X5Qg3gejIy1nUS48A.jpg"
+    },
+    {
+      "titulo": "✨ Apple iPhone 16e de 128 GB — Preto ✨",
       "loja": "Amazon",
-      "preco_atual": 80.8,
-      "preco_antigo": 164.9,
-      "link": "https://amzzn.me/J9n0zol9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/fd7d58gnGKx-IqacgxvyS6GJvDMG1uwhDNEVm0La2N7UGeBkD8HidileWsexdAu8aUSVCzwTT5KhoLf3cKm9-L5VhMRHZjtLkC_lfTpYVMCOnSDRZ71Uqpl_knefbxAyiUVGBFSrjcx4OKDOay50OgmVhTTPJ6dKLSrOPwNWDJmY_iabkT5c4Q2KV9Wg51rkimZmwl3t5DcoEVQ_JZ-1WZNB9I_lLMIakV67qYeBkR2zcpCEDzSy8Ms9wOWdMrb8NxBaFISlrsjrQ3ZIdK7bKqZ6zeLA2poUSu-YWAOcx1qg5POuH0f2IQtCGfPVlKK4BlcSdjQvWUb8NB1_EXabvA.jpg"
+      "preco_atual": 3035.08,
+      "preco_antigo": 5799.0,
+      "link": "https://amzzn.me/HHUpesl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/fKxmua7M_TitqmubL_es6vR_3gf3Oxqw9FXHQPgnlGg3TTTTnmq6FlhSfa9hPWckwW34dgsgGwNjIZ7uyQkxmzILslCwwkUo_J_7cG2rfQEjQWsQ3YY3eXZ32Zk5H8p2E7_kmB8tSSwPGzRK-Xz7xohONmEcBxxTrNPZgfk2TXkZ7Lta80A8YNm0gqAJ0jNBm8VmCoUDNmhIqea1lzHVP8k3XtpC__lOvIXopfjRrW3UWAyf5LB8UvLNPxUvQ_taKVmFp7J8hok-LNQUyH0Nrd1cU-e7kl4aRZKjbucExZ0x24t5Wh3PfBDYxAcKTJ2v0SSZW4YO5ABl3psmImiezQ.jpg"
     },
     {
-      "titulo": "Árvore De Natal Pinheiro Neve 1,80m 360 Galhos Pom Pom Verde Com Pontas Nevada  Grande Pinheiro Toque De Neve Cheia Luxo",
-      "loja": "Mercado Livre",
-      "preco_atual": 699.9,
-      "preco_antigo": null,
-      "link": "https://melila.me/Ws3HRtl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/TSht0k1_FzAsVP3mTnYwr6fi1E0QXqwuuA6NX9jYc-0ECKSgtfEVAFSbYV5Z2ASaK4lEz5S1ld74arWVSO_FE-5f2Rl2liOlaUPGFWOR3tHYoW0sgsO6wFBJOWqRVuhgTpmtTjHTlUhbsU9_UB_VlM3gAV-OxNDFmvfJ-epcLwrZx3pP2xpEAEucmZ7ANwL9C8RDp92TF61VufA6zqBqEp-3r65-Rft8R3ctAmSQmhXI7tJB6xJGim6SO-cCn_xuGEje5oV9SYkMxB0J84vU3uj_AoGTBpVLoV4rawEta76y_1G3-zr6mHtLcUfnon-vx88yhU7h5gIjk6Z8DqENMw.jpg"
+      "titulo": "✨ Máquina de Lavar Colormaq 13kg com Turbo Lavagem e 16 Programas Branca Lca13abranac 127v ✨",
+      "loja": "Amazon",
+      "preco_atual": 1250.65,
+      "preco_antigo": 2199.0,
+      "link": "https://amzzn.me/Y0SETwl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/Cn4HVhLntqk1d52ND01pEkm-Y0lyfQGhqGnd85xDDEyhEdkyAuuVRA4k1XRxkrajL4TGHCmtvNtkRMILEN2jBicjTfLNczDFu_cWvXEd6Uj7Jr88FC0k9XZbdmP5ymgdzNmNeCPMho4amRGyI_O-rUWWJIR57uevaU-LlHrTfu5GqeNYbz-K9mfN4FPlZOPnklBM11P3S_LY27tYmezO1QZeiX_tviJFaDDvzEuN_IyOsZ2AScfIE_w9KVjq9Wa_Pw5t28PWXEv8PLZA6J5tHNHg_CJJkhTeqYM3i7Ts71tdcCpIHpnouBAPzIAiCVuVeywEHcehF-emocsarCi8Ng.jpg"
     },
     {
-      "titulo": "KIT 2 CALÇAS JOGGER TACTEL COM ELASTANO MASCULINA CASUAL #anúncio",
+      "titulo": "Kit 3 Camisas Polo Masculina Malha Fria Gola V Slim (M)",
       "loja": "Mercado Livre",
-      "preco_atual": 69.88,
-      "preco_antigo": null,
-      "link": "https://melila.me/qBvhAcl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/Tf03q6KYQRkWMgDdPrsf-EHuUVbV-772Kj1kOkDXrjuymOOCtFbtO89GfZzDc0C75Ki0t_eeJO0UlVD65CWfBCTxoUAx1XcL3LjiZeHKSENw8x1xLZAuQ3G4Pz-unKlW_FxL6RUET9YJKd70l-LvWA_hmo9yTMqJdm1atr4-L3oOTiKbbe28pCWPQ3mPhemUR8jJSosUlLa9aXvAcAFza-I3Q_r9CY7_scE7dgMLdzmhSyxs40X1OM1Q_tX3fLoIbifc2xYg547jbSIUHaWVrFJt1WX6pYhPTeFVjA-uJMwQYfE05BX4w5RSi3EICuEmoiirMceWsoq6MHlLeAfzcg.jpg"
+      "preco_atual": 138.64,
+      "preco_antigo": 172.0,
+      "link": "https://melila.me/N2SpVHl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/YwhC5IrWIGsO-ClfJy3_XdEa9GyVeN14i6UPv-1dP8gwuZk1ZTx8IP1JbNV9dJByJcCtZRUsU4P7UIx6F63hhvDlPHRM1ZNIaA8WZXKducaIcuKVoyzLXHTfGp52K1RPtjK7wL6XeisrDVZeSnNsNZsSRCmbPFNpXcJ_R84PoQB8kyzBBBkKoMH6E-iVIV3uYK9JK0fymqsUo4NUXCjNfFrhey2BRaGgKqP_LWJVAJ_bXFBHIEc_rYxMSZ_0qSH4O5a_OSdlKgGD-wLiBTwFE3KUSJGiNe5U5Wm2-tCmr96zDgXX9dJCoKHI3oPugeTmzOxl17zlQ_wzdXymdNkhgA.jpg"
     },
     {
-      "titulo": "Natura Una Corretivo Liquido Cobertura Extrema 24h 8ml",
+      "titulo": "Loja Oficial Azzaro no Mercado Livre",
       "loja": "Mercado Livre",
-      "preco_atual": 59.0,
-      "preco_antigo": 83.83,
-      "link": "https://melila.me/uFdXqYl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/bg0ygcvnFletpIeusA0N3FsQ7vbGVoStPv1I2wp9RWCmmawWVf0MKDw3HbZCDExXVS9QCX_Kc3Cfzc8PDIcRohslMsJPXH0ri86-O-DaFvRD98OTgl_fCH2gPS0Ia846zkN37mZMQp8ZgBN9aPIWt8mVEI8fXZP12CX30VgGbW-Y9PawW1SVz81RxvqQDzdiryDbARS_5mRfb_6V4aEFEPGFc3h-Tc1AQhOcS014qVylcD0KIOi1cbLjp6Orbj3YX20rUlRc9BAKbjRrKPuydDBDrGe_beGC9qz3sb8ekBLP-gk7hKvabnWiriswZLwrPbNT2l_lJZ6du-PgmeooqQ.jpg"
-    },
-    {
-      "titulo": "Máscara Nutritiva Capilar Elizavecca Cer-100 Colágeno 100ml",
-      "loja": "Mercado Livre",
-      "preco_atual": 70.0,
-      "preco_antigo": 281.64,
-      "link": "https://melila.me/TrIvSLl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/PWvALQIsiP2Cw-KEkjL2FIoaKJNkqq2-uHZ7__ZHkSTbibIx6iHxsQZXj7e1zGW_uQy1rSU4Idx-4clGd0YPhNcmfy-Gd2y3vuCs1D3zG23tNZdpuAzSoHkhFbCvUj2DsjXmnRDvOpphTcwp5zILJJ77non663AaUmKjQmyFEXrmq69JspB6ndznqa6ISLJrmgH2I3S0MYy8FgzcOGDLqLg8O8sqpc9b-6J7KdRlijieoMYXcmuNBkrcBgZVusgj3l096FlmqnIfXPQhQX5ckDlBPtBD6wKF3mM4Jpb0_H7poVnJRNKYIlduUWYiOsJPYmM-Qhq1iL8OWKquEgBvCw.jpg"
+      "preco_atual": 473.32,
+      "preco_antigo": 799.0,
+      "link": "https://melila.me/NBw6Xzl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/L_Dl-Fwm9yDBAsPURk8O6zTAdvZdHIyxqrpcHZTBKUZ9ZqKXeDuCZZDxOEx8JzKx0wS7WokF1sbOHsOUBk3lrMD9sZEpdWowI4jbTfUmcrXPvmoc40NB6YttR2s3TR2F3gh-cFOB5VIxzRoAVOSSFHk1GrC6sJrmI0Sx3IGEoGjmARVUvwkQ5IJDZN5x3Z80UK73GPt1Z4tf3SEhLxW9JdrcyelwSHPfUxFUkkYho8N4Djn--c7yeyB7HnegDadcZDRqqW-0E2r-WiLeWG6NQwbRusFaYGO7kHLozaF9Oy8cSicYPcB0K5TVHGTkA8ec4ZSt0B93W51kjYK6lGR4dg.jpg"
     }
   ],
   "cupons": [
