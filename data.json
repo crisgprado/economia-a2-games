@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T11:34:04-03:00",
+  "atualizado_em": "2026-12-16T04:17:12-03:00",
   "gratis_epic": [
     {
       "titulo": "Skull and Bones Deluxe Edition",
@@ -99,6 +99,15 @@
       "link": "https://store.steampowered.com/app/1888160"
     },
     {
+      "titulo": "007 First Light",
+      "loja": "Steam",
+      "preco_atual": 169.95,
+      "preco_antigo": 339.9,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/aad446acbf1a98a8454c0477e67b3b1e663c4f90/capsule_616x353_alt_assets_6.jpg?t=1796919836",
+      "link": "https://store.steampowered.com/app/3768760"
+    },
+    {
       "titulo": "Resident Evil Requiem",
       "loja": "Steam",
       "preco_atual": 170.43,
@@ -106,18 +115,74 @@
       "desconto_pct": 43,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
       "link": "https://store.steampowered.com/app/3764200"
-    },
-    {
-      "titulo": "Palworld",
-      "loja": "Steam",
-      "preco_atual": 62.29,
-      "preco_antigo": 88.99,
-      "desconto_pct": 30,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/c7db8cafc3678e0b64bdcfb9cb257997a51db11f/capsule_616x353_alt_assets_4.jpg?t=1797307552",
-      "link": "https://store.steampowered.com/app/1623730"
     }
   ],
-  "ofertas_canal": [],
+  "ofertas_canal": [
+    {
+      "titulo": "No Mercado Livre!!!⁣⁣​﻿‍‌​﻿​‍​﻿‌​‌‍​‍‌‍​﻿‌‍‌‍​﻿‍​​﻿‍​​‍﻿‌‌‍​‍‌‍‌​​﻿​​‌‍​‍​‍﻿‌​﻿‌​​﻿‌﻿​﻿‍‌​﻿​‌​‍﻿‌‌‍​‍​﻿​‍​﻿‌﻿​﻿​‍​‍﻿‌‌‍‌",
+      "loja": "Mercado Livre",
+      "preco_atual": 56.91,
+      "preco_antigo": 79.99,
+      "link": "https://melila.me/QNsv21l9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/omvW-HEUusJRyn2KYJ18wOAkcMwnuMIUEfRnCEoVt10Bxd8GAM8V1Ymba2r8Vs26gjljHsdbvhsIUadrtzkXhrISKoGdriSRMcQDEXnwzlQPyW5c8N0Sjgiv-hKddMttT48Ba8UuBHTiQhMkRSZkZyqyqW80kQWbc0QrIdBVHWP91JPXI2bBg_wFYKw-O7GhTiy79bm1lP0Ju8Uq86BPUKdeHnDRYZeZLYrmUE8v_YXBQLX0iSkoTJ4dsvBc1o0OhDkval1BuwZEKCoCq1-BlWmgg-vAh_loDatdzf6wBWKRunMUKgfq8XsL9TkxZxzwchI5vofyCsJ7-m9M2RWGrg.jpg"
+    },
+    {
+      "titulo": "kit 10 potes de vidro herméticos 640ml com tampa de 4 travas aristus",
+      "loja": "Mercado Livre",
+      "preco_atual": 84.4,
+      "preco_antigo": 189.99,
+      "link": "https://melila.me/DVoWwEl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/ocTlTu5jxY6MrFGc_rQJN0gV-0RTZgeiz9P81jXsPBLBoyk6QtuuJELmocmlOnEGidzXejH1NR33G5I9E9Gu15-jvxCLPZnT1g8xbxsfTcX_hc_hKWzEa6PnuD7pRc3NIkZ_NYZpqS3cK7al8g4I-yiQzYSNDXAPbMmsyAXfupcCIQKpUgsVbd0C9s0KQBRDGVRcHZHncaxM_NeCbbp63HVF7a9AgD6IlJolcDukCem4xOhHms1ts8fj4eKS33awDdbmxz1o8irjzAhI3pessMWb0IrcV1vgDwV4u4dv2yyYkiDSdYUoVZd7kkduogj1dSIxbx2rnXTGe8en2H8atg.jpg"
+    },
+    {
+      "titulo": "balança digital corporal de bioimpedância bluetooth",
+      "loja": "Mercado Livre",
+      "preco_atual": 22.39,
+      "preco_antigo": 29.9,
+      "link": "https://melila.me/tZzPiZl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/dVWftupTmbh49liZxIZdsC5gsbDR1PspEbW8B4EjrykFqqW6leckcYJRhF4vyRsKIHGFI-hmUTAXuSHiBsZSRgwvUcZhTZtLrOYm4S9SgGKwdhQA0-5E7cIwL2CbSLuWg_JojLcxppOjO2Id-HD9JnPJ1bfTD77r4FQ1bif47sYC1QDkKVDLY0VHtf31me5kov04SguDrvWblovFonMu9CWWyoYX1-ngj4uPZ67aGgVu2GImUI54RxoZxK7czjNFw18wd4yG3yUIng13eUsVc6Gi7ht62Ht3paICWA1appAExWHRgkwE24iEI1P-r4c-f_9ZxK6k0p4kqE4Yk2pbNQ.jpg"
+    },
+    {
+      "titulo": "👉 Gostou da Promo? Reaja aqui com um emoji: ❤️ 🤩 🙌",
+      "loja": "Shopee",
+      "preco_atual": 69.9,
+      "preco_antigo": null,
+      "link": "https://sshopee.me/1AA7Wcl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/F2QFt4L9f8wbmX0JRo43gOOphgajjSF3Z25Bs68VjcrTX2ZmLBne2t4W-6yZiCuZDhyH9oXc7jWe8LxgNWw998VK5U6aC4uDA5rsQ9IYjevk8L16Axjz4FPMA7YBTIvkn5JZ2OcKgcMXnEKOEYDJ4a-sMADIPkMDBpyvzzUCnzb5LiXkN5jSv2451uSbxNF_z81-vo-v9AU926LhTi6mxt1oqxDxLha-r5aNVYTjsl6UZcoNZuIlPTGQ8iEqvyVFjKAUmJPsQO5PLSvX-cHi7WbbQzO11S7KnmR4YVCToXsT1-Nv4YIQi9qJ82zXr-UuE1E1bwA1a_BjF9V0V6zDpQ.jpg"
+    },
+    {
+      "titulo": "🩷 Kit 6 Macacões Bebê Infantil 100% Algodão para Menina Macacão com Zíper Vira Pé masculino",
+      "loja": "Shopee",
+      "preco_atual": 128.15,
+      "preco_antigo": 149.9,
+      "link": "https://sshopee.me/U7zkiCl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/awGWN4sGlEurpnJ8q5njzMcRrefJY8dOMikqHnUsIauyY60MWuS4PukTbf_0T6WoU_vHMyQmlkDHk1_7qfwGEv2SZu6VZiqIvAqTltuY-N092cGtcm4L7ZwW82J9o8k8BkNwreJBzv5i82Hk2yCtRkp-1nOWbWmL_FQFmyGZScqjpoNA_s0Q-O6-ryQGN9A8_bhoQPGo9_CQIaJLLP7b4UFyhu6kwDT1_O-0gxidmkaBUMIfUJoSgcUzdp3RMsFfyGIUtFzXzxWoq6Zs2UUK-Cx6x0-opcZbsT7exBqyaYAe0gyeqgZ45MWmVDe0ONQK3n8z9YphxTJLKOt3JblhXQ.jpg"
+    },
+    {
+      "titulo": "Kit 4 Panos De Prato Copa Algodão 60x40cm- Grafite Atoalhado Grafite E Branco Listras",
+      "loja": "Mercado Livre",
+      "preco_atual": 35.99,
+      "preco_antigo": 76.57,
+      "link": "https://melila.me/1Dv3gYl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/a_4S6Lp90bh9ryCy20CXBXVLtEF3ziVSj0WpKCMN4_rsXBGK81Ywu1dyW6xuLxjnCKmEYOpL4GtXW00yIazms5ZXdAmfbw8kTyVwIlvFOS0FpzS9iNCVA4Ej60-VoUzUlbz-a8YG6bm1MwkRUpqBOaTNiPW13QF-dOViu833dfkTCFG-kGu_GNYAOQj-uClnVEP76cg9OtN1_tdo21w_KMlSJRxnamfItov9BXIDxYY-1pwj5NVVZ0BdpszsDuzSN6DrGhAKMGnik0onbtlqS5TOtzSJSui_3m0gNA7Lq-q7TUBMitSK5pijK8dF72uztvJuFGQqR9psL4tEyaGJ7Q.jpg"
+    },
+    {
+      "titulo": "🔖 cupom resgate abaixo do valor do produto",
+      "loja": "Mercado Livre",
+      "preco_atual": 78.75,
+      "preco_antigo": 139.9,
+      "link": "https://melila.me/IEslFOl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/TcbhGFcHhqTuwtvw8P-4cbFEW6L_D2nWmLTNx4jEWLzAC_47AzYGNYg1PCDZKCPPnXnpKBR-fTXyH5jji6ncmsxn3wUSAYDtZutf-24UZ9m3O4Jl2t2eclL72EBy7DX5Z-zg_68AA7cVIZvWkrXxIOD2RWUwu9BRnQwg6ihbh_Qwhw5cbk192SUtfHAYb7v2hz_N5Kc5njdQkqX0Ia7ZX-bwqZ2S5SGgas_KaBoAg5RgX79vVzgCLeDszvx2o3Kjhw2gi6JIP3DOv8Yc_rLZCmJowCAZvgwF5q1LPLLHCIaHPWfm36cy_6Fl5rpsZvCILTaqKzG_FRVxa8cqA8yQIQ.jpg"
+    },
+    {
+      "titulo": "🩷 Kit 2 Pijamas De Amamentação Para Gestantes Pós Parto",
+      "loja": "Shopee",
+      "preco_atual": 83.04,
+      "preco_antigo": 140.9,
+      "link": "https://sshopee.me/mgpWw0l9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/fpFoq5g3k0ksRJvZkoUHD76L5Hi2GVNTCUj1B7Fv_pfWTpY8cirENtLbbdnMEIrpIIV1zfSL-DZSR7tY4j9ngpAy6EHzo2yiZ4f0MgV2roo64NlTkoX4ZxhdPIf7798May7EBBe_EqRdWrRIECiPbIWuy9MkVc173xzxZYAYLsjo0L0EzIC41Ll7iXSHTuzeDmZkr--CpUuAKhH-7xw_Z-VSwtDQuub2S4HzhsknCnT37AQpdmGVf91yI-TZKWcTj2TDG5aQC3vFCZ34lHvDdsb12ZjtNlvfbmyh3GgtfU9ty3-4K1YhhWsEkl5F9f35dc9NI3ml9V5hb7bHbBo_Qg.jpg"
+    }
+  ],
   "cupons": [
     {
       "loja": "Mercado Livre",
