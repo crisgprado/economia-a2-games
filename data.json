@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:53:07-03:00",
+  "atualizado_em": "2026-12-17T19:39:47-03:00",
   "gratis_epic": [
     {
       "titulo": "My Time at Sandrock",
@@ -27,67 +27,40 @@
   ],
   "ofertas": [
     {
-      "titulo": "Dying Light 2: Reloaded Edition",
+      "titulo": "Yakuza Kiwami",
       "loja": "Steam",
-      "preco_atual": 24.9,
-      "preco_antigo": 249.0,
+      "preco_atual": 9.09,
+      "preco_antigo": 90.9,
       "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg?t=1738590788",
-      "link": "https://store.steampowered.com/app/129576"
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/afcac448bb5f508b7e75b8eff7cb8b9431dd721a/capsule_616x353.jpg?t=1796997636",
+      "link": "https://store.steampowered.com/app/3717330"
     },
     {
-      "titulo": "ICARUS",
+      "titulo": "Red Dead Redemption 2",
       "loja": "Steam",
-      "preco_atual": 10.99,
-      "preco_antigo": 109.99,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/948f601041a519520c966ba0d5d43a6559ef1a59/capsule_616x353.jpg?t=1796853765",
-      "link": "https://store.steampowered.com/app/1149460"
+      "preco_atual": 74.97,
+      "preco_antigo": 299.9,
+      "desconto_pct": 75,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
+      "link": "https://store.steampowered.com/app/1174180"
     },
     {
-      "titulo": "Spyro™ Reignited Trilogy",
+      "titulo": "Cyberpunk 2077",
       "loja": "Steam",
-      "preco_atual": 21.99,
-      "preco_antigo": 219.9,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
-      "link": "https://store.steampowered.com/app/996580"
+      "preco_atual": 59.97,
+      "preco_antigo": 199.9,
+      "desconto_pct": 70,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/a757b56d2078be8b09a04e2ad531f1fefafaa129/capsule_616x353.jpg?t=1794474878",
+      "link": "https://store.steampowered.com/app/1091500"
     },
     {
-      "titulo": "ASTRONEER",
+      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
       "loja": "Steam",
-      "preco_atual": 8.89,
-      "preco_antigo": 88.99,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/18746937aea1c0d79912170dbf2c7680b4c5443b/capsule_616x353_alt_assets_0.jpg?t=1797445319",
-      "link": "https://store.steampowered.com/app/361420"
-    },
-    {
-      "titulo": "Assassin's Creed Valhalla",
-      "loja": "Steam",
-      "preco_atual": 19.99,
-      "preco_antigo": 199.99,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg?t=1795528347",
-      "link": "https://store.steampowered.com/app/2208920"
-    },
-    {
-      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
-      "loja": "Steam",
-      "preco_atual": 29.0,
-      "preco_antigo": 290.0,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/a50922cbeeb56493c347345af498adc585064317/capsule_616x353.jpg?t=1738590604",
-      "link": "https://store.steampowered.com/app/1150220"
-    },
-    {
-      "titulo": "Red Dead Redemption",
-      "loja": "Steam",
-      "preco_atual": 99.8,
-      "preco_antigo": 249.5,
-      "desconto_pct": 60,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/8f73dc378141e642d00e40484adde709e0ad33cb/capsule_616x353.jpg?t=1781132266",
-      "link": "https://store.steampowered.com/app/2668510"
+      "preco_atual": 137.0,
+      "preco_antigo": 274.0,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/capsule_616x353.jpg?t=1762888662",
+      "link": "https://store.steampowered.com/app/814380"
     },
     {
       "titulo": "Grand Theft Auto V Enhanced",
@@ -99,13 +72,13 @@
       "link": "https://store.steampowered.com/app/3240220"
     },
     {
-      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "titulo": "Grand Theft Auto V Enhanced",
       "loja": "Steam",
-      "preco_atual": 128.95,
-      "preco_antigo": 257.9,
+      "preco_atual": 74.95,
+      "preco_antigo": 149.9,
       "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_616x353.jpg?t=1748630736",
-      "link": "https://store.steampowered.com/app/1888160"
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "link": "https://store.steampowered.com/app/3240220"
     },
     {
       "titulo": "Resident Evil Requiem",
@@ -115,9 +88,101 @@
       "desconto_pct": 43,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
       "link": "https://store.steampowered.com/app/3764200"
+    },
+    {
+      "titulo": "God of War Ragnarök",
+      "loja": "Steam",
+      "preco_atual": 149.94,
+      "preco_antigo": 249.9,
+      "desconto_pct": 40,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_616x353.jpg?t=1776465233",
+      "link": "https://store.steampowered.com/app/2322010"
+    },
+    {
+      "titulo": "ELDEN RING",
+      "loja": "Steam",
+      "preco_atual": 178.42,
+      "preco_antigo": 274.5,
+      "desconto_pct": 35,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_616x353.jpg?t=1790290043",
+      "link": "https://store.steampowered.com/app/1245620"
+    },
+    {
+      "titulo": "Baldur's Gate 3",
+      "loja": "Steam",
+      "preco_atual": 129.99,
+      "preco_antigo": 199.99,
+      "desconto_pct": 35,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
+      "link": "https://store.steampowered.com/app/1086940"
     }
   ],
-  "ofertas_canal": [],
+  "ofertas_canal": [
+    {
+      "titulo": "Organizador Multifuncional de Maquiagem Giratório 3 Andares para Pincéis e Joias",
+      "loja": "Shopee",
+      "preco_atual": 19.99,
+      "preco_antigo": null,
+      "link": "https://sshopee.me/8P77kCl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/RcfjqU6fvMiULYbM0KIXsovZq6yoBgbexSd4evFr47mejydTTaFqTqjLy616JLG-9I-rlAQt-29zRAGC01kLsLpj6d6hKy5IHqpbA4PWxVdvUr8y2spyTemDAdx0SqOFyjZvJ8naO26nwF9SA8wuQLtN3cxkl88rNCy4gXzg2JxrOezu6H2e3GqDScNUXxbfLmgaLtC6NENNSRtnckiCf7G1IyUZTNB5kHS7mKDGlnc9pzJbQOQt0XP8NXh0qCPRm9LObTVYOEy1JK7LCbF-201yxlEfaHc78l_WFFQSYHIcsHUYy6L0MAX3ptxFnkCurRRvIT-jQD9WnD_OwP2TwQ.jpg"
+    },
+    {
+      "titulo": "LIQUIDIFICADOR BRITÂNIA DIAMANTE 1100 – 2,6L",
+      "loja": "Shopee",
+      "preco_atual": 88.35,
+      "preco_antigo": 142.5,
+      "link": "https://sshopee.me/8xa5QDl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/r3-csb8CKF9yzPSw3lcKQ4lQsxiOmECGOGtX73Ixi7iz34HvFOVsdvzJ9dA-LNCCCkZDsaAT9MgDjFXa0JgHII5P_w9ySEqTcU-76VulfkDtlCSEhpxOQ0IwjOVcYGreyGxvokXpJ5e8VzncGGcafBAv9IhRhuGm4OAPzXFit48dmWUSk0a5LeNjrJQgP8DtBYA-ymXRBLOmBmQGO7bIwXxfCmNWyv_w3OADT9KquXK0QnIeKtFzbebwm6stGViODyjr1hfX5lszrQGnZa8PvBzi4k2lqRC9WfD-GGjBD182OWiCIBNvhWmYFr-Di8fmSNjisgAP_3hxfSDahOXbTw.jpg"
+    },
+    {
+      "titulo": "Bota Masculina Caterpillar Adventure Lona em Promoção",
+      "loja": "Shopee",
+      "preco_atual": 69.98,
+      "preco_antigo": 159.0,
+      "link": "https://sshopee.me/iK3kcvl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/SmjrQjiiLHjN35EIlWQsp0yf-InuV545gdonOon6l9RGxb9-7v95LCJ4F4-3vbJv6CpW38NV-8bfraaM7vDkqhE12HWI7VNkrQLDi8a_2DWZ-st0CUecF5RiUSbVeKUFLpLwCboPKsHFKOqTgfpvPoLwmB1cyn2LS4uY0nbmATf1hKdIJhveB31HyJ8plAx8qAK7M8SduH5CuKQr37djnuqt2UV2QimTfgGFfcUEX8G_jcxA7kEy2fShdQ03OhSl6Ef0LAxMko862POEBnoZx0oosJ4esumDLcP74GNwQ1GG2PrMauivoZfeXCJOMB2dEOro1zxM5LDI-1qjXzH9Ig.jpg"
+    },
+    {
+      "titulo": "Paleta Ruby Rose Honor Glass Glam Selection Blush Iluminador E Sombra",
+      "loja": "Shopee",
+      "preco_atual": 20.69,
+      "preco_antigo": 24.0,
+      "link": "https://sshopee.me/28E14Tl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/GPh8qYE-1082xS-BF298WhD7d9_UFrwGjUTHMr57u4mvTeBv8z4jsUpheRVuUwXIgSHvRmLY3MSWVEC3fzvrRl3CY_ukvSn7Blx3Oup87W-y4TqkfxmvVwS67a72-SMf4DQ03aIVE4zfHdXU0ZM6qyz0iljrMKT7_6vFfAyIMbN5BVANvTwi-duzlnOT4W-niRUhNG_YYsEmSF4821-pD0L9OkY6o1KobNrkSTCPFhToant7uoiaRPsR7w-NizdPH0aBpqP0fev9gG82eNEyLD5qxmI2hIPJ1ECjevdRyniblH_BodBxeX6KhyTDpN3bt825Yc3xlfnRBVITzY1FOQ.jpg"
+    },
+    {
+      "titulo": "Pistola Elétrica Para Pintura Pulverizador de Tinta com Bico e Compressor 400w",
+      "loja": "Shopee",
+      "preco_atual": 149.99,
+      "preco_antigo": 170.0,
+      "link": "https://sshopee.me/xehVBol9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/XRHpE_I-w7a1GFzxy_0clp1TDpZOD97flxRtCrWGCcw9s2FpMTtRpmsE1R4-rftmsAweQ6d-tC82zz3_tGL8e8Ajl8ANd_n6q9XKwpww00MOXwZ_VvnEuSwB8Ux1ub_lqxjipHAR9mWh_g-BCr_zrrpGtMabW6EiVCHXomWeZVLIn6YAruNsmCPctBKzryHs7YE-hzbuOWQZyY_2gz2iwBGRsWLK9BO4LyEVrygAAy2s9FsE4eXs8XZALbusoBTMtB8c9p7EynaGuTIXitnMk8SLYVdtgCZkJLQEGn3mQ91kgl-UcQlPg5QNMBnLrupxjdNSaVvKkz0FlP4wfJlpKg.jpg"
+    },
+    {
+      "titulo": "Kit Colcha Solteiro 2 Peças Cobre Leito Matelado Dupla Face com Porta Travesseiro",
+      "loja": "Shopee",
+      "preco_atual": 54.9,
+      "preco_antigo": 81.94,
+      "link": "https://sshopee.me/614cB1l9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/RXwiysiZkHeXU5sHOpeiYmvj34HZADRq6TU8h_rqxelHZAUzMC_A3L0o7ko4p9-tVyFXKyqFFvkAAgdlqE5YeFFW14ZuF8CVddrjnvuZ71A44NSTrjclb1LRSeolww4MJPXEmk1q8Njk0-ZYWYbMLjHT9cdYtrv6SlzAw_hJO2g8WUfTv3BNQ36935cOiFFR_4EGDmsToo2V9fzwUfejrnVh_N0tyW3NQYysG6ayfXXaSxcLsEWESZvRqucmSOSgc0_HXkQgTOvO0HywwW0DvgTcWVQzTLz8iBKpfeoN3vY1cdSIu_GuTI1vlNOdR1LdULSSnIQUCFIR6GPY9xEYvQ.jpg"
+    },
+    {
+      "titulo": "* Modelo retrô com aro 16, ideal para acompanhar os passeios das pequenas",
+      "loja": "Mercado Livre",
+      "preco_atual": 552.9,
+      "preco_antigo": 754.99,
+      "link": "https://melila.me/5eMJJAl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/py4DQGusTw8_KikkO9Iu9HSMYxUHQeGGjKT39kgUCIfqpZ1ReCqalhSpI83iY-dJ_ePFBPN_UCaysR6KvCvx4n1Yovk7cKb1X4M8REt5amsLs7OchYf20sUE6Jwc2j-pxzVZOOPpjhc8MYP3BzDNQMzv0yqmBjyXqeCE4h62fzgztj8lEaqfz9VbnNiY7_WD3nVbHkJ3Ie6WFH92zKY3bYDXNAVOmNJrQuRywftDR02DCyHKgvfJ38JjzFNbsj8mxnbishkX8FdeDS32X9BzCBCkrEJh0ndegX7aGcefjmqc9xDwXBRoyXb2xxK1H8DrcXv4j3_SUlg_pD_GkVz-HA.jpg"
+    },
+    {
+      "titulo": "♨️ Air Fryer Oven Philco, 12L, 1800W, 4 em 1, PFR2200P - 127V ou 220V",
+      "loja": "Amazon",
+      "preco_atual": 419.0,
+      "preco_antigo": null,
+      "link": "https://amzzn.me/CxO81Yl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/Wf_qbHgbExwNqi519vOMdT6ujSl87wBTg8IeCDupfhci5iH-gacc3FJPmQSMl8YkuqtmT4IX-0r_0AdS-_FJdenzi1nkkG0twLhj2Fvk_CelhHbd4WVrlm-HxtavDzzs_u4rY7clf_uV1pCKUNDrkgIIulS4g1ORsCJfAfO6ITqli7hS8oCPE5z8ZnlvXpttiD-0T2TjxczfecqX7rrHffWfA8jXwUrgI6fJSkWj44LRWIDQAQlgUyfFK-XSAjgTINseOXIkdhEOoXzidRNv1XXWD683qRj-v-JRTY9E-NxpC_rdrDl3rXP5Yj_-yFO7W88inogDqYsfTLH7RrKrQQ.jpg"
+    }
+  ],
   "cupons": [
     {
       "loja": "Mercado Livre",
