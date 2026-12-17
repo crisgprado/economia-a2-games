@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T15:38:47-03:00",
+  "atualizado_em": "2026-12-16T21:44:07-03:00",
   "gratis_epic": [
     {
       "titulo": "Skull and Bones Deluxe Edition",
@@ -45,6 +45,15 @@
       "link": "https://store.steampowered.com/app/1149460"
     },
     {
+      "titulo": "Spyro™ Reignited Trilogy",
+      "loja": "Steam",
+      "preco_atual": 21.99,
+      "preco_antigo": 219.9,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
+      "link": "https://store.steampowered.com/app/996580"
+    },
+    {
       "titulo": "ASTRONEER",
       "loja": "Steam",
       "preco_atual": 8.89,
@@ -63,13 +72,13 @@
       "link": "https://store.steampowered.com/app/2208920"
     },
     {
-      "titulo": "Spyro™ Reignited Trilogy",
+      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
       "loja": "Steam",
-      "preco_atual": 21.99,
-      "preco_antigo": 219.9,
+      "preco_atual": 29.0,
+      "preco_antigo": 290.0,
       "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/capsule_616x353.jpg?t=1797034079",
-      "link": "https://store.steampowered.com/app/996580"
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/a50922cbeeb56493c347345af498adc585064317/capsule_616x353.jpg?t=1738590604",
+      "link": "https://store.steampowered.com/app/1150220"
     },
     {
       "titulo": "Red Dead Redemption",
@@ -106,18 +115,42 @@
       "desconto_pct": 43,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
       "link": "https://store.steampowered.com/app/3764200"
-    },
-    {
-      "titulo": "Dirt Town",
-      "loja": "Steam",
-      "preco_atual": 63.99,
-      "preco_antigo": 79.99,
-      "desconto_pct": 20,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/6b3fb8889b7b02b2291d818b4983a43496c45fa7/capsule_616x353.jpg?t=1796392453",
-      "link": "https://store.steampowered.com/app/5275590"
     }
   ],
-  "ofertas_canal": [],
+  "ofertas_canal": [
+    {
+      "titulo": "Garanta pés confortáveis e sequinhos o dia todo com esse kit de meias Puma originais com 70% de desconto 🧦",
+      "loja": "Mercado Livre",
+      "preco_atual": 58.98,
+      "preco_antigo": 199.0,
+      "link": "https://melila.me/x8Am2Fl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/Jyx3YTmw3Ci5t0XTzIMOK7VclRaZREVd-y_2VAP4JXvA9rzP8IY76hukTMux4SICId7HH_R7MDRo42vWvw18adV-AAwfRIFDQxhH8mAGgsVdrEUykSem7w2WoNc7pDMonwA67luZzvB4yCfGgDyyzybaNSBvy7Mk1HRsUhDSZzVhA2jeEknAxoSV5SBNryhR1jqelCtznHW6y2SooNBZEyn135HbUTsM-iMU1DauZ4FirgDm_MnaHshurllrOYaRzP2REAj9cdxuz-zV2g-f11S2f-O9TerZh5_ssQhr2pxOzpjX9WvnGkpllsSJTFdjY47gWMaFaFHD6ty1YtS6fA.jpg"
+    },
+    {
+      "titulo": "📦 Compre no mínimo 3 e no máximo 10 unidades para ter esse preço",
+      "loja": "Mercado Livre",
+      "preco_atual": 84.29,
+      "preco_antigo": null,
+      "link": "https://melila.me/CMVzkjl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/c-xgsrmbY0pVru4PRXUQa64xK_EUKgf9g3u9sKO28SMqFv9S-zV-DY7bCCVivegeh4Uyi5G_AXcSpJug8RW8zfNaEbeK7ba69eFYv5XMGydiTMFH-Wk7ZZXMEDQEeYXRHosSqFbSDuVO0RYee5wRAUUKnWL8hyut9xYVyMGGugSlS1qwGiSYLRXWdWqrLPafKSh1gM_h9Jld6yEvizQpujDXzhNPkRy3uJbDnbHAeJmDB82uUEQ8EKO_dSpy9gaUz0-2gOn3wKGmOmXZ1tmrhr-SGa7b5i7W4D3DV1Ha5Lvel1r7b6mOaheWpF-Qp-0od4kwyOM2_4Y_7G_-_Y36JA.jpg"
+    },
+    {
+      "titulo": "🎒 Três compartimentos para raquete e acessórios, em poliéster reforçado e com alça de ombro ajustável",
+      "loja": "Mercado Livre",
+      "preco_atual": 78.97,
+      "preco_antigo": null,
+      "link": "https://melila.me/kznTGel9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/GlkxpEf1FQcg6yXRVmRR1y8H2TAPi7gy7fScu5fwSh49Kspx8Zkv-zICoThVseLugb25XXK1xwahymy8aObDUIf1OHRGkvnTsZETnJBWuWvfH6udkX6tDqoSB1pzFLpIG46d-HQQ_ZHJ4RzmnVkZ5a94QrQRPU8DDdI-MnWx7rUnsRN9KcgiTc_16zfyNPmxSm7rW4FVM0jceSSVO9HOEC_F43qrBdX7yD5fgpM_rcwEBgiP42hZzXn2N2-j72JQzbBnrysx4IOFcZjlrunTrhIW-22H9w85Xi1myQXHiHB1FWr8P9_UqInpOUuMTWmDKlRmT-ag5jkvi4r-byJVXQ.jpg"
+    },
+    {
+      "titulo": "Whey Ultra Protein Refil Chocolate 900g FTW",
+      "loja": "Mercado Livre",
+      "preco_atual": 62.79,
+      "preco_antigo": null,
+      "link": "https://melila.me/inFzTll9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/MLBVSBlxsZrw6ICBLm-DvqNNqKcmlINNonOVdU5xdU0Cb5Bzb_iNVRyZAB5RgryykOjT6LTcdFZuL437VSkavRoPMjEzMZx3yMpJ72SixYwdfGG3gNf5VoaIK2tmxu_UgU7rw2gDY5ug1wazitzDO6R7wdD6Ysh1oGqHYqhyKBSbwlVTyv1tMy9TjS1JUMlsFzFx-mdP4RnrkfZ5rLlW6jiGkkOqvQyP02witE1E_GfnbgewZIukXnI-jQWVnf2VM6jncl-vhjmkQqdoUqNj3gWK5AJd3XZMQTBDHm9mk4kNIlAvBG1u0jed2Tw1BD0fyNarR39TvzI2r5aArt9IEQ.jpg"
+    }
+  ],
   "cupons": [
     {
       "loja": "Mercado Livre",
