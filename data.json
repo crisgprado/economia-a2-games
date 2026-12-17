@@ -1,19 +1,19 @@
 {
-  "atualizado_em": "2026-12-17T10:57:51-03:00",
+  "atualizado_em": "2026-12-17T15:53:07-03:00",
   "gratis_epic": [
     {
-      "titulo": "Skull and Bones Deluxe Edition",
+      "titulo": "My Time at Sandrock",
       "loja": "Epic Games",
       "status": "gratis_agora",
       "preco_atual": 0.0,
       "preco_antigo": null,
       "desconto_pct": 100,
-      "imagem": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-      "link": "https://store.epicgames.com/pt-BR/p/skull-and-bones--deluxe-edition",
-      "fim": "2026-12-17T16:00:00.000Z"
+      "imagem": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+      "link": "https://store.epicgames.com/pt-BR/p/my-time-at-sandrock",
+      "fim": "2026-12-18T16:00:00.000Z"
     },
     {
-      "titulo": "Mystery Game 2 - Holiday Sale 2026",
+      "titulo": "Mystery Game 3 - Holiday Sale 2026",
       "loja": "Epic Games",
       "status": "em_breve",
       "preco_atual": 0.0,
@@ -21,8 +21,8 @@
       "desconto_pct": 100,
       "imagem": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/pt-BR/free-games",
-      "inicio": "2026-12-17T16:00:00.000Z",
-      "fim": "2026-12-18T16:00:00.000Z"
+      "inicio": "2026-12-18T16:00:00.000Z",
+      "fim": "2026-12-19T16:00:00.000Z"
     }
   ],
   "ofertas": [
