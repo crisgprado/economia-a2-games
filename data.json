@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T21:44:07-03:00",
+  "atualizado_em": "2026-12-17T03:51:45-03:00",
   "gratis_epic": [
     {
       "titulo": "Skull and Bones Deluxe Edition",
@@ -36,15 +36,6 @@
       "link": "https://store.steampowered.com/app/129576"
     },
     {
-      "titulo": "ICARUS",
-      "loja": "Steam",
-      "preco_atual": 10.99,
-      "preco_antigo": 109.99,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/948f601041a519520c966ba0d5d43a6559ef1a59/capsule_616x353.jpg?t=1796853765",
-      "link": "https://store.steampowered.com/app/1149460"
-    },
-    {
       "titulo": "Spyro™ Reignited Trilogy",
       "loja": "Steam",
       "preco_atual": 21.99,
@@ -63,6 +54,15 @@
       "link": "https://store.steampowered.com/app/361420"
     },
     {
+      "titulo": "ICARUS",
+      "loja": "Steam",
+      "preco_atual": 10.99,
+      "preco_antigo": 109.99,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/948f601041a519520c966ba0d5d43a6559ef1a59/capsule_616x353.jpg?t=1796853765",
+      "link": "https://store.steampowered.com/app/1149460"
+    },
+    {
       "titulo": "Assassin's Creed Valhalla",
       "loja": "Steam",
       "preco_atual": 19.99,
@@ -70,15 +70,6 @@
       "desconto_pct": 90,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_616x353.jpg?t=1795528347",
       "link": "https://store.steampowered.com/app/2208920"
-    },
-    {
-      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
-      "loja": "Steam",
-      "preco_atual": 29.0,
-      "preco_antigo": 290.0,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/a50922cbeeb56493c347345af498adc585064317/capsule_616x353.jpg?t=1738590604",
-      "link": "https://store.steampowered.com/app/1150220"
     },
     {
       "titulo": "Red Dead Redemption",
@@ -115,6 +106,15 @@
       "desconto_pct": 43,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1779840172",
       "link": "https://store.steampowered.com/app/3764200"
+    },
+    {
+      "titulo": "Palworld",
+      "loja": "Steam",
+      "preco_atual": 62.29,
+      "preco_antigo": 88.99,
+      "desconto_pct": 30,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/c7db8cafc3678e0b64bdcfb9cb257997a51db11f/capsule_616x353_alt_assets_4.jpg?t=1797307552",
+      "link": "https://store.steampowered.com/app/1623730"
     }
   ],
   "ofertas_canal": [
