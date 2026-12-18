@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:50:26-03:00",
+  "atualizado_em": "2026-12-18T11:39:59-03:00",
   "gratis_epic": [
     {
       "titulo": "My Time at Sandrock",
@@ -36,15 +36,6 @@
       "link": "https://store.steampowered.com/app/3717330"
     },
     {
-      "titulo": "Dying Light 2: Reloaded Edition",
-      "loja": "Steam",
-      "preco_atual": 24.9,
-      "preco_antigo": 249.0,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg?t=1738590788",
-      "link": "https://store.steampowered.com/app/129576"
-    },
-    {
       "titulo": "Red Dead Redemption 2",
       "loja": "Steam",
       "preco_atual": 74.97,
@@ -72,15 +63,6 @@
       "link": "https://store.steampowered.com/app/3240220"
     },
     {
-      "titulo": "Grand Theft Auto V Enhanced",
-      "loja": "Steam",
-      "preco_atual": 74.95,
-      "preco_antigo": 149.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "link": "https://store.steampowered.com/app/3240220"
-    },
-    {
       "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
       "loja": "Steam",
       "preco_atual": 137.0,
@@ -88,6 +70,15 @@
       "desconto_pct": 50,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/capsule_616x353.jpg?t=1762888662",
       "link": "https://store.steampowered.com/app/814380"
+    },
+    {
+      "titulo": "Grand Theft Auto V Enhanced",
+      "loja": "Steam",
+      "preco_atual": 74.95,
+      "preco_antigo": 149.9,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "link": "https://store.steampowered.com/app/3240220"
     },
     {
       "titulo": "Resident Evil Requiem",
@@ -115,122 +106,18 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
+    },
+    {
+      "titulo": "Black Myth: Wukong",
+      "loja": "Steam",
+      "preco_atual": 160.99,
+      "preco_antigo": 229.99,
+      "desconto_pct": 30,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
+      "link": "https://store.steampowered.com/app/2358720"
     }
   ],
-  "ofertas_canal": [
-    {
-      "titulo": "Kit 2 Pneus 175/65R14 Continental PowerContact 2 82T Aro 14",
-      "loja": "Shopee",
-      "preco_atual": 460.0,
-      "preco_antigo": 895.15,
-      "link": "https://sshopee.me/zjdBryl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/cCs6GvW67sgWgchOocpERuWimKGfGyYdAqtKYyiaTimyQfbEPVP-ftqK3qEGf0h4AJLlUHAqd7IcB82uTGQF3AvTnT_yrfQnzD0si4Yd6FQbs07Ve6jZ7IVBKneGT_a2_0QLJzHh0bTkTiKkastft9WzDYwQ2hqqCIUBG_UAE4qG1NU8qL5Sbfv12O9NLfFplrjLsM33ZhPoFmTlsHYzgyCKSnGB0UPe5A8EDrJzsFEsLx-CmF-ZVXQQwPeKBU7M2_B3hlX_IyYejadQWE3ixBReaCWxnITeC1ik2CCIhK1P-O4VP8RjqGE_xWgxikA8v1WIK_NHMdLMSCufDd_m1g.jpg"
-    },
-    {
-      "titulo": "Casaquinho Corta Vento Feminino Leve Prot Uv",
-      "loja": "Mercado Livre",
-      "preco_atual": 48.65,
-      "preco_antigo": 139.0,
-      "link": "https://melila.me/U85MjRl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/FAHwYJLVbuUkTNIa7cXjap7nXDDUCP1vY_sam2HZXbNtMKg71yT8SCnPF7VB6-6Kkaa10kkm-9sueLBF8EBP5oLlI_LMRJr_z80pVecc1ZVlc2EynNF_A143MtqFOrM9Hnnau4yjsCgOvXrn5lBXOHSNMYoXCIbA2sL01M3f6wi1XDaLGLdCBflLWh_fEmmZpzQ-oOnUqilHezx_5V_akVZYL3g15Uof0ZbIJvdBI0xiUtPauQOu_5QSdVtIvpWo7alLMm4jjlxp9NuLeCOPIF_w1OBGj6bPR0gXB3xTuxy_KZuPZGTyDpKkZtN361uSl0ALrPzJEPpzcatC8zZchw.jpg"
-    },
-    {
-      "titulo": "No Mercado Livre!!!⁣⁣​﻿​‍​﻿​‌​﻿‌‍‌‍​‍‌‍‌‌‌‍‌​​﻿‌‌‌‍​﻿​‍﻿‌​﻿‌‌​﻿‍​​﻿​‌‌‍​‌​‍﻿‌​﻿‌​‌‍‌‌‌‍​﻿​﻿‌﻿​‍﻿‌​﻿‍‌‌‍‌‌‌‍​﻿‌‍‌‍​‍﻿‌​﻿‍",
-      "loja": "Mercado Livre",
-      "preco_atual": 315.99,
-      "preco_antigo": 599.99,
-      "link": "https://melila.me/1SNltrl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/vimLHmi75GSzv-7ZOZHz5cwErFijWSueVpmlc89QeBVLbnzWf7GOS2gOpIBoMfVX--e7rZ5tc_wGEGwJ4Rw6EoqD-vsj6_B6x8Orukz1v5Oz079ZSO8SgQNvvIzSXAMuHYe0iUFzZNTk8lW6F7WXJ-EgKlgzXQ9FlW9vnlrjO6eugPzC6UfyuRtFt0uUtXeJM-UZYeMgiMUZ0nLtxTocYvR_fPO1m7UsEuNxjwDzYY2h-_5R-lFrpZAZzjxlALxN0BRoNV4Yp0GfQjM2LrmsF1XwdFSWqv5n1iyWY6j8cuFsi93RcLtD0mcwbAZIyw2Rup1PMHby4IOILxzA24c2Lg.jpg"
-    },
-    {
-      "titulo": "No Mercado Livre!!!⁣⁣​﻿​‌​﻿​‌​﻿‍​​﻿‍‌​﻿‌‌​﻿​​​﻿​﻿‌‍​‍​‍﻿‌​﻿​﻿​﻿‍​​﻿​​​﻿‌‌​‍﻿‌​﻿‌​‌‍​﻿‌‍​﻿‌‍​‌​‍﻿‌​﻿‍​​﻿‌‍​﻿​‌​﻿‍‌​‍﻿‌​﻿‍",
-      "loja": "Mercado Livre",
-      "preco_atual": 55.11,
-      "preco_antigo": 199.99,
-      "link": "https://melila.me/7nv0pPl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/uxfSKJ_iCKUMK0r6EEcFwY4cMjZH9RHkFXFncW_UY3jogAkNpUCgdhh0QMXYJAwzQMsZ-QRoajTLxjMdsYkbgz3KwRlUyIWLrChvydETA-_powDr1qf_-s3tzZ6D6Y32g80ZRobWcNLGhR2FbqQCvm9P1MU-NPjybf06XHMHHxD3jx8-Bp_aQQnGFsI6lX4L1SfO_fWNXWv6aJOMuJ1BvInEHzDYYXhVZbvrZAmVoMAjLzlQsPbCRk3r1yrmkB3S1MPzGTj68YmgqetdbGUfMQFR0gfEU6HuIODnJXs4gd6vSf7sMWoagd-OdOAbr_YpxUhMt8gtQIWK3MNd8gB-mQ.jpg"
-    },
-    {
-      "titulo": "⚠️ Os valores podem ser alterados a qualquer momento pela loja",
-      "loja": "Amazon",
-      "preco_atual": 29.0,
-      "preco_antigo": null,
-      "link": "https://amzzn.me/Dslo65l9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/VhahMdwvay0afhGUugYeP9Z_wWAUKJuGfz5gM25DDkuucqiFGL7l5zAgALAuemOk9UMpVsot8OO92UbM3_orG8Qq-dmwr-AcakXXvCoenjStBg-XrVIso6ecENxXPU0-fJWSSlPxBt0540v8I9mX1Na7rvPUhyArxIGPis0kSPkIULSJOCs8VswcX-3PGsRYfUIXa9wSW9Q3TUNgfxgu10r_jRKaeU5Ls3kXE-Yel-NWThs_024ZPS2JNRsP3JhyoXQfSspJt6wP1c3Edgv8lNPE3wXMOK8cnQysR-SfFrjJcyMXY0wb1jTyTniJJKhDVxhJlMrccdXrkjqIPnIv4Q.jpg"
-    },
-    {
-      "titulo": "⚠️ Os valores podem ser alterados a qualquer momento pela loja!",
-      "loja": "Amazon",
-      "preco_atual": 739.9,
-      "preco_antigo": 1199.9,
-      "link": "https://amzzn.me/wmB9dEl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/hOLUJZiILjX-pWWhsFQ8p1H49WiKQe_d6b3NS_wStgr_0Y0Tob4KfYG6OR7wipaN0ZXZ5hkwyqZhElVGg--Q3vVh4xWvkCRcVZ6T-UE7poxxUi-r2xRxWP6iT_1d4brARuS-9VHT2xRrY0zEIrioHyKdjxZBPxV8HFXXQCukKkAZffiOqGZgEsjlSJbPQpeD-l3aPRzZDphnUw4c3ijDca5v3F3JJSept2ISguCqRRZvQ3pJ1YDXVijc6itKrdpjjKGd0k9hPMUQopG8x5Mu3OonO4hiKoMA109dWn0OThq4t_M0H_gZsnbCewPSQ7MBVNijMeU2kZLbIG5ShjBIQA.jpg"
-    },
-    {
-      "titulo": "Geladeira Duplex 294l Cycle Defrost Branca Midea Cor Branco",
-      "loja": "Mercado Livre",
-      "preco_atual": 1737.0,
-      "preco_antigo": null,
-      "link": "https://melila.me/cZoNC3l9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/ZjqDAjYmRorfGn43aoh__gBoDNQxyU-MrQlogu2pvHjzd3v006LS6C_64Vv_zJfANk9IEeUnR5TAGKAR01u3zgTKEEHZGIKVa5wxHJhY5SqtIyn9kjoVViwhrTWKfzVaUqCsE862IZ8A92Cs2wuGirhbtmmShWpuEKRbu3at8gfH8TWOuN2F17DfUuX-w6fk_y1wE-3E-UFktHwINywu_OIYfU8bR5zcI7FgAo1yAfANbCE6oYKJvM7lr5lJ2i1UuCAMqiSRp8A2xR5OI5e-AlASC27UUzL_xw5RyJfQwdN8OpO7FD8BTGRnLygnG0utPaio79b5-b0Lk0gKsBON4g.jpg"
-    },
-    {
-      "titulo": "Conjunto Calça E Blusa De Moletom Liso Masculino Unissex",
-      "loja": "Mercado Livre",
-      "preco_atual": 48.99,
-      "preco_antigo": 78.99,
-      "link": "https://melila.me/zxmIIAl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/BMJ5gTdypn-5CtLppqS0owCSx4C0rLtXkVWYhZ9kU27K8b14fGbYoln0jyiz_4C1KEBf-J8gSSNSKP4g4_u1zRiXRTqrcCnZWXBx59f86VfMEex96UiTOzCSUusYp105LAWHRCLesdrTImeCsKMnHQoBmeI0tLtU8KOPUUlzYc4UNLlsFLDG7zkRMkUDVzh928gQvS-neePHRq5dO8WStGWjmhCusjFUctuB42u48cx-zTULcMEhXV2ST_MNfRhh2exQMf22Tny4nw6pj-TSOclKopfihskFf9XE4t7ON9KAVjURwVoc_RxfjBiOYm8OL_q6U95cUEhBvo1gwqVdVg.jpg"
-    },
-    {
-      "titulo": "SANDUICHEIRA ELÉTRICA 220v ou 127v GRILL Prensa Dupla 2 em 1 Antiaderente MISTO QUENTE, TORRADEIRA",
-      "loja": "Shopee",
-      "preco_atual": 59.99,
-      "preco_antigo": null,
-      "link": "https://sshopee.me/3TcOm0l9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/iJsW8BCy1l1LiLz5106MC83pJwqG-Z-x0iLp3I-agg5LeVNj5BXPq11kKNkEebxQwiXF-Y2FdTIE5wb8IM4V1XzPeAZgzkE0PUbd3gVhZ2clbJjsRR7TDcZgdoDnElhjj7XhorsnGQo4wsRyQax3buoCLj497v7apFnPlMQGRKYOZuDOrthwQ55x0c1whtydPh1F3n7dxRX5LIisXGfUBKBST5hLHHBGGjsI-GSeSR0PZjx6_nh0FAlK1hZZYUfgd7WyG3jh1AklKRC7E_sA0_dNN8QHy6L9KkI-tk_7EHhr7GAE1I_8CDiiqdZvW_SKrt0SZ_aq5HrbCdEBTZplqQ.jpg"
-    },
-    {
-      "titulo": "Natal chegando e a gente não pode deixar os presentinhos para a última hora. Bora economizar!",
-      "loja": "Shopee",
-      "preco_atual": 32.99,
-      "preco_antigo": null,
-      "link": "https://sshopee.me/zC7vw5l9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/hIofCsieRYNnW15ZthMRaMOx6pkZ-cMoeoib-dYrIXLHPS5ynkHL9vVv3lV7PtczRD2qDuCXFTW_ToY6sAY9gj-QXvA4CUAOO5X4FNjTTUGoVlklU9cB3QzQbStjAKkzYbukW8BO-OXVK4J6yP1gDQAuDoEttccVeTQvKACxTWKeJn00gQqSSXfYRH48DsOHdQViwU76gsv7w2cC1fi8FP3abn090IVfB-w-wVobTeArMjWgF9tdJqf2Yi1_UTTPnRGYDYEkP7GkkGwZkB1Rma_hh4rtwkS6YujxjMk2A14yCkkpIRY2lQz1BrExxZV3slg5K4XMMt_co5b4epnLBQ.jpg"
-    },
-    {
-      "titulo": "* 2 Par Meias Cuidados Com Os Pés Spa Uso Doméstico Novo Silicone Calcanhar Gel Hidratante Pé Rachado A Pele Protetores",
-      "loja": "Shopee",
-      "preco_atual": 14.9,
-      "preco_antigo": null,
-      "link": "https://sshopee.me/wr8oEMl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/Q0btNPTlrIAE1o-qlCZfJFmD-MWRz2c1MUkDfJezbDYh22J1hnDyAU0_ycSaswTflMHRA99Av7wkvtPNv4okzB4A1MzJ-AC5lwIWXOJByf0-PApRfk2jZeloEhMe-CCIspaXVkTy-DGpXFyNLxxQIQKjRMlVa4sO6luy23H3wTeZTvw1tnyxAKX7Vj3x585f6RAvLuuna7lJHXJUdKlbu3gw9yjniQLyVfBzyK2dMhTZLhDYfNebGg_3xLoikU2iXlwX9XWHVL8gcdyie_mlKDm_01ajrPQowKzRJDXyu4eXt1t-CsEZ3zlVEp06UCEZoUV3x2QSNNC3vfeWnU9Suw.jpg"
-    },
-    {
-      "titulo": "Organizador Multifuncional de Maquiagem Giratório 3 Andares para Pincéis e Joias",
-      "loja": "Shopee",
-      "preco_atual": 19.99,
-      "preco_antigo": null,
-      "link": "https://sshopee.me/8P77kCl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/RcfjqU6fvMiULYbM0KIXsovZq6yoBgbexSd4evFr47mejydTTaFqTqjLy616JLG-9I-rlAQt-29zRAGC01kLsLpj6d6hKy5IHqpbA4PWxVdvUr8y2spyTemDAdx0SqOFyjZvJ8naO26nwF9SA8wuQLtN3cxkl88rNCy4gXzg2JxrOezu6H2e3GqDScNUXxbfLmgaLtC6NENNSRtnckiCf7G1IyUZTNB5kHS7mKDGlnc9pzJbQOQt0XP8NXh0qCPRm9LObTVYOEy1JK7LCbF-201yxlEfaHc78l_WFFQSYHIcsHUYy6L0MAX3ptxFnkCurRRvIT-jQD9WnD_OwP2TwQ.jpg"
-    },
-    {
-      "titulo": "LIQUIDIFICADOR BRITÂNIA DIAMANTE 1100 – 2,6L",
-      "loja": "Shopee",
-      "preco_atual": 88.35,
-      "preco_antigo": 142.5,
-      "link": "https://sshopee.me/8xa5QDl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/r3-csb8CKF9yzPSw3lcKQ4lQsxiOmECGOGtX73Ixi7iz34HvFOVsdvzJ9dA-LNCCCkZDsaAT9MgDjFXa0JgHII5P_w9ySEqTcU-76VulfkDtlCSEhpxOQ0IwjOVcYGreyGxvokXpJ5e8VzncGGcafBAv9IhRhuGm4OAPzXFit48dmWUSk0a5LeNjrJQgP8DtBYA-ymXRBLOmBmQGO7bIwXxfCmNWyv_w3OADT9KquXK0QnIeKtFzbebwm6stGViODyjr1hfX5lszrQGnZa8PvBzi4k2lqRC9WfD-GGjBD182OWiCIBNvhWmYFr-Di8fmSNjisgAP_3hxfSDahOXbTw.jpg"
-    },
-    {
-      "titulo": "Bota Masculina Caterpillar Adventure Lona em Promoção",
-      "loja": "Shopee",
-      "preco_atual": 69.98,
-      "preco_antigo": 159.0,
-      "link": "https://sshopee.me/iK3kcvl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/SmjrQjiiLHjN35EIlWQsp0yf-InuV545gdonOon6l9RGxb9-7v95LCJ4F4-3vbJv6CpW38NV-8bfraaM7vDkqhE12HWI7VNkrQLDi8a_2DWZ-st0CUecF5RiUSbVeKUFLpLwCboPKsHFKOqTgfpvPoLwmB1cyn2LS4uY0nbmATf1hKdIJhveB31HyJ8plAx8qAK7M8SduH5CuKQr37djnuqt2UV2QimTfgGFfcUEX8G_jcxA7kEy2fShdQ03OhSl6Ef0LAxMko862POEBnoZx0oosJ4esumDLcP74GNwQ1GG2PrMauivoZfeXCJOMB2dEOro1zxM5LDI-1qjXzH9Ig.jpg"
-    }
-  ],
+  "ofertas_canal": [],
   "cupons": [
     {
       "loja": "Mercado Livre",
