@@ -1,19 +1,19 @@
 {
-  "atualizado_em": "2026-12-18T11:39:59-03:00",
+  "atualizado_em": "2026-12-18T16:28:25-03:00",
   "gratis_epic": [
     {
-      "titulo": "My Time at Sandrock",
+      "titulo": "PlateUp!",
       "loja": "Epic Games",
       "status": "gratis_agora",
       "preco_atual": 0.0,
       "preco_antigo": null,
       "desconto_pct": 100,
-      "imagem": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-      "link": "https://store.epicgames.com/pt-BR/p/my-time-at-sandrock",
-      "fim": "2026-12-18T16:00:00.000Z"
+      "imagem": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+      "link": "https://store.epicgames.com/pt-BR/p/plateup-a99631",
+      "fim": "2026-12-19T16:00:00.000Z"
     },
     {
-      "titulo": "Mystery Game 3 - Holiday Sale 2026",
+      "titulo": "Mystery Game 4 - Holiday Sale 2026",
       "loja": "Epic Games",
       "status": "em_breve",
       "preco_atual": 0.0,
@@ -21,8 +21,8 @@
       "desconto_pct": 100,
       "imagem": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/pt-BR/free-games",
-      "inicio": "2026-12-18T16:00:00.000Z",
-      "fim": "2026-12-19T16:00:00.000Z"
+      "inicio": "2026-12-19T16:00:00.000Z",
+      "fim": "2026-12-20T16:00:00.000Z"
     }
   ],
   "ofertas": [
@@ -34,6 +34,15 @@
       "desconto_pct": 90,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/afcac448bb5f508b7e75b8eff7cb8b9431dd721a/capsule_616x353.jpg?t=1796997636",
       "link": "https://store.steampowered.com/app/3717330"
+    },
+    {
+      "titulo": "It Takes Two",
+      "loja": "Steam",
+      "preco_atual": 39.8,
+      "preco_antigo": 199.0,
+      "desconto_pct": 80,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_616x353.jpg?t=1796999535",
+      "link": "https://store.steampowered.com/app/1426210"
     },
     {
       "titulo": "Red Dead Redemption 2",
@@ -63,15 +72,6 @@
       "link": "https://store.steampowered.com/app/3240220"
     },
     {
-      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "loja": "Steam",
-      "preco_atual": 137.0,
-      "preco_antigo": 274.0,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/capsule_616x353.jpg?t=1762888662",
-      "link": "https://store.steampowered.com/app/814380"
-    },
-    {
       "titulo": "Grand Theft Auto V Enhanced",
       "loja": "Steam",
       "preco_atual": 74.95,
@@ -81,13 +81,22 @@
       "link": "https://store.steampowered.com/app/3240220"
     },
     {
-      "titulo": "Resident Evil Requiem",
+      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
       "loja": "Steam",
-      "preco_atual": 170.43,
-      "preco_antigo": 299.0,
-      "desconto_pct": 43,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1797557257",
-      "link": "https://store.steampowered.com/app/3764200"
+      "preco_atual": 137.0,
+      "preco_antigo": 274.0,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/capsule_616x353.jpg?t=1762888662",
+      "link": "https://store.steampowered.com/app/814380"
+    },
+    {
+      "titulo": "God of War Ragnarök",
+      "loja": "Steam",
+      "preco_atual": 149.94,
+      "preco_antigo": 249.9,
+      "desconto_pct": 40,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_616x353.jpg?t=1776465233",
+      "link": "https://store.steampowered.com/app/2322010"
     },
     {
       "titulo": "ELDEN RING",
@@ -106,15 +115,6 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
-    },
-    {
-      "titulo": "Black Myth: Wukong",
-      "loja": "Steam",
-      "preco_atual": 160.99,
-      "preco_antigo": 229.99,
-      "desconto_pct": 30,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
-      "link": "https://store.steampowered.com/app/2358720"
     }
   ],
   "ofertas_canal": [],
