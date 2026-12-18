@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T22:56:28-03:00",
+  "atualizado_em": "2026-12-18T04:50:26-03:00",
   "gratis_epic": [
     {
       "titulo": "My Time at Sandrock",
@@ -36,6 +36,15 @@
       "link": "https://store.steampowered.com/app/3717330"
     },
     {
+      "titulo": "Dying Light 2: Reloaded Edition",
+      "loja": "Steam",
+      "preco_atual": 24.9,
+      "preco_antigo": 249.0,
+      "desconto_pct": 90,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/bb99b9529e0585181f0c09fa6b9eff324dba0675/capsule_616x353.jpg?t=1738590788",
+      "link": "https://store.steampowered.com/app/129576"
+    },
+    {
       "titulo": "Red Dead Redemption 2",
       "loja": "Steam",
       "preco_atual": 74.97,
@@ -54,6 +63,24 @@
       "link": "https://store.steampowered.com/app/1091500"
     },
     {
+      "titulo": "Grand Theft Auto V Enhanced",
+      "loja": "Steam",
+      "preco_atual": 74.95,
+      "preco_antigo": 149.9,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "link": "https://store.steampowered.com/app/3240220"
+    },
+    {
+      "titulo": "Grand Theft Auto V Enhanced",
+      "loja": "Steam",
+      "preco_atual": 74.95,
+      "preco_antigo": 149.9,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "link": "https://store.steampowered.com/app/3240220"
+    },
+    {
       "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
       "loja": "Steam",
       "preco_atual": 137.0,
@@ -61,24 +88,6 @@
       "desconto_pct": 50,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/capsule_616x353.jpg?t=1762888662",
       "link": "https://store.steampowered.com/app/814380"
-    },
-    {
-      "titulo": "Grand Theft Auto V Enhanced",
-      "loja": "Steam",
-      "preco_atual": 74.95,
-      "preco_antigo": 149.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "link": "https://store.steampowered.com/app/3240220"
-    },
-    {
-      "titulo": "Grand Theft Auto V Enhanced",
-      "loja": "Steam",
-      "preco_atual": 74.95,
-      "preco_antigo": 149.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "link": "https://store.steampowered.com/app/3240220"
     },
     {
       "titulo": "Resident Evil Requiem",
@@ -106,15 +115,6 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
-    },
-    {
-      "titulo": "Black Myth: Wukong",
-      "loja": "Steam",
-      "preco_atual": 160.99,
-      "preco_antigo": 229.99,
-      "desconto_pct": 30,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
-      "link": "https://store.steampowered.com/app/2358720"
     }
   ],
   "ofertas_canal": [
