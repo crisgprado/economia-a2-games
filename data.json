@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T16:28:25-03:00",
+  "atualizado_em": "2026-12-18T20:20:36-03:00",
   "gratis_epic": [
     {
       "titulo": "PlateUp!",
@@ -26,15 +26,6 @@
     }
   ],
   "ofertas": [
-    {
-      "titulo": "Yakuza Kiwami",
-      "loja": "Steam",
-      "preco_atual": 9.09,
-      "preco_antigo": 90.9,
-      "desconto_pct": 90,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/afcac448bb5f508b7e75b8eff7cb8b9431dd721a/capsule_616x353.jpg?t=1796997636",
-      "link": "https://store.steampowered.com/app/3717330"
-    },
     {
       "titulo": "It Takes Two",
       "loja": "Steam",
@@ -90,13 +81,13 @@
       "link": "https://store.steampowered.com/app/814380"
     },
     {
-      "titulo": "God of War Ragnarök",
+      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
       "loja": "Steam",
-      "preco_atual": 149.94,
+      "preco_atual": 124.95,
       "preco_antigo": 249.9,
-      "desconto_pct": 40,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_616x353.jpg?t=1776465233",
-      "link": "https://store.steampowered.com/app/2322010"
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
+      "link": "https://store.steampowered.com/app/2215430"
     },
     {
       "titulo": "ELDEN RING",
@@ -115,9 +106,91 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
+    },
+    {
+      "titulo": "Bodycam",
+      "loja": "Steam",
+      "preco_atual": 76.49,
+      "preco_antigo": 101.99,
+      "desconto_pct": 25,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
+      "link": "https://store.steampowered.com/app/2406770"
     }
   ],
-  "ofertas_canal": [],
+  "ofertas_canal": [
+    {
+      "titulo": "Cadeira De Escritório Ergonômica Mesh Cinza Presidente NR17 Com Apoio Lombar Braço Retrátil( #Shopee )",
+      "loja": "Shopee",
+      "preco_atual": 306.0,
+      "preco_antigo": null,
+      "link": "https://sshopee.me/Ilii2Ul9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/Fl3ARtOYKm9Sf_HAFLNU1sfXtM9t5TK0_FQNFjTQPIaYxhWHpiD6boDP5tEFeI1-h7yQozcSr-6Tg68y7XqOio1yAfrjjm9fo983m0R8EKtD0Jkwfc8-YCyOPXZVHL1SKYJ-hRRBKt6wQUzYWVvVZeEYSsotRdwFLOX9jImCcHBzILpb8l48kou-UeG96P0CTNYYxrjA2gsXINCm339vaTdzy77EhFRkC6pukc-JWz9hRLWtV2jlkVH0mgeq0duvb0m1QgiVGtRUZxIRxGybYfgEhpgxGzAPsp-cV0S3QUXd5nsPwjpPOWbxBoVJLqpuwWMdR7EYFfXdL9TZmV5mYA.jpg"
+    },
+    {
+      "titulo": "Pato Desodorizador Sanitário Gel Adesivo 2 Refis Marine, 12 Discos",
+      "loja": "Amazon",
+      "preco_atual": 17.36,
+      "preco_antigo": 23.39,
+      "link": "https://amzzn.me/I5Xe8ql9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/gtY5laZi4dnMh5wIj5tMjcf_ePASZbPot89fu5ZScDTdksip6zMI5EG4oV10MZwg06RpjScZZs6BEka_KxT1Wyj4N-9MO3M29TxhtN3LUL_DHY6lkUC3-ZhLKeqo5UiEenztloxBbs4M2BEZ1tUHXpo5y0ePYwl9rR4rJ9tVpWCdcrRVtYS1pdxieZnwxIkx2eEHBTkcDFlX6dvWLp1Ch5GUzPIrek2fk3ei5v4Gv6qVcC9rhO6YkrQ3hRCQLCSqSPOLal3CVAbLYPjXfl9H8e1yMSs4jS4n8VWXLWlASI3FtF-jIZhmdFwzG0FIOHYg04gKjqzujrhKDsJPFuxqhg.jpg"
+    },
+    {
+      "titulo": "✨ Ar Condicionado Split Hi Wall Inverter Samsung WindFree AI 12000 BTU/h Frio AR12DYFAAWKNAZ – 220 Volts",
+      "loja": "Amazon",
+      "preco_atual": 2159.46,
+      "preco_antigo": 2999.0,
+      "link": "https://amzzn.me/KvbaQ2l9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/HZjcWrMDqxktajpwf8IhaFO9WTndoG2wGdE5vYNdkzh0hhJIDY1w6lIgsudM9h6CAV-MrR8vBRmzxnSJ2UEbZ54VkyMskTUTYo16r_Z1hhQXa3hpU_x95UFSivvsl3hymFG44tY784pHeZpWDb2YeYGMGuGMhtgHdyYD3BouXsoxWPxJEcGwHUCglMNNnIey3QOIJihdsAVjZbdFpFIV3dOxeCfn2ByEwqS3lKtfommXzPDe_RMBp5ReyxOwQHIgGOY5553H0pHJMdIuHlpYAWxVh6eP-Z4KRpWXy03qE29lcycr20qBZz0Unh28mlcl22Ve4BLIXqHMiS9Z6HLCdg.jpg"
+    },
+    {
+      "titulo": "✨ Aparador de Pelos Super Groom 06 Mondial Bivolt - BG-04",
+      "loja": "Mercado Livre",
+      "preco_atual": 90.81,
+      "preco_antigo": 184.9,
+      "link": "https://melila.me/SIruTll9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/C4SIqb6z2W99Dqku-ujwcXFhRQnTQGCP_oSPm51WkS3g5HOx6Uyl_FSziwJAjziTXL0ls544jco5btyA19y6vNisKp-XmxTBEk1G0vWzuRLJBGy5zPeNl87CY0z2zZeS9xQWQZn0IsOl8U_wPYs22_JZkFbyza_tWQAehO9MMdyDrZwjeuewpVvS7qNnCkGkQUG0AXLHUvgPRoJ9el3fn_Fj7ptcf0hNVvP6-wm_EMk0iOBQkRndSp9yd_axTC4vhKn2Qda5wWVqJIhbHmQvMd5JvpQm0k84zJidoRAAFIDjL2nKUX0wvbNOMVhT3Pmd9Yxpcw5RJCqs7xSbjHsrxA.jpg"
+    },
+    {
+      "titulo": "✨ Grill E Sanduicheira PGR21PI Maxx Clean 1000W Cinza Philco",
+      "loja": "Mercado Livre",
+      "preco_atual": 99.9,
+      "preco_antigo": 179.99,
+      "link": "https://melila.me/rj4QKtl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/Yas_9pbAcYu_IUwOcuG-9you_KDKQQRSf38f0ntVhrbX38wARLD7TFobcB8Zn0cMR4vfN_PlDQZoChMnV87Ph70zMMfGtp3p4tf7fKxrN1070VRsODVm9DbFmGt21UKzITGwtWs_DYjvdkWQbSsgLdBGYRajNfwlFFPQrMbj7TC7KlCI1UncSFcxHeaWR6oOosAjE0AgfpM9i_22zxGG61D8D1ARSxtDWiCE_2n-AtX-cVAHVqdntbzgLpfCeZkRNg1E0c5v6cWM09J0CJsiR_8Y-n-pbSGvN61flltj4f411NLIXEh_LxhDCYI9U4yiHeIPInD2D4bBi0MklFc8Ww.jpg"
+    },
+    {
+      "titulo": "Carolina Herrera Good Girl EDP 50ml Feminino",
+      "loja": "Mercado Livre",
+      "preco_atual": 505.65,
+      "preco_antigo": 689.0,
+      "link": "https://melila.me/YLMiPXl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/oDpFZ3sQXGwgEe0P3Zyw84nJXbiCXdwzpd091bljfukYCiAWGnVbf0qwj7z5ia-MxIqpQMMji88astsVPoCPjfUQN5Nf99pBdSEOhbkNdZaylAXFmHfqo3c6khTnA6yIbYNHdZrV38tSgKXN4V6wHT8WpmOxX7gdIcPjlmjid7o_2ny_SZ5ug9I1PqBG7VU3HQemBpE7RPGtaKhZRNYQ4qiMh79aBxvyy90Jy2oZbOyX9O6-_Xo8Fd_Xj0_Tl2jqzifJ0EKJAzNNsIc0myQS1dtvHwdtUFiVEbwnNej8n0XIq6X3WAvfdacwRRcJu69PzNi2Tp2lPP3bkdfUnivmDQ.jpg"
+    },
+    {
+      "titulo": "Selecione “Programe e Poupe”. Cancele quando quiser",
+      "loja": "Amazon",
+      "preco_atual": 22.79,
+      "preco_antigo": 29.26,
+      "link": "https://amzzn.me/BKhv1Yl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/Z_dAjuoqHFWpW_TT7NhYEhvnUMGrgdwPIenwF3ZWTIEresjLAp51ASD-qZucwOHJIKquF3yZXIUU_KJUQzNfiemjCuLb7733HxDabRoGfoMOp4EsUx7REPF9y_GZx4cqf5u2EufaAzMtTjKeG5cuc5eyP8oy073LkaqKwDG9hMcUON_fxCjQVp9JjUmtr4J-mUlgJb5axMniH3yXd2yP7JfMwFzC04LXZ4QuT0RH-GZ0qbRe5fbHB9JMrD33hFAw0RP04OTy2WPDVVgWLcyyqUUVAOZmIvzX9FPHBaxaWoNnUCzirxAim6-Jfd50UtoYfjXP2FhNNbrhliS-lymwwg.jpg"
+    },
+    {
+      "titulo": "✨ Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "loja": "Amazon",
+      "preco_atual": 1599.0,
+      "preco_antigo": null,
+      "link": "https://amzzn.me/FxxmOYl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/M0xKx3eLOaS6pPJtt0cdCaTpW2CgoB02F56cUAJ_pPzWVoO9oVW8o3bKWbqgppnCudGWkfSozWpPfxZH5iDB9TRXVPDNnD4giOINflso7pDb0z7fOZmkjLrE5yrdppkD0Gh1yx1DPQcWdv_BhbgnYMOHnlSyVSEBnBqt90w7CFKfF7dAl0mS_GTNMKDS7Nm8XD6GPPxC6eltgnMdzuWFTen5fhkR2E_UyEQZwl4rD0Ci1ruVs0H-z0vdzKiWdXO9hQPdUxVlNbUArTeyfmShCXmct_VwUeKN4-9GrlDEMjzuK-NOiOpK3LJKc2nWjYw0rGOsxbCf__omGgIH6fAgjg.jpg"
+    },
+    {
+      "titulo": "💸 Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
+      "loja": "Amazon",
+      "preco_atual": 534.0,
+      "preco_antigo": null,
+      "link": "https://amzzn.me/VZRw4wl9wnnn",
+      "imagem": "https://cdn1.telesco.pe/file/vHVKDrEdTx4-W-5aQWvNxnA0hgHh0JECPY0zuS2aBbi9FIengk-newQWVufcO6xYmSjAFO94dFRw2jbNj6ixVXHqa3juUaO_dC-HMziuINEgXhzVZSkkgouX0FyDuXc7nfIyoD6SLiam420a9RmmVQPYQtTPwMllDItgmsNIa3vfRbngRE59y_gLwY_vzpL4ZR1o6r8SMpYhFVSkXruotGkT3FWz0w39u_jmlZhz1AjpKtYQNCXkZvnJGi4uKrsECcONVzyfQ036KFhsTYrywPmmcVxsczCRS2zAq0hla_1s74y48qQxLYuV8NHA8oEmRHqihEgy90KVvagvFWyQKg.jpg"
+    }
+  ],
   "cupons": [
     {
       "loja": "Mercado Livre",
