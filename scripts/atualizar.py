@@ -192,7 +192,7 @@ def buscar_ofertas_steam():
 TELEGRAM_URL = "https://t.me/s/economiaA2"
 LOJAS = {"melila.me": "Mercado Livre", "meli.la": "Mercado Livre",
          "sshopee.me": "Shopee", "s.shopee.com.br": "Shopee",
-         "amzzn.me": "Amazon", "amzn.to": "Amazon"}
+         "amzzn.me": "Amazon", "amzn.to": "Amazon", "fxop.cc": None}
 
 
 def _preco(texto):
@@ -244,7 +244,11 @@ def buscar_ofertas_canal():
                   and "http" not in l.lower()
                   and "compre aqui" not in l.lower()]
         titulo = max(linhas, key=len)[:120] if linhas else "Oferta do canal"
-        loja = next(v for d, v in LOJAS.items() if d in link)
+        loja = next((v for d, v in LOJAS.items() if d in link and v), None)
+        if not loja:
+            m_loja = re.search(r"#(Amazon|MercadoLivre|Shopee)", texto)
+            loja = {"Amazon": "Amazon", "MercadoLivre": "Mercado Livre",
+                    "Shopee": "Shopee"}.get(m_loja.group(1)) if m_loja else "Oferta"
         m_img = re.search(r"background-image:url\('(https://cdn[^']+)'\)", bloco)
         imagem = m_img.group(1) if m_img else ""
         ofertas.append({
