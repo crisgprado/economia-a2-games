@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T20:20:36-03:00",
+  "atualizado_em": "2026-12-19T00:50:56-03:00",
   "gratis_epic": [
     {
       "titulo": "PlateUp!",
@@ -81,15 +81,6 @@
       "link": "https://store.steampowered.com/app/814380"
     },
     {
-      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
-      "loja": "Steam",
-      "preco_atual": 124.95,
-      "preco_antigo": 249.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
-      "link": "https://store.steampowered.com/app/2215430"
-    },
-    {
       "titulo": "ELDEN RING",
       "loja": "Steam",
       "preco_atual": 178.42,
@@ -106,6 +97,15 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
+    },
+    {
+      "titulo": "Black Myth: Wukong",
+      "loja": "Steam",
+      "preco_atual": 160.99,
+      "preco_antigo": 229.99,
+      "desconto_pct": 30,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
+      "link": "https://store.steampowered.com/app/2358720"
     },
     {
       "titulo": "Bodycam",
@@ -165,30 +165,6 @@
       "preco_antigo": 689.0,
       "link": "https://melila.me/YLMiPXl9wnnn",
       "imagem": "https://cdn1.telesco.pe/file/oDpFZ3sQXGwgEe0P3Zyw84nJXbiCXdwzpd091bljfukYCiAWGnVbf0qwj7z5ia-MxIqpQMMji88astsVPoCPjfUQN5Nf99pBdSEOhbkNdZaylAXFmHfqo3c6khTnA6yIbYNHdZrV38tSgKXN4V6wHT8WpmOxX7gdIcPjlmjid7o_2ny_SZ5ug9I1PqBG7VU3HQemBpE7RPGtaKhZRNYQ4qiMh79aBxvyy90Jy2oZbOyX9O6-_Xo8Fd_Xj0_Tl2jqzifJ0EKJAzNNsIc0myQS1dtvHwdtUFiVEbwnNej8n0XIq6X3WAvfdacwRRcJu69PzNi2Tp2lPP3bkdfUnivmDQ.jpg"
-    },
-    {
-      "titulo": "Selecione “Programe e Poupe”. Cancele quando quiser",
-      "loja": "Amazon",
-      "preco_atual": 22.79,
-      "preco_antigo": 29.26,
-      "link": "https://amzzn.me/BKhv1Yl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/Z_dAjuoqHFWpW_TT7NhYEhvnUMGrgdwPIenwF3ZWTIEresjLAp51ASD-qZucwOHJIKquF3yZXIUU_KJUQzNfiemjCuLb7733HxDabRoGfoMOp4EsUx7REPF9y_GZx4cqf5u2EufaAzMtTjKeG5cuc5eyP8oy073LkaqKwDG9hMcUON_fxCjQVp9JjUmtr4J-mUlgJb5axMniH3yXd2yP7JfMwFzC04LXZ4QuT0RH-GZ0qbRe5fbHB9JMrD33hFAw0RP04OTy2WPDVVgWLcyyqUUVAOZmIvzX9FPHBaxaWoNnUCzirxAim6-Jfd50UtoYfjXP2FhNNbrhliS-lymwwg.jpg"
-    },
-    {
-      "titulo": "✨ Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "loja": "Amazon",
-      "preco_atual": 1599.0,
-      "preco_antigo": null,
-      "link": "https://amzzn.me/FxxmOYl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/M0xKx3eLOaS6pPJtt0cdCaTpW2CgoB02F56cUAJ_pPzWVoO9oVW8o3bKWbqgppnCudGWkfSozWpPfxZH5iDB9TRXVPDNnD4giOINflso7pDb0z7fOZmkjLrE5yrdppkD0Gh1yx1DPQcWdv_BhbgnYMOHnlSyVSEBnBqt90w7CFKfF7dAl0mS_GTNMKDS7Nm8XD6GPPxC6eltgnMdzuWFTen5fhkR2E_UyEQZwl4rD0Ci1ruVs0H-z0vdzKiWdXO9hQPdUxVlNbUArTeyfmShCXmct_VwUeKN4-9GrlDEMjzuK-NOiOpK3LJKc2nWjYw0rGOsxbCf__omGgIH6fAgjg.jpg"
-    },
-    {
-      "titulo": "💸 Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
-      "loja": "Amazon",
-      "preco_atual": 534.0,
-      "preco_antigo": null,
-      "link": "https://amzzn.me/VZRw4wl9wnnn",
-      "imagem": "https://cdn1.telesco.pe/file/vHVKDrEdTx4-W-5aQWvNxnA0hgHh0JECPY0zuS2aBbi9FIengk-newQWVufcO6xYmSjAFO94dFRw2jbNj6ixVXHqa3juUaO_dC-HMziuINEgXhzVZSkkgouX0FyDuXc7nfIyoD6SLiam420a9RmmVQPYQtTPwMllDItgmsNIa3vfRbngRE59y_gLwY_vzpL4ZR1o6r8SMpYhFVSkXruotGkT3FWz0w39u_jmlZhz1AjpKtYQNCXkZvnJGi4uKrsECcONVzyfQ036KFhsTYrywPmmcVxsczCRS2zAq0hla_1s74y48qQxLYuV8NHA8oEmRHqihEgy90KVvagvFWyQKg.jpg"
     }
   ],
   "cupons": [
