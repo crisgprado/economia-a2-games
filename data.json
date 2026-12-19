@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:50:56-03:00",
+  "atualizado_em": "2026-12-19T06:51:51-03:00",
   "gratis_epic": [
     {
       "titulo": "PlateUp!",
@@ -54,13 +54,31 @@
       "link": "https://store.steampowered.com/app/1091500"
     },
     {
-      "titulo": "Grand Theft Auto V Enhanced",
+      "titulo": "iRacing",
       "loja": "Steam",
-      "preco_atual": 74.95,
-      "preco_antigo": 149.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "link": "https://store.steampowered.com/app/3240220"
+      "preco_atual": 14.51,
+      "preco_antigo": 36.29,
+      "desconto_pct": 60,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/capsule_616x353.jpg?t=1797007029",
+      "link": "https://store.steampowered.com/app/266410"
+    },
+    {
+      "titulo": "iRacing",
+      "loja": "Steam",
+      "preco_atual": 14.51,
+      "preco_antigo": 36.29,
+      "desconto_pct": 60,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/capsule_616x353.jpg?t=1797007029",
+      "link": "https://store.steampowered.com/app/266410"
+    },
+    {
+      "titulo": "iRacing",
+      "loja": "Steam",
+      "preco_atual": 14.51,
+      "preco_antigo": 36.29,
+      "desconto_pct": 60,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/capsule_616x353.jpg?t=1797007029",
+      "link": "https://store.steampowered.com/app/266410"
     },
     {
       "titulo": "Grand Theft Auto V Enhanced",
@@ -72,13 +90,13 @@
       "link": "https://store.steampowered.com/app/3240220"
     },
     {
-      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "titulo": "Grand Theft Auto V Enhanced",
       "loja": "Steam",
-      "preco_atual": 137.0,
-      "preco_antigo": 274.0,
+      "preco_atual": 74.95,
+      "preco_antigo": 149.9,
       "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/capsule_616x353.jpg?t=1762888662",
-      "link": "https://store.steampowered.com/app/814380"
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "link": "https://store.steampowered.com/app/3240220"
     },
     {
       "titulo": "ELDEN RING",
@@ -97,24 +115,6 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
-    },
-    {
-      "titulo": "Black Myth: Wukong",
-      "loja": "Steam",
-      "preco_atual": 160.99,
-      "preco_antigo": 229.99,
-      "desconto_pct": 30,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
-      "link": "https://store.steampowered.com/app/2358720"
-    },
-    {
-      "titulo": "Bodycam",
-      "loja": "Steam",
-      "preco_atual": 76.49,
-      "preco_antigo": 101.99,
-      "desconto_pct": 25,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
-      "link": "https://store.steampowered.com/app/2406770"
     }
   ],
   "ofertas_canal": [
