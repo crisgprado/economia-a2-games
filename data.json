@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T19:45:51-03:00",
+  "atualizado_em": "2026-12-19T22:40:57-03:00",
   "gratis_epic": [
     {
       "titulo": "1000xRESIST",
@@ -45,15 +45,6 @@
       "link": "https://store.steampowered.com/app/1174180"
     },
     {
-      "titulo": "Sea of Thieves: 2026 Edition",
-      "loja": "Steam",
-      "preco_atual": 27.49,
-      "preco_antigo": 109.99,
-      "desconto_pct": 75,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/1617656502fd33cb55deaff55fe1ffada0c51e18/capsule_616x353.jpg?t=1793617680",
-      "link": "https://store.steampowered.com/app/1172620"
-    },
-    {
       "titulo": "Cyberpunk 2077",
       "loja": "Steam",
       "preco_atual": 59.97,
@@ -90,15 +81,6 @@
       "link": "https://store.steampowered.com/app/814380"
     },
     {
-      "titulo": "Resident Evil Requiem",
-      "loja": "Steam",
-      "preco_atual": 170.43,
-      "preco_antigo": 299.0,
-      "desconto_pct": 43,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1797557257",
-      "link": "https://store.steampowered.com/app/3764200"
-    },
-    {
       "titulo": "ELDEN RING",
       "loja": "Steam",
       "preco_atual": 178.42,
@@ -115,82 +97,27 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
+    },
+    {
+      "titulo": "Black Myth: Wukong",
+      "loja": "Steam",
+      "preco_atual": 160.99,
+      "preco_antigo": 229.99,
+      "desconto_pct": 30,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
+      "link": "https://store.steampowered.com/app/2358720"
+    },
+    {
+      "titulo": "Bodycam",
+      "loja": "Steam",
+      "preco_atual": 76.49,
+      "preco_antigo": 101.99,
+      "desconto_pct": 25,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ac4a1da41b76d1949da9d68d0f372c47ba854959/capsule_616x353.jpg?t=1797531809",
+      "link": "https://store.steampowered.com/app/2406770"
     }
   ],
-  "ofertas_canal": [
-    {
-      "titulo": "✨ Ventilador de Coluna Mallory Max Control Com Controle Remoto 140W, Silencioso, Com Hélice de15 pás, Grade Especial em ",
-      "loja": "Amazon",
-      "preco_atual": 235.99,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/J0W9RwC",
-      "imagem": "https://cdn1.telesco.pe/file/vU-y83Fz2KCvT1StuxBIHwuJfw4XVl8MN0WhZHnXe8stJRNZIV0dClEP6dxJbAuYj5MplXZSDdYpRXtjqeJBiW7E8bojs4IRQWX7kOauaVNPt2pvZlF-hxHiUnEdCK64M8AMC1hERnQYhJyDGY5lCECLwPXVliRDjdlHpK2bRX1z516_dyYXxgztQE4nfW4vaOhrV0mIdhcdd3TjqFkwkRPQBh3747BxDQNdCUkQFbeVvi_-PX1S_qOfoFJEGJY42su0-ZZIcgpaL5RcepI9x_2S6PXvcJAEljzFbe0PXbR3pGQ8xu4kv7tFqT_ensYEEtrUY9Lri82RRuL9wEq1KA.jpg"
-    },
-    {
-      "titulo": "✨ Beta Alanina 500g 100% Pura Dark Lab",
-      "loja": "Mercado Livre",
-      "preco_atual": 40.0,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/FibWGv8",
-      "imagem": "https://cdn1.telesco.pe/file/kFSYUvJy5SAXYYvk7zfLsbtlq3r2xUqlgAA7nld5WSbULzkjIhB0sptof8hNFTEt6hwvydKQx3MIfN791kevjmJQ739t0yoFaoC8kHWOrJz9iK1diUluEiLq6QPjKAAnIrQTKPlN23lkWD4_3WIzqmRBd0l1ZB8SMXiNcmzS5K3h9gemkXT0I4MM-9gX0Ui11b9OnGkrKC5XnZAix0jEdfETg_-fvHZhow76mwiAE6pOXfHNwQEfj4ar9e0WOBXHx-yhDfA8oQ-VumVqAnTDNRb25vrzG0S2pRa8rPoG4e0pDc4-0JDd3XcUtbCcXVIrejShngs-yVYSIwtxiIrHDA.jpg"
-    },
-    {
-      "titulo": "✨ Whisky Johnnie Walker Red Label, 1L",
-      "loja": "Amazon",
-      "preco_atual": 74.2,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/cfRY3oS",
-      "imagem": "https://cdn1.telesco.pe/file/L93WGAWWYA8ZY8YaXAR-4SDYN83HgnMQrAyRltRxoivSNtU7aePMzKlDpHkY8U3dptgTLysQgNGhDJgNZaqCtEJWBeO3doEhuvdECNnXSBQC_bsqk78GpiBs4zQpZgouUoaOyFZdUc4vjHZpVjzaFwwxlatxwj2YyrUALcbHO075oPaBKSbZ3dGMqo5i1FHb-9ot5kah3ksTNPxmyUKfpp6aqmrQ7YQn8uR5541wQQTjw6kQ5hrzve_WGsEuV90RKAXcxPndlAxR4xp7rdiwGBVfZ4E-prcD2zRZ0SaMGFfEGwwFZ_VsmEDAeeYyAH98aDKbdMLWxHgsAbAvO1rbHw.jpg"
-    },
-    {
-      "titulo": "✨ Controle sem fio DualSense Edge ™ - Midnight Black",
-      "loja": "Amazon",
-      "preco_atual": 1129.0,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/sKR2Ogq",
-      "imagem": "https://cdn1.telesco.pe/file/o-rUqmCkewq2tDxOkgYebh9s1mc6Wn-MGsb7oknkZbonQwyXNayeWDT1hSGbq4bvSO8P2rAqPvKbFSiHTbBBILNk5zggAV95X9Xev61DlBQNC6AoSTQXVOVRGV0Evee5WZffjec-uMKa_joigEVhYlQas9Kqee1Jn7GK4Kufg0RFQmPVgLMw-0CcXISs92FrkuIqahxm8pI1tWs5bGAmwJpaQWqIMmM5U88bw5OSEhIAzjpVDh66RlXzWOiRQ96cyZk4QwMunOt5bdaA92HSPTac5P1zFpUMBtRnTJOCvI71gU4gs1H-DqzDZy9ZxEKhfB-lzt2-2WcfcZCe1i0axw.jpg"
-    },
-    {
-      "titulo": "✨ Kit 2x Pré Treino Bulk Nutrition Stoutness 300g Maçã e Frutas",
-      "loja": "Mercado Livre",
-      "preco_atual": 78.0,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/GzlOTg6",
-      "imagem": "https://cdn1.telesco.pe/file/GbLlvkK3sjEDVqvcUub4vwVoDPRa57YLnXF9BPyXh-5vttOzWEtokU8BbuhFFgzwr3AX2uira3sFuzBPFus71-gFijYcKijXsTLnqf-YOCKb4fvB-F_IvYh7ZijQsDwmStrKSPleXoS4tBUGhBEaSD4GQ0ZD-Ji9HyNlrY8ddT70bI4gSZD9B7Pq-JcW70oHuC0IL0eJwglV01KwteSIcrOIRy-IVMjl7lSAumigSnx3Td0HN2NpwcZgPzs2foj5MMC7pv0Mi0_AIHqgAftS2J9SD83U_ax-RQrjE56gtYOF9rHFVaVmfrdjoeRpCF1UUjDQioGE2Tn4YoJrFhMMZA.jpg"
-    },
-    {
-      "titulo": "✨ Lava e Seca Hisense 3S 12/8 kg Inverter Wi-Fi e Função Steam Branca 127V - WD3S1243BW1",
-      "loja": "Amazon",
-      "preco_atual": 2507.79,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/KBrxOEW",
-      "imagem": "https://cdn1.telesco.pe/file/F0psmsYc1GaYlm8YcwYLLzkLOttOntqbUxDZO3hdLH_aXCOqfBVA2bLZbd6-1pYagwSJtcaHdqN6NGYmZyndygr7dT4nZbOvBJsB09ioo-xUXjq240f4s1I3_1egcZ9L7SnSF_3e-1Sx5IC3qh-2VTAFyuAmgGcZs0rBhJP94jMs7uR8LIbX4JAv_12-euvHBFZR7Rx7cc9k6vBWEqIfI806dNcbOsyV2iBMUkCrKdCBs7t6IXgqYPchQvtNDpb6VnQ2NUwB2jQPA49fOUjqrqFkeGfSECuLp4_To_TuvxLXJjYqEPvFO3mbVF6PB47jF1uBlwXSBMh-jVxP8ti4bQ.jpg"
-    },
-    {
-      "titulo": "✨ Kit Com 2 Parafusadeira Com 4 Baterias E Maleta De Acessório",
-      "loja": "Mercado Livre",
-      "preco_atual": 99.0,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/Xv8yhDL",
-      "imagem": "https://cdn1.telesco.pe/file/agz_qnEn70nkTxKsET2qiaiOuTdrKYVNOejNIr4V5EbfS-YI5bLlCQofWeFhJHwjFlIift3DCRNhTNSje0LEj8Nt9KErtYzNA7lUREF9xwxoZAho84oznxRYTwmM8GOw3TktwFg383ryhe5ZZd4MAjSopQqKfqasEK4fNSOk3JgO5PaK--1ihgNjJY9dLbpjbFEyXmbYCqLgm6VWinbkThRK_9tqM-rsdbpiZm2vQN9jaPxrpgGbrvMz1nQbkFHEzC5Fivf5RYmk6LMs9fec5NiA-lInNonMwHgzwL8ap-2nM9D6g60tGFNp7kbileAi39hxZoZIc5FuPxA2rKC4uw.jpg"
-    },
-    {
-      "titulo": "✨ Tira Manchas Líquido Vanish Oxi Action Pink 500ml",
-      "loja": "Amazon",
-      "preco_atual": 12.72,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/u5QAnJV",
-      "imagem": "https://cdn1.telesco.pe/file/CKVfGf6Qx_1aYsx1tC80pg4AdItEwoJ8C0HjXbUkodavmzzRsBu3Z2crBx2O7nGRX3tOaIcAqQiMqWMMV1-QLseSWt5M4USzWg1AKS8S602Y3T8Y3k_kEKLmk5JAXWVPnxHrXw_qF-QBg4ACsxaGETLfXukYq9b4le4nom016WvQrQXW3ob2zm3_oAZhG_G3OaLEG-uUVu_Ei0OngdtBrkzhGl02FwFRv_c3KSu3BHlPDoGvvmtWGRbmlPc3FA6TblXBh3tqfJm-fEQHBxXv918Nm-hlV_-Bc8DYI9nzrZksuIKwgwv7X3ISelpOHZ8zE_oBSx59A45ytVIwLxUmGw.jpg"
-    },
-    {
-      "titulo": "✨ Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
-      "loja": "Amazon",
-      "preco_atual": 1384.28,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/ATII4PA",
-      "imagem": "https://cdn1.telesco.pe/file/BhJPw4RDWGwlicxKa2jNu8eIKpQiBqj-IHFs18qSAVCvQ7qqJSHyz3FHnfWxW-1yBgQCPpNYfBjg6-ys3j-DApPCW2p_h_c6Yd4vCXZJ4GTzFaN1QXwwDCaiYQsI37q2Vhpd97X92FgojFVDfYNveNJUPE2MuqxEL2MlBVo8ZyOxag85CfgUBePhzlB9X8gm_Blkwg42IlDmpgORaq6oRTqjxWSdrGb3sMfs9IJNg7n30ONPDKKVvcU4h4pEuOf7lDqKtKaNv2cEBbRzZkvl-Gs3nHw90CoDIPanDawsYs8hy7O96BBF2tfdzisE4BHXvnbx-O85aG7UilcX2Wof9w.jpg"
-    }
-  ],
+  "ofertas_canal": [],
   "cupons": [
     {
       "loja": "Mercado Livre",
