@@ -192,7 +192,7 @@ def buscar_ofertas_steam():
 TELEGRAM_URL = "https://t.me/s/economiaA2"
 LOJAS = {"melila.me": "Mercado Livre", "meli.la": "Mercado Livre",
          "sshopee.me": "Shopee", "s.shopee.com.br": "Shopee",
-         "amzzn.me": "Amazon", "amzn.to": "Amazon", "fxop.cc": None}
+         "amzzn.me": "Amazon", "amzn.to": "Amazon", "fxop.cc": None, "meli.achados.me": "Mercado Livre", "achados.me": None, "shopee.achados.me": "Shopee", "amazon.achados.me": "Amazon"}
 
 
 def _preco(texto):
@@ -306,7 +306,7 @@ def main():
         return 1
 
     # Se uma fonte falhou mas já existia data.json, preserva os dados dela
-    if erros and os.path.exists(DATA_JSON):
+    if (erros or not ofertas_canal) and os.path.exists(DATA_JSON):
         try:
             with open(DATA_JSON, encoding="utf-8") as fh:
                 antigo = json.load(fh)

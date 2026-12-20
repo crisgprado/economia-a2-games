@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T04:35:40-03:00",
+  "atualizado_em": "2026-12-20T10:01:25-03:00",
   "gratis_epic": [
     {
       "titulo": "1000xRESIST",
@@ -81,13 +81,13 @@
       "link": "https://store.steampowered.com/app/814380"
     },
     {
-      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
+      "titulo": "God of War Ragnarök",
       "loja": "Steam",
-      "preco_atual": 124.95,
+      "preco_atual": 149.94,
       "preco_antigo": 249.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
-      "link": "https://store.steampowered.com/app/2215430"
+      "desconto_pct": 40,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_616x353.jpg?t=1776465233",
+      "link": "https://store.steampowered.com/app/2322010"
     },
     {
       "titulo": "ELDEN RING",
@@ -117,7 +117,152 @@
       "link": "https://store.steampowered.com/app/2358720"
     }
   ],
-  "ofertas_canal": [],
+  "ofertas_canal": [
+    {
+      "titulo": "✨ Coravin Timeless Three + sistema de preservação de vinho | By-the-Glass Wine Saver, 2 cápsulas de gás argônio puro, 2 ",
+      "loja": "Amazon",
+      "preco_atual": 1920.15,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/xjQE4Bi",
+      "imagem": "https://cdn1.telesco.pe/file/RIMdONXO1d4xgSZUzkklfnDRmVPXHmT75PijuFA3ZcqrXiXbDl_5RX51RWQt2S7eR1ncEAVvOnjSx6XsRMT0g0v-EYZkAXFO3Nfb1ncNS4vzCGW6JT3IlLo2NhNAtJVFhWWGkeEl4uxJ-nLJXuJoZw-rBb_DmgFkxa99xnbMtzWXpHFSMikv_tlmgaBYb6oUQRrSPntvuwhZaGZtgAZS3Ht2HHAoyrQw6RZfcPtUu5vfNOV2wMeTT7q_xEZ-yoa0mz1I6EAqS0xjMAMpfVE9vDHfJUwhUC8ogrzIS57WqnW1IBKlUFZvxuPL32lMjXgvnUtmYGcjAudmlvIGDKnPWA.jpg"
+    },
+    {
+      "titulo": "✨ Ventilador de Coluna Mallory Chronos 140W, Silencioso, Com Controle Remoto, Hélice de 6 pás, Auto Desligamento Program",
+      "loja": "Amazon",
+      "preco_atual": 210.99,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/PRYLYJC",
+      "imagem": "https://cdn1.telesco.pe/file/R5YFJuc6IjFc65z4rHR2KLLJ6vSkxd8G1ot1fJMWNRTzQCFhh4B8PCCSadVhnKi8d5GYGCcrkN3D0ioQf6RFX0pfcUehmZd214HvkbehismhKZZ5T6_0kkLPKJOT6TTs3zAg5lFwuo4Gd58WtzvuDye650W39mpfm3Xdt01uT5pcAwUPqjLIVtN5mlU6JX1YSdUUnysoPjLkEcrvkxmEqCHyqww61tkvRrrfWr-8dcDZg2qz4_KHE2VnLvpVhJ_M2rQ4l-R8qsf8xeOzptXoalGWvNq6fuZycA0JyfXESGvKDmpP6wO5T4jFiRXJtajJyjEigEhqLDjV3ckagyfHug.jpg"
+    },
+    {
+      "titulo": "✨ LEGO Pokémon Venusaur, Charizard e Blastoise, Conjunto 72153 (6.838 Peças)",
+      "loja": "Amazon",
+      "preco_atual": 3675.83,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/vIQLWEv",
+      "imagem": "https://cdn1.telesco.pe/file/Ph2aRyCEJ9qbf2ox0XheO8gXp3sRFybH0_0D4fRsZR6HnAltcMf9sNmGJ7zCjBcAuHpdgb_FrqXqZfw6zXsN_2qbUzaA6Ap1Bgga1UZLMIxHcG1AjcXPXO2-0j4tOqM4AN2SXPOIZ1Bin4fpEZDj2b5J_PWjEbP6DgJ21iA4eTGBTixlWiZL5BdoIbY0b9ZZXjWQx-1wQwpicmHbaB1Yip11NBafsCi0mMf7jp4QoFHIl3P-W7DTg2hyuIXSkmq5V1nQf_1va80cu0MWiTO7o-dkgawAwhGO6iL8KjiVcZ83MIQRYUZHseNYIVP_yvNmr7JFNDzE39L1jvQ82Rq8lA.jpg"
+    },
+    {
+      "titulo": "✨ Duracell Pilhas Optimum AAA Palito Pack 12 Unidades – Dura Mais – Para Controle de Videogame e Brinquedos",
+      "loja": "Amazon",
+      "preco_atual": 74.9,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/XHyThYP",
+      "imagem": "https://cdn1.telesco.pe/file/sjub7pMD8ngDJefYfR6s2PvioOMljiGoQm8g5a813frB1C8D6p4VVMBYAmWYkZ8z9DYPLOBmZ3NEkCVbsXuDV0ujb6807Gn5clR7ywcWTF8aOQch61ZHIRaug6yGV_co_PAQwSzkteQSozEW2yHtLL5iiYgJXdcvuOwZCPEp3fqGp3IPgB0krKueofNW74558IJGS-SxR2qRcABAf9692g_6hb7kbACFlgH7teKoQb4q10UYNy7D5ILpoIynhZ2_HmKWqBD6toY3Kr6f6kN2iy4cuUAMcImU-Hy53PJ-t7yqvqOqtxsG8bOic_MDJOa041nKcFgEgZx742ujBjOxaQ.jpg"
+    },
+    {
+      "titulo": "✨ Whisky Buchanan's Deluxe 12 anos 750ml",
+      "loja": "Amazon",
+      "preco_atual": 115.19,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/FWQ4pHu",
+      "imagem": "https://cdn1.telesco.pe/file/LcFUWPNm65zW8-Aff4JMHIK8YHIx8SVl66rGFfalhPf_FckXA9OW-KUuTvrICXk50ImyeP-Xz9ujfqRTtonyqeqGF-TISCbRRbp62uA3oZhR_8xm__rNZZy0T2x50RAvVWR06BUbeAJTxy5qOMD2nHKT8EJoJmPAtiI7LW8NDmv9TpRXn7UkmJDbSyKoAqdCPqwggPw_uApjbqGAOZaLHTqU2P--6cZOHmjUHfTeqdKXg_BioxbcdTZKNXSoBh6KK_M1ekgu8WsnKY8jM5ZvVjpwCY6fyevcQmQE730CsUHhlb2xZ54YdxypWDGrUgCHxYD4QllEYb1e92u0FQFYhQ.jpg"
+    },
+    {
+      "titulo": "✨ Electrolux Lava-Louça Electrolux 10 Serviços Inox com Programa Lava & Seca 50 min (LS10E) 127V",
+      "loja": "Amazon",
+      "preco_atual": 2949.0,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/SqEqtuV",
+      "imagem": "https://cdn1.telesco.pe/file/nph7RLz49Yt0wOnk1nc2aSRebpQf8dm25tCli4g9aU4SMffYNkdw4iDwj2nTmtSmsm_3InaM9o35MmHpx_9lWqJnXkSavIQ8sOtsEEJxRekzdQbxNtVwMauROlDaz1MRXZQPNMAjhB6rxJXQbDKBdxIQOxIh38B83RV45P1pZ3ZZM7yRtFUFLKWXdpbRVpJKHhwJtH8QQn2i-5h1Z_cpIlSvAl4wlRkMtEz-8CSCfFxA46HmOWMZXZkimAo7XviK-RFEu4n3_sRpe9GH3BkmRrUCpzmPWthWacoM21DO8WMiB6sCkwN-MHkQgDN9qxhmbsBaHBK6dyyuLNod5SGJ5g.jpg"
+    },
+    {
+      "titulo": "✨ Whisky Buchanan's Deluxe 12 Anos 1L",
+      "loja": "Amazon",
+      "preco_atual": 141.07,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/mrsBRlk",
+      "imagem": "https://cdn1.telesco.pe/file/AcXCgXBE970BdMLRsrvG-tu1qtSkpyNrg5wBuhSfCUa_kMCOuBpV2fFJL8nbTO1CE1tM7zsx99-Yp-IGmye4qtkcgUfRffshC6AapHBogr4nVV1q8TvR3YNkfHWuQDA9Bw3LxpqcahJcPPXIzmaqekbpdq2uQsXKAOgrAJbVB77NfYv7cTdsVIM3kvF0G2OHw24MlIYITSLiWTVn26XDg9oGEBHzGhJhf2BbFTK8H7x2bRE1lJpE1y5ayS0vITWabKS7W3ViW8iDIRvhwq5GpG94IKjxmkxebbJr-AXbQyoF4OWpQVwX-j110gLdztxwDxpP5e62ujg2DHp62xTRuA.jpg"
+    },
+    {
+      "titulo": "✨ Maleta de Maquiagem Rose Organizador Profissional Com Rodinhas Compartimentos Ajustáveis e Design Reforçado Para Maqui",
+      "loja": "Amazon",
+      "preco_atual": 853.19,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/TwTGnYy",
+      "imagem": "https://cdn1.telesco.pe/file/mf-pfyZcDJLawddsZieHBqnY7oUJX3mnYH-tjJGZiKbCINy7_gaFQKdcJLWZ_445VlglKL3NqbHoybxvkG8Kc_SKYzNxR9VZgBteUybAjc6rx6kEOs_e11_CwLOExI_70PWeI-TZ9f_dYljf5AMxzsjWqKH42omvFoKCejlOGOq0d8fjOpgMWRL275vmUwfIrnHufpLl2xDVbqV8Z0a5XCKSbeUoaiQyaZnbHFx7UEYBKqVM3hQD5ExfBLUrA2BUqUuzU3EONlBblY11jOiIT3wjSQg3dtjh3h6wHYjArpAOj289_Yu2SSs4BH6JxU5TxKOvKc91CivYdmABOHgcKA.jpg"
+    },
+    {
+      "titulo": "✨ Escova de Cabelo Tangle Teezer The Wet Detangler",
+      "loja": "Amazon",
+      "preco_atual": 89.89,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/UGOiHkn",
+      "imagem": "https://cdn1.telesco.pe/file/bvkkVJQqpAKpMyAnDi2hCnvbvZDXX49hdcvz_5_3eqe2vn9b4ot1pi3b0avUKGI6x5KS5dl1pjw-5MKEwBU4uF7zWqrmF3kIlc81wnPUKDMqvOg43FSgjDK6X81y6CLIu51upxFEx6o9bwi4xtN_wNhSJ53sRJhp7yYF-qIKRJWbyP_quMiHlb7-sdFB5iwflhF3odz_g7G_a1g8SWa_TalBckJVSyHwc9U20YZdCXocH67qvAMQrlzDfDi9DkxJfFGlAF8Cj-E_VYByZL7NqLyEGRTK_SWiANho7wVSvg1BArhRT_hlNEUfvAskGyP1tj_-cX4mJIdTw7MU-ltdPg.jpg"
+    },
+    {
+      "titulo": "🔴 Ofertas por tempo limitado",
+      "loja": "Amazon",
+      "preco_atual": 20.2,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/k95HUL3",
+      "imagem": "https://cdn1.telesco.pe/file/LGMeHZtbl8D767NxlKeoXSpeX4C96pJuccOMh6gW2IVruHKNDuUBHbtthk5vQ3liE10zS2uMjM2ox4zY8aphsmZWtKGf-p97vwuAlTHl1jnnjS_TSJkmYsNC5Uy9dhQF3DNW5WEM1oBeSFVoCQwia_EG0hha5Hn_FuNQCLnlWpT5OrpAJwoAWQXg4frWpO3bLe6-9Mksi15jWsAahlE4LEWallREMxeUFgLQ7p57V-U3jphdCqdGQu8wpa0cxgeB835QottDJ0Lgm3F2nRopw9_Ppm9LfWBixlcbsc1JImjruXJIVhcG_So5q6zJ9ISf-dYzZASsEaEmqwpFn9SgOQ.jpg"
+    },
+    {
+      "titulo": "*Tênis Masculino Olimp Caminhada Esportivo Super Oferta",
+      "loja": "Mercado Livre",
+      "preco_atual": 99.9,
+      "preco_antigo": 119.9,
+      "link": "https://meli.achados.me/uOVY7wl",
+      "imagem": "https://cdn1.telesco.pe/file/pruu8J5DmXEIr7gjJmxrQZgRQDJOM-rneS5wMIDxSbsZc-JfXdM5Wz5AtRIzVOEAcdP-1CeiUV5vKoXAttsoTWj1ChLdzcJDqZOyREPDAxJtPcXewzhroTu21T437e2Nn2WavMtUdUUl2fbxMzPNadugTLsFyLjAKKf2y1b05Jllpk2CHqAx44VCbxlgGtsr5eOBLuD3fNWiDlJZOaRf4LqC0mowaz8GtiVLCLPdVDp8v_XWMszMS4kwskYSrPdhOS5nDFSO_AuPSIio1cB3mYsfW63S8R8e_on4GiJDkn2CPoi3Z6cAMnggzVX2Np7X0itHpl_8S8GZpBUvJWTxyQ.jpg"
+    },
+    {
+      "titulo": "Creatina Gummy Youmint Sabor Tutti Frutti Zero Açúcares 60 Gomas",
+      "loja": "Mercado Livre",
+      "preco_atual": 63.0,
+      "preco_antigo": 139.97,
+      "link": "https://meli.achados.me/o7qpxNR",
+      "imagem": "https://cdn1.telesco.pe/file/poJuEPH0Km6kl02NLtRDAGb5lQGBf7T0a4QlJjSwiPmnEyXhbcWFQJh4iJKzEcIJEnQio7VLk7OPzRd0ORwXWdAxGdkxoXD8KCcQ6QuEhGnueAKRpO7ndTkVEO2Ea44kenvyKZtz78A79_iu7tN_2H5HrSXnIJzgHXNj2bcUe-nc5Ym0VedbG1_l4sCf3co7pK6l_UfYbGyz31XT9V51KbZ3BKQo6bVRaEeE0s9dueuFH23qreRku_fmlcSyIsoWzFWTBbMUmKW1yoSDSxtbBfIoIF7dByjeeA3YDlnhFStFiS-easur4jh-WHaDA9qVlIuDYB5Dc_cV06JSK99_mQ.jpg"
+    },
+    {
+      "titulo": "Kit Querosene Perfumado Chá Branco Premium 1L Natura Clean",
+      "loja": "Mercado Livre",
+      "preco_atual": 22.0,
+      "preco_antigo": 37.99,
+      "link": "https://meli.achados.me/jEB4KT6",
+      "imagem": "https://cdn1.telesco.pe/file/rnsOkbH-mqDuMymIfL2G3N5SJ9j8cnuLkxleW-Qe-wA7JAnXvs1zUsFNGMGJ249e6vU9FBO9UQAyFofA765R6mlq1fg7BvNGiqkExg2ztTQBdNgVaKBbNmR1puGQfwiXx8TQnRTNhpPAOvmHUa5g7yqhgP2bINwje4_3fPi-jVCcWuIq5S88sn5aIeJtZzRTs24LGLbBQ_5nl6HmxqMQ93HV1DXtlvkb1Gpw5RaLLrqygVqhuLq9puzqq25eE5dGdw1XqBbJ17p11-nUEPush1-9Xdu3QWWEgrzRN2ef4RqFQ0VjWcZtDHuUmZdSNLZmXJdC-TS4dk0qwbse_2CWyQ.jpg"
+    },
+    {
+      "titulo": "*Jogo Facas Tramontina Kit Conjunto Faca Cozinha Churrasco 4p",
+      "loja": "Mercado Livre",
+      "preco_atual": 38.0,
+      "preco_antigo": 59.9,
+      "link": "https://meli.achados.me/oEGmqSg",
+      "imagem": "https://cdn1.telesco.pe/file/fMuhfgp0qPb2RZ6IC30t3ne7hYpliSrLZjpZSymLk-IOMFLLlvKsUfsE1chBvMXPGD0rPo4zwRl3-p-FllnlpCrA5aGvz0Lx-s6sycOZAmKoQmLOQR21yMYQoJq6wcgTKgVXSghx7bdAOJ_bvWL4wvm1C7SGtBUj8mkZ4M0xI81tynn3cgxCwlAKZ8tNDeo4E-H3BD2VucxpmG3Pb9N3eDv1WMU9KJrOuRnQjRSfWoIrZcBuZyWNQT-y68iQ8S1xEkDBQEWHhdqP5HxMVkT1pHfvonc-roqYOEPZ4HFeJpo-N7PzhCx_6QWWDOHLIINhFOc48cqy4ZPxHIagBprB-A.jpg"
+    },
+    {
+      "titulo": "Tênis Casual Feminino Confortável para Todos os Momentos",
+      "loja": "Mercado Livre",
+      "preco_atual": 63.0,
+      "preco_antigo": 200.0,
+      "link": "https://meli.achados.me/iP3kxnj",
+      "imagem": "https://cdn1.telesco.pe/file/a5-RJkHX4SVFseadLzoiuwseeLzE6Y_XlkwmMqcL3OCnhXgZ7GuZ9ne1JjPfk34wjknzYO5PhqOImElxryQiaYEQxkrogel6vedec-yL4NZcpBZQqxUs20dZLzHVX7Hh5Pr60gqcYA2mBS3kgTGGgJ0ihOtjc22Iv_siUGCWBostQSDybaZga_CzbFQeENbdzYZ0aFZo_K1iS1Z0egAtQtw7fOpSceeFaH7MnYmDtCpFvzzPrR1BvHfeWaU8uyHnZuCTRUXRDuST_eQr6UFlP3HONc54NGHojxI8EwBkiCUph7W3YzZUE76bkXerRgtaF2MypnctczZJpSQZanV-cg.jpg"
+    },
+    {
+      "titulo": "Calça Feminina Pantalona Duna Wide Leg Cintura Alta",
+      "loja": "Mercado Livre",
+      "preco_atual": 25.0,
+      "preco_antigo": 79.9,
+      "link": "https://meli.achados.me/ekgl9ti",
+      "imagem": "https://cdn1.telesco.pe/file/IDR86aZCpEFMnwkB0zPzQ9i8a7G5KLIITGS7uyjPRT0qRb47XbGK0hFn1vzYhIj8NxDii2-1nSFxCw5FHL_iX7wAXH1bDsJcMw1qclqb7-aGmYFVLHUF0ypLTy5Ub7GPe_9u7fLluO_cDDA2IQ3hlx1Ex60VSTKMNQPhK34KLWtjt_0yx0snusVm2okq63TbKNy7FXQvTxKzFdvXTHj-LZilMPo1pv4501ynJ9eYlXqAMTJ4c7I-GMk0tEu9VG2_xgR4L2Rq-q5nGCcZ79K-66lfMJo1tO0So1l8MIgnopn5tSA9PHji6GrGylDmszfgCK1CSpSFhN5HCY7X1xyxEg.jpg"
+    },
+    {
+      "titulo": "*Câmera de Vigilância Wi-Fi Interna 1080P PTZ com Visão Noturna e Áudio Bidirecional",
+      "loja": "Mercado Livre",
+      "preco_atual": 120.0,
+      "preco_antigo": 149.9,
+      "link": "https://meli.achados.me/uHCLjG3",
+      "imagem": "https://cdn1.telesco.pe/file/BKXuidRdVZtm4bDaM40eh9QCYz9C4cMXWo0oVIy4AsadPtEzcBiFzXoigojxIlEe4tlg18nIMhJGwxDbLeCnP2NfQpCP7X3gGS2EMeJ1LF6tIBKd9OtD7PhYfwWGFf4vH0HI8ogTnqeLPKY3m4uf2M04inJWBRxutQuKB2ZofyYfskNRX_v9VWnMgcIZnVNPsZ6z6xF_ZZ-GmKTDKTZc78f0luPPbDNeCsRTOshgkcCroNoBXbJe9ThRBlBXEHfuAFQXUlgVvRrzndLwYD1NwN3ozs-q5TdGkXNVGk_OqkcS_CgBdT9ldGhrcbDvH1vvXPapVWPXdr9oH59Vh7Y9Qg.jpg"
+    },
+    {
+      "titulo": "*2 Luminárias Emergência Lâmpada 30 Leds Recarregável Bivolt Branco-frio 127/220v",
+      "loja": "Mercado Livre",
+      "preco_atual": 26.0,
+      "preco_antigo": 39.9,
+      "link": "https://meli.achados.me/9g1lZyg",
+      "imagem": "https://cdn1.telesco.pe/file/QkFEe07hHlqZHX3OAO1Y9sACKxS84QqipmT0XAedrj02cp0bHBEhnd8N93vuFWyjIUMcSMMX7FjLVMgakt49IVc7UPVcJLvQfErjTte0BJlX6JaYlYwFrAOR5HtWA2OgfYUT86L1t8Y88z-nQG-fK60LpWcDu6b9aYGCQ3k60rhdVfiuE64PTaVPGzx5oSoKhPppCLxNjOaPQGgtEcgPwX_3ZfDYthfPYSs59YZlUFB2qzli08lbAURtvua7fOfJlQn58swODQlzMiFukzfFrHnF1Cns5YQjvs-13Mf4ohcUFjgZs3nbf40PdBY36JkkXRv5VtE7kUF6AQ8Xt1nqGw.jpg"
+    }
+  ],
   "cupons": [
     {
       "loja": "Mercado Livre",
