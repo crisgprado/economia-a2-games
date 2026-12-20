@@ -1,27 +1,15 @@
 {
-  "atualizado_em": "2026-12-20T11:03:30-03:00",
+  "atualizado_em": "2026-12-20T16:01:44-03:00",
   "gratis_epic": [
     {
-      "titulo": "1000xRESIST",
+      "titulo": "Graveyard Keeper",
       "loja": "Epic Games",
       "status": "gratis_agora",
       "preco_atual": 0.0,
       "preco_antigo": null,
       "desconto_pct": 100,
-      "imagem": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-      "link": "https://store.epicgames.com/pt-BR/p/1000xresist-fd0537",
-      "fim": "2026-12-20T16:00:00.000Z"
-    },
-    {
-      "titulo": "Mystery Game 5 - Holiday Sale 2026",
-      "loja": "Epic Games",
-      "status": "em_breve",
-      "preco_atual": 0.0,
-      "preco_antigo": null,
-      "desconto_pct": 100,
-      "imagem": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "link": "https://store.epicgames.com/pt-BR/free-games",
-      "inicio": "2026-12-20T16:00:00.000Z",
+      "imagem": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+      "link": "https://store.epicgames.com/pt-BR/p/graveyard-keeper-fa5116",
       "fim": "2026-12-21T16:00:00.000Z"
     }
   ],
@@ -43,6 +31,24 @@
       "desconto_pct": 75,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_616x353.jpg?t=1759502961",
       "link": "https://store.steampowered.com/app/1174180"
+    },
+    {
+      "titulo": "Sea of Thieves: 2026 Edition",
+      "loja": "Steam",
+      "preco_atual": 27.49,
+      "preco_antigo": 109.99,
+      "desconto_pct": 75,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/1617656502fd33cb55deaff55fe1ffada0c51e18/capsule_616x353.jpg?t=1793617680",
+      "link": "https://store.steampowered.com/app/1172620"
+    },
+    {
+      "titulo": "Sons Of The Forest",
+      "loja": "Steam",
+      "preco_atual": 24.02,
+      "preco_antigo": 88.99,
+      "desconto_pct": 73,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
+      "link": "https://store.steampowered.com/app/1326470"
     },
     {
       "titulo": "Cyberpunk 2077",
@@ -81,15 +87,6 @@
       "link": "https://store.steampowered.com/app/814380"
     },
     {
-      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
-      "loja": "Steam",
-      "preco_atual": 124.95,
-      "preco_antigo": 249.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
-      "link": "https://store.steampowered.com/app/2215430"
-    },
-    {
       "titulo": "ELDEN RING",
       "loja": "Steam",
       "preco_atual": 178.42,
@@ -106,18 +103,17 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
-    },
-    {
-      "titulo": "Black Myth: Wukong",
-      "loja": "Steam",
-      "preco_atual": 160.99,
-      "preco_antigo": 229.99,
-      "desconto_pct": 30,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
-      "link": "https://store.steampowered.com/app/2358720"
     }
   ],
   "ofertas_canal": [
+    {
+      "titulo": "✨ Smartphone Motorola Edge 70 Fusion 5G - 256GB 8GB RAM + 16GB RAM Boost, camera 50MP Sony Lytia 710, Tela 1.5K extreme ",
+      "loja": "Amazon",
+      "preco_atual": 2221.0,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/OviUvZW",
+      "imagem": "https://cdn1.telesco.pe/file/d03ehXa0bIHMXmtHR-s-7esy8Ydg0fNXJpOwAFmsa-DLd5A9Owt220RVXllakklVKZjXy7LVfpPhjJ237NbBHC59fiSWQb2Dtl25nKaVcBV3FJa_64i129S63HAddXcCKS9f5ckbYKbNuA8KWv9ipRHYvjbVjDQskRLHSZzUsHKwDoEbUBi8H_xuf3xJhpx_x3sGUjIPfW2EdaiubG0MOk5H7zMsBkSJovMfj3QqNTILPQnZtKn4eb0tvEijMdSWr0npaunVIUvmuOT2y4BAgYlbTbbeVLxicB-PuSF0efFl7BkO1cK4PScJvNC1OzCZLt8-YX75ui3zMK2CNBvDPg.jpg"
+    },
     {
       "titulo": "✨ Torneira Cozinha Flexível de Parede com Chuveirinho Trompete Cromado Heemli",
       "loja": "Mercado Livre",
@@ -253,14 +249,6 @@
       "preco_antigo": null,
       "link": "https://fxop.cc/k95HUL3",
       "imagem": "https://cdn1.telesco.pe/file/LGMeHZtbl8D767NxlKeoXSpeX4C96pJuccOMh6gW2IVruHKNDuUBHbtthk5vQ3liE10zS2uMjM2ox4zY8aphsmZWtKGf-p97vwuAlTHl1jnnjS_TSJkmYsNC5Uy9dhQF3DNW5WEM1oBeSFVoCQwia_EG0hha5Hn_FuNQCLnlWpT5OrpAJwoAWQXg4frWpO3bLe6-9Mksi15jWsAahlE4LEWallREMxeUFgLQ7p57V-U3jphdCqdGQu8wpa0cxgeB835QottDJ0Lgm3F2nRopw9_Ppm9LfWBixlcbsc1JImjruXJIVhcG_So5q6zJ9ISf-dYzZASsEaEmqwpFn9SgOQ.jpg"
-    },
-    {
-      "titulo": "*Tênis Masculino Olimp Caminhada Esportivo Super Oferta",
-      "loja": "Mercado Livre",
-      "preco_atual": 99.9,
-      "preco_antigo": 119.9,
-      "link": "https://meli.achados.me/uOVY7wl",
-      "imagem": "https://cdn1.telesco.pe/file/pruu8J5DmXEIr7gjJmxrQZgRQDJOM-rneS5wMIDxSbsZc-JfXdM5Wz5AtRIzVOEAcdP-1CeiUV5vKoXAttsoTWj1ChLdzcJDqZOyREPDAxJtPcXewzhroTu21T437e2Nn2WavMtUdUUl2fbxMzPNadugTLsFyLjAKKf2y1b05Jllpk2CHqAx44VCbxlgGtsr5eOBLuD3fNWiDlJZOaRf4LqC0mowaz8GtiVLCLPdVDp8v_XWMszMS4kwskYSrPdhOS5nDFSO_AuPSIio1cB3mYsfW63S8R8e_on4GiJDkn2CPoi3Z6cAMnggzVX2Np7X0itHpl_8S8GZpBUvJWTxyQ.jpg"
     }
   ],
   "cupons": [
