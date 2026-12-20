@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T10:01:25-03:00",
+  "atualizado_em": "2026-12-20T11:03:30-03:00",
   "gratis_epic": [
     {
       "titulo": "1000xRESIST",
@@ -81,13 +81,13 @@
       "link": "https://store.steampowered.com/app/814380"
     },
     {
-      "titulo": "God of War Ragnarök",
+      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
       "loja": "Steam",
-      "preco_atual": 149.94,
+      "preco_atual": 124.95,
       "preco_antigo": 249.9,
-      "desconto_pct": 40,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_616x353.jpg?t=1776465233",
-      "link": "https://store.steampowered.com/app/2322010"
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_616x353.jpg?t=1763409398",
+      "link": "https://store.steampowered.com/app/2215430"
     },
     {
       "titulo": "ELDEN RING",
@@ -118,6 +118,62 @@
     }
   ],
   "ofertas_canal": [
+    {
+      "titulo": "✨ Torneira Cozinha Flexível de Parede com Chuveirinho Trompete Cromado Heemli",
+      "loja": "Mercado Livre",
+      "preco_atual": 33.52,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/5hO6rXq",
+      "imagem": "https://cdn1.telesco.pe/file/o30Fjo_uJHpIFnysN3ywVAkez80V0-A93wWOYoY-8Dl09b4_rwAoEBXw8g3YTb7s8ZUvpHlwl6honDAVyR3QLB1l7t2uXkFjJKdiFWznnvi_bKSA0wnaK82PasLl3JOSrZCjaPuMtYFh67-h8oMQClrJTewFpm6oJBuH5ofnSxn1wP_bYUb5a0QBAKQMnBrxIsFeYmq5FxvssvITu1kpeu63YMH0w2sSxR5swnb7nIe3bBUFovZAaggmoOsQyin93bA35rsmPUxYQ8MEJFxjqUizekoFyEi6i1OifOpsgHsT1xtkhZHalzx1nJ1_zgvQ7chyhSCvmYKcgCOhBkmOiQ.jpg"
+    },
+    {
+      "titulo": "✨ Ar Condicionado Split Piso Teto Hitachi Air Core 500 58000 BTUs Frio SPC60I5F - 220V - Trifásico",
+      "loja": "Amazon",
+      "preco_atual": 7898.0,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/UTuuqhU",
+      "imagem": "https://cdn1.telesco.pe/file/gMjJGNt-cOc_DErJUZ_skfkq1uQx-QxN1qh60gtunRHu959a7SEvmAdDNOZ7de1RHhvxW4UIHiIZukr1GEn7hYDGyDrD487lKURG77dasGoLwCyAvFzANlUeH2p_2w1XCCInz4uzm3ZLInvbrrRSEFQLhEMEOFpxViHrFnbHUqHul09oQMTJFCrn_9s74nHqJHtjF90uHf2dvMrujuOEeLxt0PiwOWsuJ0yvbFO9mMUvJEpjdrjq_puBstwmqqI_iUil9fC4FPDwrMzqZa9s-mzdqiyO27Qtw1o3MeF6wcjLsuV0CDTTtfi1LX43qAFBQYf7dOLq1A-9EOu31cR77g.jpg"
+    },
+    {
+      "titulo": "✨ Loção Hidratante Corporal CeraVe 3 Ceramidas Sem Perfume 120h 473ml | Loção corporal e facial com 3 ceramidas e ácido ",
+      "loja": "Amazon",
+      "preco_atual": 88.33,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/qN6EQHc",
+      "imagem": "https://cdn1.telesco.pe/file/AiotqV3ZpFeUa2dSyfkzJOCxv2NVeVJewB6ntmFJBQ84PNhuHrOUrt37n9N8Lt9IL1RWr893v6rL4Gwi-6vw3Z8JJG_2XYK9dEFONN-9z7falQeRziL-O3k3_EUNWRt3Rmrs2OMFISKNtrCxWfrkaJ6o5S8-qAvd60zMIwcBqKFfqOYE4LtibOppFQrzqT9gIe0CUSKkJppXNIzPqiXaiHhjamTuUTcLxDZ1ySJ3_phoMrHBqukpw8uhv4yYI3OUaXwr7mh3ER4aBUTq3tNC6kQR78lWj-Hp145yL8flPyik2424fX1gD6WzMBghII3X_wHoyeg-MGH9Nd9qybrEYA.jpg"
+    },
+    {
+      "titulo": "✨ Kit 2 Conjunto Top E Shorts Academia Los Angeles",
+      "loja": "Mercado Livre",
+      "preco_atual": 48.99,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/f2mVOAg",
+      "imagem": "https://cdn1.telesco.pe/file/LQNzC4W8JtnC0IXA5tGy5o7JfAKMgh_KdsiDmjyokG1ovopWTE_2qLp_FgNSvLjDVvG7B_j9tfgY7dIXd-6WMolVyZYtCRkVs47foOvDj671QOeQKAwJxVQx6IKL0eD4Afvxo4pNn2C82UHuqkvSZ-48kbIvHX4L6VTYs2URxefWrRGYuCs2uGVexUJc5ygCtQTSoMlywejaNKngPSr3RC-QWe5TTC4Cwy42Vhz6RQOevrp6vo3VwaGH6r4ubr00DngMPuyvGELY-kFXl0lhQIPJDHUlQV6MXEN842wlqN6aCv-0kgsi9RME61BuKJ5yWhpxqIKkyLS8656LDLKpzg.jpg"
+    },
+    {
+      "titulo": "✨ Ar Condicionado Split Philco Hi Wall Eco Inverter 30.000 BTU/h Frio Monofásico Branco PAC30FC 220V",
+      "loja": "Amazon",
+      "preco_atual": 4046.97,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/Et4QzJJ",
+      "imagem": "https://cdn1.telesco.pe/file/R7KSX795N01lXXgNxBNN1O2m2XE85GgyHNKpEXJDi2ozIZLoHHFJfvDyILoMC85_WJUYARTcVtUosPkV0V-Et15ZgOD0yP0PHXMC1Luo6g5D_kAEAk4AVexSr1mGelUoRW-c4hLK5Ia0CXnbt2L-fpMyOnhEQ0XpZRXTYmAlzXvCZmVXBLgdtP0qygu-0YtW4D1BXygmvTvAv1XY1XLAqv4ucz0BCQs26nlwKLWUSy818EzKKaIJWcZp9wk3umNFIDL4Q7aFh0XrPsniOiIQHlFzz6GcCpMumBMmEFTPCBOABkx0Vtly1T3QxeNmWEUF8FtcxV0S8pwmapT36M8J0g.jpg"
+    },
+    {
+      "titulo": "✨ LYOR - Tapete Pedra Diatomita para Banheiro Marmorizado 60cm x 39cm",
+      "loja": "Amazon",
+      "preco_atual": 69.99,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/lVsQugW",
+      "imagem": "https://cdn1.telesco.pe/file/gMdmGHID2wW6svgsHZEQyA3eUkszsRSRB9t9zDJO4Kpq6eTsPpSjE92OWXFV6D8R2wjY999EPg2z41Sp-tqlhnwhraw6d3DVYBpLzKsgnNKDQTuGbwcYy4KRv8qJ_Ka7KD9Zd9egl9Xsuj1FGFw4Nj2S28ZruTsi2e1Y1I_ae-X63v8NgAwWL1JFQkSJrMk7r2_41KAQus1u5cQivv_nH92DUP5GSgvenX_PyndRJBFR73l_HovlNHkcayavLL_vO9DIFpzTJGYjSz3HM788AMeA74qD7W0HLCfdIkD6qFCcv2WK7U72BMIRNmM_Lh2AFN9naAJtodWYn_3gfQHOrw.jpg"
+    },
+    {
+      "titulo": "✨ Misturador Elétrico de Argamassa Mestri M-235",
+      "loja": "Mercado Livre",
+      "preco_atual": 189.95,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/VJc1xhA",
+      "imagem": "https://cdn1.telesco.pe/file/VT3JOwz9igegAJuXbtnzqmVO3Ie7Naypb1yztDA56iPIrWNyfWRob-yy7rXLv1E9gyDkNRjcJalDgUvFf-y-Cg5h_9E1zVNrZMHlULLUi1IgjDZOW71UOyD6u1fhc754mHU1HlUkbtHogyH-ZVASCdQSHj1-mwVC79alym7Iyrga5RdjGy00Xh1W-sHUADEoCwyH7tVkGs0yd1aTqP6ztdgMINVej8P9hE4ySdofo9JG-mCN22p-xNsmim4fHZ9lOfECRx_94CznMkSUMbtVe_aTX-61QHMP0yVGhreobfUTAp5ysTcbtqFYU9U5B9fV60NHHqcxlgAQtRf1AuNn_g.jpg"
+    },
     {
       "titulo": "✨ Coravin Timeless Three + sistema de preservação de vinho | By-the-Glass Wine Saver, 2 cápsulas de gás argônio puro, 2 ",
       "loja": "Amazon",
@@ -205,62 +261,6 @@
       "preco_antigo": 119.9,
       "link": "https://meli.achados.me/uOVY7wl",
       "imagem": "https://cdn1.telesco.pe/file/pruu8J5DmXEIr7gjJmxrQZgRQDJOM-rneS5wMIDxSbsZc-JfXdM5Wz5AtRIzVOEAcdP-1CeiUV5vKoXAttsoTWj1ChLdzcJDqZOyREPDAxJtPcXewzhroTu21T437e2Nn2WavMtUdUUl2fbxMzPNadugTLsFyLjAKKf2y1b05Jllpk2CHqAx44VCbxlgGtsr5eOBLuD3fNWiDlJZOaRf4LqC0mowaz8GtiVLCLPdVDp8v_XWMszMS4kwskYSrPdhOS5nDFSO_AuPSIio1cB3mYsfW63S8R8e_on4GiJDkn2CPoi3Z6cAMnggzVX2Np7X0itHpl_8S8GZpBUvJWTxyQ.jpg"
-    },
-    {
-      "titulo": "Creatina Gummy Youmint Sabor Tutti Frutti Zero Açúcares 60 Gomas",
-      "loja": "Mercado Livre",
-      "preco_atual": 63.0,
-      "preco_antigo": 139.97,
-      "link": "https://meli.achados.me/o7qpxNR",
-      "imagem": "https://cdn1.telesco.pe/file/poJuEPH0Km6kl02NLtRDAGb5lQGBf7T0a4QlJjSwiPmnEyXhbcWFQJh4iJKzEcIJEnQio7VLk7OPzRd0ORwXWdAxGdkxoXD8KCcQ6QuEhGnueAKRpO7ndTkVEO2Ea44kenvyKZtz78A79_iu7tN_2H5HrSXnIJzgHXNj2bcUe-nc5Ym0VedbG1_l4sCf3co7pK6l_UfYbGyz31XT9V51KbZ3BKQo6bVRaEeE0s9dueuFH23qreRku_fmlcSyIsoWzFWTBbMUmKW1yoSDSxtbBfIoIF7dByjeeA3YDlnhFStFiS-easur4jh-WHaDA9qVlIuDYB5Dc_cV06JSK99_mQ.jpg"
-    },
-    {
-      "titulo": "Kit Querosene Perfumado Chá Branco Premium 1L Natura Clean",
-      "loja": "Mercado Livre",
-      "preco_atual": 22.0,
-      "preco_antigo": 37.99,
-      "link": "https://meli.achados.me/jEB4KT6",
-      "imagem": "https://cdn1.telesco.pe/file/rnsOkbH-mqDuMymIfL2G3N5SJ9j8cnuLkxleW-Qe-wA7JAnXvs1zUsFNGMGJ249e6vU9FBO9UQAyFofA765R6mlq1fg7BvNGiqkExg2ztTQBdNgVaKBbNmR1puGQfwiXx8TQnRTNhpPAOvmHUa5g7yqhgP2bINwje4_3fPi-jVCcWuIq5S88sn5aIeJtZzRTs24LGLbBQ_5nl6HmxqMQ93HV1DXtlvkb1Gpw5RaLLrqygVqhuLq9puzqq25eE5dGdw1XqBbJ17p11-nUEPush1-9Xdu3QWWEgrzRN2ef4RqFQ0VjWcZtDHuUmZdSNLZmXJdC-TS4dk0qwbse_2CWyQ.jpg"
-    },
-    {
-      "titulo": "*Jogo Facas Tramontina Kit Conjunto Faca Cozinha Churrasco 4p",
-      "loja": "Mercado Livre",
-      "preco_atual": 38.0,
-      "preco_antigo": 59.9,
-      "link": "https://meli.achados.me/oEGmqSg",
-      "imagem": "https://cdn1.telesco.pe/file/fMuhfgp0qPb2RZ6IC30t3ne7hYpliSrLZjpZSymLk-IOMFLLlvKsUfsE1chBvMXPGD0rPo4zwRl3-p-FllnlpCrA5aGvz0Lx-s6sycOZAmKoQmLOQR21yMYQoJq6wcgTKgVXSghx7bdAOJ_bvWL4wvm1C7SGtBUj8mkZ4M0xI81tynn3cgxCwlAKZ8tNDeo4E-H3BD2VucxpmG3Pb9N3eDv1WMU9KJrOuRnQjRSfWoIrZcBuZyWNQT-y68iQ8S1xEkDBQEWHhdqP5HxMVkT1pHfvonc-roqYOEPZ4HFeJpo-N7PzhCx_6QWWDOHLIINhFOc48cqy4ZPxHIagBprB-A.jpg"
-    },
-    {
-      "titulo": "Tênis Casual Feminino Confortável para Todos os Momentos",
-      "loja": "Mercado Livre",
-      "preco_atual": 63.0,
-      "preco_antigo": 200.0,
-      "link": "https://meli.achados.me/iP3kxnj",
-      "imagem": "https://cdn1.telesco.pe/file/a5-RJkHX4SVFseadLzoiuwseeLzE6Y_XlkwmMqcL3OCnhXgZ7GuZ9ne1JjPfk34wjknzYO5PhqOImElxryQiaYEQxkrogel6vedec-yL4NZcpBZQqxUs20dZLzHVX7Hh5Pr60gqcYA2mBS3kgTGGgJ0ihOtjc22Iv_siUGCWBostQSDybaZga_CzbFQeENbdzYZ0aFZo_K1iS1Z0egAtQtw7fOpSceeFaH7MnYmDtCpFvzzPrR1BvHfeWaU8uyHnZuCTRUXRDuST_eQr6UFlP3HONc54NGHojxI8EwBkiCUph7W3YzZUE76bkXerRgtaF2MypnctczZJpSQZanV-cg.jpg"
-    },
-    {
-      "titulo": "Calça Feminina Pantalona Duna Wide Leg Cintura Alta",
-      "loja": "Mercado Livre",
-      "preco_atual": 25.0,
-      "preco_antigo": 79.9,
-      "link": "https://meli.achados.me/ekgl9ti",
-      "imagem": "https://cdn1.telesco.pe/file/IDR86aZCpEFMnwkB0zPzQ9i8a7G5KLIITGS7uyjPRT0qRb47XbGK0hFn1vzYhIj8NxDii2-1nSFxCw5FHL_iX7wAXH1bDsJcMw1qclqb7-aGmYFVLHUF0ypLTy5Ub7GPe_9u7fLluO_cDDA2IQ3hlx1Ex60VSTKMNQPhK34KLWtjt_0yx0snusVm2okq63TbKNy7FXQvTxKzFdvXTHj-LZilMPo1pv4501ynJ9eYlXqAMTJ4c7I-GMk0tEu9VG2_xgR4L2Rq-q5nGCcZ79K-66lfMJo1tO0So1l8MIgnopn5tSA9PHji6GrGylDmszfgCK1CSpSFhN5HCY7X1xyxEg.jpg"
-    },
-    {
-      "titulo": "*Câmera de Vigilância Wi-Fi Interna 1080P PTZ com Visão Noturna e Áudio Bidirecional",
-      "loja": "Mercado Livre",
-      "preco_atual": 120.0,
-      "preco_antigo": 149.9,
-      "link": "https://meli.achados.me/uHCLjG3",
-      "imagem": "https://cdn1.telesco.pe/file/BKXuidRdVZtm4bDaM40eh9QCYz9C4cMXWo0oVIy4AsadPtEzcBiFzXoigojxIlEe4tlg18nIMhJGwxDbLeCnP2NfQpCP7X3gGS2EMeJ1LF6tIBKd9OtD7PhYfwWGFf4vH0HI8ogTnqeLPKY3m4uf2M04inJWBRxutQuKB2ZofyYfskNRX_v9VWnMgcIZnVNPsZ6z6xF_ZZ-GmKTDKTZc78f0luPPbDNeCsRTOshgkcCroNoBXbJe9ThRBlBXEHfuAFQXUlgVvRrzndLwYD1NwN3ozs-q5TdGkXNVGk_OqkcS_CgBdT9ldGhrcbDvH1vvXPapVWPXdr9oH59Vh7Y9Qg.jpg"
-    },
-    {
-      "titulo": "*2 Luminárias Emergência Lâmpada 30 Leds Recarregável Bivolt Branco-frio 127/220v",
-      "loja": "Mercado Livre",
-      "preco_atual": 26.0,
-      "preco_antigo": 39.9,
-      "link": "https://meli.achados.me/9g1lZyg",
-      "imagem": "https://cdn1.telesco.pe/file/QkFEe07hHlqZHX3OAO1Y9sACKxS84QqipmT0XAedrj02cp0bHBEhnd8N93vuFWyjIUMcSMMX7FjLVMgakt49IVc7UPVcJLvQfErjTte0BJlX6JaYlYwFrAOR5HtWA2OgfYUT86L1t8Y88z-nQG-fK60LpWcDu6b9aYGCQ3k60rhdVfiuE64PTaVPGzx5oSoKhPppCLxNjOaPQGgtEcgPwX_3ZfDYthfPYSs59YZlUFB2qzli08lbAURtvua7fOfJlQn58swODQlzMiFukzfFrHnF1Cns5YQjvs-13Mf4ohcUFjgZs3nbf40PdBY36JkkXRv5VtE7kUF6AQ8Xt1nqGw.jpg"
     }
   ],
   "cupons": [
