@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T00:55:28-03:00",
+  "atualizado_em": "2026-12-21T08:30:29-03:00",
   "gratis_epic": [
     {
       "titulo": "Graveyard Keeper",
@@ -78,15 +78,6 @@
       "link": "https://store.steampowered.com/app/814380"
     },
     {
-      "titulo": "Stardew Valley",
-      "loja": "Steam",
-      "preco_atual": 14.99,
-      "preco_antigo": 24.99,
-      "desconto_pct": 40,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
-      "link": "https://store.steampowered.com/app/413150"
-    },
-    {
       "titulo": "ELDEN RING",
       "loja": "Steam",
       "preco_atual": 178.42,
@@ -103,9 +94,34 @@
       "desconto_pct": 35,
       "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/59827b3d0abf2f29adacfe72fdfd11059d6974e2/capsule_616x353.jpg?t=1797422384",
       "link": "https://store.steampowered.com/app/1086940"
+    },
+    {
+      "titulo": "Black Myth: Wukong",
+      "loja": "Steam",
+      "preco_atual": 160.99,
+      "preco_antigo": 229.99,
+      "desconto_pct": 30,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605",
+      "link": "https://store.steampowered.com/app/2358720"
     }
   ],
   "ofertas_canal": [
+    {
+      "titulo": "✨ GameSir G7 SE Controle com Fio para PC, Xbox One, Xbox Series X|S, Gamepad para Jogos Plug and Play (Azul)",
+      "loja": "Amazon",
+      "preco_atual": 251.77,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/jEaYGxg",
+      "imagem": "https://cdn1.telesco.pe/file/bD1vJL9StKwYi3CfT_0kYttaku6B6ju8LwUTqNNa872HKSnUjOQanom9512SPHnUGmspa46SvKQaMTNaAP8QKJkWtwBnMgtxld7aivlsi1rFi3K7Gk2qEs5Q0izcp4ftgrB3bTLfU7chqHCrJQdX98lVKYRje2FTWoo0NX7oJZ83UYyVzhniL3mWowHut1ffHLM8_1-Ndo4PcxqvnuhY5xykRS9uONq_4wdYw2Z9kqBrdVv-1enlML-9TgQ4tYunQLQMbVLnLqf4Xaiu-gz2kXO4MlwpxrfAGb083IfqlKJ4zwkSDQWq9UPS9QMQMg-kfag6kqC0wWTbgcGcHv6gFA.jpg"
+    },
+    {
+      "titulo": "✨ Whisky Johnnie Walker Gold Label, 750ml",
+      "loja": "Amazon",
+      "preco_atual": 198.0,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/1pVvr6P",
+      "imagem": "https://cdn1.telesco.pe/file/Zo9RYp6TVbxPthrA9bUsWErPU-QE1nUkWh6hyealCHEP4g7_TRxO6UmxxQ1CXqSibLWXogmsyAl-sMoG7y-rA1Opqag35pvP0cRRRBH8351eKg5VY7SLrK60RQIWTWDFynrInZy8DhNLSKESr4TXJ_vZCWKsBnj5128eWMp_IJ57xjRrhXYoP0t_OYVJyFlcAdos_2vxSzBSqGapWoqFwqQNHh6W6dgpWgRnyg_8OS-fd_qh3l9xW4Zw_4X2XOYz0yjQ5pBfmpGgTfqupep3lNSU13vZeQK-7b8gI-xYS_bmFltkynh_mywWTkmSzn2Udd6PBlgTBsRgD25KhofIBA.jpg"
+    },
     {
       "titulo": "✅ Dior Sauvage Eau de Toilette 100ml",
       "loja": "Oferta",
