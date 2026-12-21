@@ -204,11 +204,23 @@ def _preco(texto):
 
 def buscar_ofertas_canal():
     """Lê as ofertas recentes do canal público do Telegram."""
-    req = urllib.request.Request(TELEGRAM_URL, headers={
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                      "AppleWebKit/537.36 Chrome/120 Safari/537.36"})
-    pagina = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
-    blocos = re.split(r'tgme_widget_message_wrap', pagina)[1:]
+    # Pagina o canal (20 posts por pagina) para juntar mais ofertas
+    blocos = []
+    antes = None
+    for _ in range(5):
+        url = TELEGRAM_URL + (f"?before={antes}" if antes else "")
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                          "AppleWebKit/537.36 Chrome/120 Safari/537.36"})
+        pagina = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+        novos = re.split(r'tgme_widget_message_wrap', pagina)[1:]
+        if not novos:
+            break
+        blocos = novos + blocos
+        ids = [int(i) for i in re.findall(r'data-post="economiaA2/(\d+)"', pagina)]
+        if not ids:
+            break
+        antes = min(ids)
     ofertas = []
     for bloco in blocos:
         links = re.findall(r'href="(https://[^"]+)"', bloco)
@@ -266,7 +278,7 @@ def buscar_ofertas_canal():
             continue
         vistos.add(oferta["link"])
         unicas.append(oferta)
-    return unicas[:24]
+    return unicas[:60]
 
 
 def main():
