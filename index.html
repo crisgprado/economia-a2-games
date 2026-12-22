@@ -157,7 +157,7 @@ function montarBanner(slides){
    <div class="precos">${s.preco!=null?`<span class="preco">${esc(s.preco)}</span>`:''}
    ${s.antigo?`<span class="antigo">${esc(s.antigo)}</span>`:''}
    ${s.off?`<span class="off">-${s.off}%</span>`:''}</div>
-   ${s.link?`<a class="cta" href="${esc(s.link)}"${s.link.startsWith('#')?'':' target="_blank" rel="noopener sponsored"'}>${esc(s.cta||'Ver oferta')}</a>`:''}
+   ${s.link?`<a class="cta" data-titulo="${esc(s.titulo)}" data-loja="${esc(s.loja||'')}" href="${esc(s.link)}"${s.link.startsWith('#')?'':' target="_blank" rel="noopener sponsored"'}>${esc(s.cta||'Ver oferta')}</a>`:''}
    </div></div>`).join('')
   +(totalSlides>1?`<button class="seta prev" aria-label="Anterior">‹</button><button class="seta next" aria-label="Próximo">›</button>
    <div class="bolinhas">${validos.map((_,i)=>`<button class="bolinha${i===0?' ativo':''}" aria-label="Banner ${i+1}"></button>`).join('')}</div>`:'');
@@ -190,7 +190,7 @@ function cardHTML(o){
   ${o.preco_antigo?`<div class="antigo-card">De ${fmt(o.preco_antigo)}</div>`:''}
   <div class="linha-preco"><span class="preco-card${o.preco_atual===0?' gratis':''}">${o.preco_atual===0?'GRÁTIS':fmt(o.preco_atual)}</span>
   ${off?`<span class="off-card">-${off}%</span>`:''}</div>
-  <a class="btn" href="${esc(o.link||'#')}" target="_blank" rel="noopener sponsored">${o.preco_atual===0?'🎁 Pegar grátis':'🔥 Ver oferta'}</a>
+  <a class="btn" data-titulo="${esc(o.titulo)}" data-loja="${esc(o.loja||'')}" href="${esc(o.link||'#')}" target="_blank" rel="noopener sponsored">${o.preco_atual===0?'🎁 Pegar grátis':'🔥 Ver oferta'}</a>
   </div></article>`;
 }
 function aplicarFiltros(itens,estado){
@@ -246,18 +246,54 @@ Promise.all([
  montarBanner([
   gratis&&{selo:'🎁 Grátis na Epic Games',titulo:gratis.titulo,preco:'GRÁTIS',
     antigo:gratis.preco_antigo?fmt(gratis.preco_antigo):'',off:descontoDe(gratis),
-    imagem:gratis.imagem,link:gratis.link,cta:'🎁 Pegar grátis',contagem:gratis.fim},
+    imagem:gratis.imagem,link:gratis.link,loja:'Epic Games',cta:'🎁 Pegar grátis',contagem:gratis.fim},
   maiorSteam&&{selo:'🔥 Maior desconto na Steam',titulo:maiorSteam.titulo,preco:fmt(maiorSteam.preco_atual),
     antigo:maiorSteam.preco_antigo?fmt(maiorSteam.preco_antigo):'',off:descontoDe(maiorSteam),
-    imagem:maiorSteam.imagem,link:maiorSteam.link,cta:'🔥 Ver oferta'},
+    imagem:maiorSteam.imagem,link:maiorSteam.link,loja:'Steam',cta:'🔥 Ver oferta'},
   perifDestaque&&{selo:'🎧 Periférico em oferta',titulo:perifDestaque.titulo,
     preco:perifDestaque.preco_atual!=null?fmt(perifDestaque.preco_atual):'',
     antigo:perifDestaque.preco_antigo?fmt(perifDestaque.preco_antigo):'',off:descontoDe(perifDestaque),
-    imagem:perifDestaque.imagem,link:perifDestaque.link,cta:'🔥 Ver oferta'}
+    imagem:perifDestaque.imagem,link:perifDestaque.link,loja:perifDestaque.loja,cta:'🔥 Ver oferta'}
  ]);
  render();
 }).catch(()=>{document.getElementById('grade').innerHTML='<p class="vazio">Não conseguimos carregar as ofertas agora. Recarregue a página em instantes.</p>'});
 
+</script>
+
+<!-- Contador de cliques Economia A2 (Abacus, gratuito e sem cadastro).
+     Cada clique em botao de oferta/cupom soma 1 no contador do produto
+     (pagina + loja + produto) e 1 no total da pagina. Ranking em cliques.html.
+     GoatCounter daria painel com historico, mas exige conta do Cristiano. -->
+<script>
+(function(){
+ var PAGINA='games';
+ function slug(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
+ function hash(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return h.toString(36)}
+ function chave(acao,loja,titulo){
+   var l=slug(loja)||'loja', t=slug(titulo)||'produto';
+   return (acao+'--'+l+'--'+t).slice(0,54).replace(/-+$/,'')+'--'+hash(acao+'|'+l+'|'+t);
+ }
+ function hit(chave){
+   try{fetch('https://abacus.jasoncameron.dev/hit/economiaa2.com.br/'+encodeURIComponent(chave),
+     {mode:'no-cors',keepalive:true,cache:'no-store'}).catch(function(){})}catch(e){}
+ }
+ function contar(acao,loja,titulo){hit(chave(acao,loja,titulo));hit('total-'+acao)}
+ document.addEventListener('click',function(ev){
+   if(!ev.target.closest)return;
+   var copiar=ev.target.closest('.copiar');
+   if(copiar){
+     var cc=copiar.closest('.cupom-card');
+     var lojaC=cc&&cc.querySelector('.loja')?cc.querySelector('.loja').textContent:'cupom';
+     contar('cupom',lojaC,copiar.dataset.codigo||'cupom');
+     return;
+   }
+   var a=ev.target.closest('a.btn,a.cta');
+   if(!a)return;
+   var href=a.getAttribute('href')||'';
+   if(!href||href.charAt(0)==='#')return;
+   contar(PAGINA,a.dataset.loja||'loja',a.dataset.titulo||a.textContent.trim());
+ },true);
+})();
 </script>
 </body>
 </html>

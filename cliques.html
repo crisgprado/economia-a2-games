@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cliques nos links — Economia A2</title>
+<meta name="robots" content="noindex,nofollow">
+<script>try{var t=localStorage.getItem('ea2-tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#2563eb;--amarelo:#fbbf24}
+html[data-theme="light"]{--fundo:#f6f8fc;--card:#fff;--borda:rgba(30,58,138,.12);--texto:#16233f;--muted:#5b6b8c}
+html[data-theme="dark"]{--fundo:#070d1a;--card:#101a30;--borda:rgba(148,184,255,.16);--texto:#eef2ff;--muted:#a3b4d4}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter",system-ui,sans-serif;background:var(--fundo);color:var(--texto)}
+main{max-width:900px;margin:0 auto;padding:24px 18px 48px}
+h1{font-family:"Sora",sans-serif;margin:0 0 6px}
+h1 span{color:var(--amarelo)}
+h2{font-family:"Sora",sans-serif;margin:34px 0 12px}
+p{color:var(--muted);line-height:1.55}
+.topo{display:flex;align-items:flex-start;gap:12px}
+.topo div{flex:1}
+#temaBtn{border:1px solid var(--borda);background:var(--card);color:var(--texto);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
+.totais{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0 6px}
+.total{background:var(--card);border:1px solid var(--borda);border-radius:16px;padding:18px}
+.total b{font-family:"Sora",sans-serif;font-size:2rem;display:block}
+.total span{color:var(--muted);font-weight:600}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--borda);border-radius:16px;overflow:hidden}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--borda);vertical-align:top}
+th{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.n,th.n{text-align:right;font-family:"Sora",sans-serif;font-weight:800;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.loja{color:var(--azul);font-weight:700;white-space:nowrap}
+html[data-theme="dark"] .loja{color:#7dd3fc}
+.vazio{color:var(--muted);padding:18px;background:var(--card);border:1px solid var(--borda);border-radius:16px}
+a{color:var(--azul)}
+</style>
+</head>
+<body>
+<main>
+<div class="topo">
+<div>
+<h1>Cliques nos links <span>Economia A2</span></h1>
+<p>Quantos cliques cada botão de oferta recebeu, contados pelo Abacus (gratuito, sem cadastro). Mostra os itens que estão nos sites agora; quando uma oferta sai da página, ela sai deste ranking. Os números são públicos e aproximados: qualquer pessoa que conheça o contador pode somar cliques, então trate como termômetro, não como dado oficial. A leitura leva alguns segundos por causa do limite do serviço gratuito.</p>
+</div>
+<button id="temaBtn" type="button">🌙 Escuro</button>
+</div>
+
+<div class="totais">
+<div class="total"><b id="total-ofertas">…</b><span>cliques em Ofertas</span></div>
+<div class="total"><b id="total-games">…</b><span>cliques em Games</span></div>
+<div class="total"><b id="total-cupons">…</b><span>cupons copiados</span></div>
+</div>
+
+<h2>🛒 Ofertas — mais clicados</h2>
+<div id="lista-ofertas"><p class="vazio">Carregando…</p></div>
+
+<h2>🎮 Games — mais clicados</h2>
+<div id="lista-games"><p class="vazio">Carregando…</p></div>
+
+<h2>🎟️ Cupons copiados</h2>
+<div id="lista-cupons"><p class="vazio">Carregando…</p></div>
+
+<p style="margin-top:32px"><a href="ofertas.html">← Ofertas</a> · <a href="index.html">Games</a></p>
+</main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const temaBtn=document.getElementById('temaBtn');
+function rotuloTema(){temaBtn.textContent=document.documentElement.dataset.theme==='dark'?'☀️ Claro':'🌙 Escuro'}
+temaBtn.addEventListener('click',()=>{const novo=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=novo;try{localStorage.setItem('ea2-tema',novo)}catch(e){}rotuloTema()});
+rotuloTema();
+
+/* Mesma chave usada no contador das paginas ofertas.html e index.html */
+function slug(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
+function hash(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return h.toString(36)}
+function chave(acao,loja,titulo){
+  var l=slug(loja)||'loja', t=slug(titulo)||'produto';
+  return (acao+'--'+l+'--'+t).slice(0,54).replace(/-+$/,'')+'--'+hash(acao+'|'+l+'|'+t);
+}
+async function ler(chaveContador){
+  try{const r=await fetch('https://abacus.jasoncameron.dev/get/economiaa2.com.br/'+encodeURIComponent(chaveContador),{cache:'no-store'});
+      if(!r.ok)return 0;const d=await r.json();return Number(d.value)||0}
+  catch(e){return 0}
+}
+/* Servico gratuito limita 30 leituras a cada 10s por IP: le em lotes. */
+async function lerEmLotes(chaves,progresso){
+  const valores=new Array(chaves.length).fill(0);
+  const LOTE=24;
+  for(let i=0;i<chaves.length;i+=LOTE){
+    const lote=chaves.slice(i,i+LOTE);
+    const lidos=await Promise.all(lote.map(ler));
+    lidos.forEach((v,j)=>valores[i+j]=v);
+    progresso(Math.min(i+LOTE,chaves.length),chaves.length);
+    if(i+LOTE<chaves.length)await new Promise(r=>setTimeout(r,10500));
+  }
+  return valores;
+}
+function montarRanking(elId,itens){
+  const top=[...itens].sort((a,b)=>b.cliques-a.cliques).slice(0,20);
+  const el=document.getElementById(elId);
+  if(!top.length){el.innerHTML='<p class="vazio">Nenhum item agora.</p>';return}
+  el.innerHTML='<table><thead><tr><th>Loja</th><th>Produto</th><th class="n">Cliques</th></tr></thead><tbody>'+
+    top.map(o=>'<tr><td class="loja">'+esc(o.loja||'')+'</td><td>'+esc(o.titulo)+'</td><td class="n">'+o.cliques+'</td></tr>').join('')+
+    '</tbody></table>';
+}
+(async()=>{
+  const [d,p]=await Promise.all([
+    fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({})),
+    fetch('produtos.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({produtos:[]}))
+  ]);
+  const secoes=[
+    {el:'lista-ofertas',acao:'ofertas',itens:d.ofertas_canal||[]},
+    {el:'lista-games',acao:'games',itens:[...(d.gratis_epic||[]),...(d.ofertas||[]),...(p.produtos||[])]},
+    {el:'lista-cupons',acao:'cupom',itens:(d.cupons||[]).map(c=>({loja:c.loja,titulo:c.codigo}))}
+  ];
+  const chaves=['total-ofertas','total-games','total-cupom'];
+  secoes.forEach(sec=>sec.itens.forEach(o=>chaves.push(chave(sec.acao,o.loja,o.titulo))));
+  const aviso=document.querySelector('#lista-ofertas .vazio');
+  const valores=await lerEmLotes(chaves,(feitos,total)=>{
+    if(aviso&&feitos<total)aviso.textContent='Lendo contadores… '+feitos+' de '+total+' (limite do serviço gratuito)';
+  });
+  document.getElementById('total-ofertas').textContent=valores[0];
+  document.getElementById('total-games').textContent=valores[1];
+  document.getElementById('total-cupons').textContent=valores[2];
+  let pos=3;
+  secoes.forEach(sec=>{
+    sec.itens.forEach(o=>{o.cliques=valores[pos++]});
+    montarRanking(sec.el,sec.itens);
+  });
+})();
+</script>
+</body>
+</html>
