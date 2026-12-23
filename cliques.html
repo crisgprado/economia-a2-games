@@ -42,7 +42,7 @@ a{color:var(--azul)}
 <div class="topo">
 <div>
 <h1>Cliques nos links <span>Economia A2</span></h1>
-<p>Quantos cliques cada botão de oferta recebeu, contados pelo Abacus (gratuito, sem cadastro). Mostra os itens que estão nos sites agora; quando uma oferta sai da página, ela sai deste ranking. Os números são públicos e aproximados: qualquer pessoa que conheça o contador pode somar cliques, então trate como termômetro, não como dado oficial. A leitura leva alguns segundos por causa do limite do serviço gratuito.</p>
+<p>Quantos cliques cada botão de oferta recebeu, contados pelo Abacus (gratuito, sem cadastro). Mostra os itens que estão nos sites agora; quando uma oferta sai da página, ela sai deste ranking. Os números são públicos e aproximados: qualquer pessoa que conheça o contador pode somar cliques, então trate como termômetro, não como dado oficial. Os totais aparecem primeiro; o ranking completo leva cerca de 30 segundos por causa do limite do serviço gratuito.</p>
 </div>
 <button id="temaBtn" type="button">🌙 Escuro</button>
 </div>
@@ -78,24 +78,21 @@ function chave(acao,loja,titulo){
   var l=slug(loja)||'loja', t=slug(titulo)||'produto';
   return (acao+'--'+l+'--'+t).slice(0,54).replace(/-+$/,'')+'--'+hash(acao+'|'+l+'|'+t);
 }
-async function ler(chaveContador){
+async function ler(chaveContador,tentativa){
+  tentativa=tentativa||0;
   try{const r=await fetch('https://abacus.jasoncameron.dev/get/economiaa2.com.br/'+encodeURIComponent(chaveContador),{cache:'no-store'});
-      if(!r.ok)return 0;const d=await r.json();return Number(d.value)||0}
-  catch(e){return 0}
-}
-/* Servico gratuito limita 30 leituras a cada 10s por IP: le em lotes. */
-async function lerEmLotes(chaves,progresso){
-  const valores=new Array(chaves.length).fill(0);
-  const LOTE=24;
-  for(let i=0;i<chaves.length;i+=LOTE){
-    const lote=chaves.slice(i,i+LOTE);
-    const lidos=await Promise.all(lote.map(ler));
-    lidos.forEach((v,j)=>valores[i+j]=v);
-    progresso(Math.min(i+LOTE,chaves.length),chaves.length);
-    if(i+LOTE<chaves.length)await new Promise(r=>setTimeout(r,10500));
+      if(r.status===404)return 0; /* contador ainda nao existe = zero cliques */
+      if(!r.ok)throw new Error('http '+r.status);
+      const d=await r.json();return Number(d.value)||0}
+  catch(e){
+    /* Limite do servico (429) ou falha de rede nao e zero: espera e tenta de novo. */
+    if(tentativa<2){await new Promise(r=>setTimeout(r,11000));return ler(chaveContador,tentativa+1)}
+    return 0;
   }
-  return valores;
 }
+/* Servico gratuito limita 30 leituras a cada 10s por IP: le em lotes de 24. */
+const LOTE=24,ESPERA_LOTE=10500;
+const esperar=ms=>new Promise(r=>setTimeout(r,ms));
 function montarRanking(elId,itens){
   const top=[...itens].sort((a,b)=>b.cliques-a.cliques).slice(0,20);
   const el=document.getElementById(elId);
@@ -114,20 +111,27 @@ function montarRanking(elId,itens){
     {el:'lista-games',acao:'games',itens:[...(d.gratis_epic||[]),...(d.ofertas||[]),...(p.produtos||[])]},
     {el:'lista-cupons',acao:'cupom',itens:(d.cupons||[]).map(c=>({loja:c.loja,titulo:c.codigo}))}
   ];
-  const chaves=['total-ofertas','total-games','total-cupom'];
-  secoes.forEach(sec=>sec.itens.forEach(o=>chaves.push(chave(sec.acao,o.loja,o.titulo))));
-  const aviso=document.querySelector('#lista-ofertas .vazio');
-  const valores=await lerEmLotes(chaves,(feitos,total)=>{
-    if(aviso&&feitos<total)aviso.textContent='Lendo contadores… '+feitos+' de '+total+' (limite do serviço gratuito)';
-  });
-  document.getElementById('total-ofertas').textContent=valores[0];
-  document.getElementById('total-games').textContent=valores[1];
-  document.getElementById('total-cupons').textContent=valores[2];
-  let pos=3;
-  secoes.forEach(sec=>{
-    sec.itens.forEach(o=>{o.cliques=valores[pos++]});
-    montarRanking(sec.el,sec.itens);
-  });
+  /* Totais primeiro: aparecem em poucos segundos, sem esperar o ranking inteiro. */
+  const [tOfertas,tGames,tCupons]=await Promise.all([
+    ler('total-ofertas'),ler('total-games'),ler('total-cupom')]);
+  document.getElementById('total-ofertas').textContent=tOfertas;
+  document.getElementById('total-games').textContent=tGames;
+  document.getElementById('total-cupons').textContent=tCupons;
+  /* Ranking em lotes, mostrando cada secao assim que ela termina de ler. */
+  const fila=[];
+  secoes.forEach(sec=>{sec.lidos=0;sec.itens.forEach(o=>fila.push({sec,item:o,chave:chave(sec.acao,o.loja,o.titulo)}))});
+  for(let i=0;i<fila.length;i+=LOTE){
+    const lote=fila.slice(i,i+LOTE);
+    const valores=await Promise.all(lote.map(f=>ler(f.chave)));
+    lote.forEach((f,j)=>{f.item.cliques=valores[j];f.sec.lidos++});
+    secoes.forEach(sec=>{
+      if(sec.pronta)return;
+      if(sec.lidos>=sec.itens.length){sec.pronta=true;montarRanking(sec.el,sec.itens)}
+      else{const aviso=document.querySelector('#'+sec.el+' .vazio');
+           if(aviso)aviso.textContent='Lendo contadores… '+sec.lidos+' de '+sec.itens.length+' (limite do serviço gratuito)'}
+    });
+    if(i+LOTE<fila.length)await esperar(ESPERA_LOTE);
+  }
 })();
 </script>
 </body>
