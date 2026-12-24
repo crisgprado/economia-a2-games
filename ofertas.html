@@ -93,6 +93,15 @@ html[data-theme="dark"] .codigo{color:#7dd3fc}
 .canais .tg{background:linear-gradient(135deg,#38bdf8,#0284c7);box-shadow:0 10px 24px rgba(2,132,199,.4)}
 .canais .wa{background:linear-gradient(135deg,#2ee06f,#16a34a);box-shadow:0 10px 24px rgba(22,163,74,.4)}
 .canais .outra{background:linear-gradient(135deg,#fcd34d,#f59e0b);color:#1c1206;box-shadow:0 10px 24px rgba(245,158,11,.4)}
+.chamada-wa{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:22px 0 4px;padding:20px 22px;background:linear-gradient(120deg,var(--card),var(--fundo2));border:1.5px solid rgba(37,211,102,.55);border-radius:var(--raio);box-shadow:0 10px 28px var(--sombra)}
+.chamada-wa .texto{flex:1;min-width:230px}
+.chamada-wa h2{margin:0 0 6px;font-family:"Sora","Inter",sans-serif;font-weight:800;letter-spacing:-.02em;font-size:1.3rem}
+.chamada-wa .destaque{color:#16a34a}
+html[data-theme="dark"] .chamada-wa .destaque{color:#4ade80}
+.chamada-wa p{margin:0;color:var(--muted);line-height:1.5}
+.chamada-wa .botao-wa{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,#2ee06f,#16a34a);color:#fff;text-decoration:none;font-weight:800;font-size:1.02rem;padding:15px 28px;border-radius:999px;box-shadow:0 12px 28px rgba(22,163,74,.45);transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.chamada-wa .botao-wa:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(22,163,74,.55)}
+@media(max-width:640px){.chamada-wa{padding:18px}.chamada-wa .botao-wa{width:100%;justify-content:center;white-space:normal;text-align:center}}
 footer{text-align:center;color:var(--muted);padding:28px 16px 38px;font-size:.9rem;line-height:1.65;border-top:1px solid var(--borda);margin-top:20px}
 @media(max-width:640px){
  header.topo{padding:8px 14px;gap:10px}
@@ -115,6 +124,10 @@ footer{text-align:center;color:var(--muted);padding:28px 16px 38px;font-size:.9r
 </header>
 <section class="banner" id="banner" aria-label="Destaques"></section>
 <main>
+<section class="chamada-wa" aria-label="Receber novidades no WhatsApp">
+<div class="texto"><h2>Não perca nenhuma oferta! 📲</h2><p>Receba as <strong>ofertas e cupons</strong> do Economia A2 direto no seu <span class="destaque">WhatsApp</span>, assim que saírem. É só seguir o canal, sem cadastro.</p></div>
+<a class="botao-wa" href="https://whatsapp.com/channel/0029Vb7IcRlI1rcbV3vScT2n" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> Receber ofertas no WhatsApp</a>
+</section>
 
 <h2 class="secao">🎟️ Cupons ativos</h2>
 <div class="cupons" id="cupons"></div>
