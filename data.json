@@ -1,19 +1,19 @@
 {
-  "atualizado_em": "2026-12-28T04:42:52-03:00",
+  "atualizado_em": "2026-12-28T15:32:19-03:00",
   "gratis_epic": [
     {
-      "titulo": "Monument Valley 3",
+      "titulo": "Alien: Isolation",
       "loja": "Epic Games",
       "status": "gratis_agora",
       "preco_atual": 0.0,
       "preco_antigo": null,
       "desconto_pct": 100,
-      "imagem": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-      "link": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
-      "fim": "2026-12-28T16:00:00.000Z"
+      "imagem": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+      "link": "https://store.epicgames.com/pt-BR/p/alien-isolation",
+      "fim": "2026-12-29T16:00:00.000Z"
     },
     {
-      "titulo": "Mystery Game 13 - Holiday Sale 2026",
+      "titulo": "Mystery Game 14 - Holiday Sale 2026",
       "loja": "Epic Games",
       "status": "em_breve",
       "preco_atual": 0.0,
@@ -21,8 +21,8 @@
       "desconto_pct": 100,
       "imagem": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/pt-BR/free-games",
-      "inicio": "2026-12-28T16:00:00.000Z",
-      "fim": "2026-12-29T16:00:00.000Z"
+      "inicio": "2026-12-29T16:00:00.000Z",
+      "fim": "2026-12-30T16:00:00.000Z"
     }
   ],
   "ofertas": [
@@ -54,6 +54,15 @@
       "link": "https://store.steampowered.com/app/1174180"
     },
     {
+      "titulo": "Sea of Thieves: 2026 Edition",
+      "loja": "Steam",
+      "preco_atual": 27.49,
+      "preco_antigo": 109.99,
+      "desconto_pct": 75,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/1617656502fd33cb55deaff55fe1ffada0c51e18/capsule_616x353.jpg?t=1793617680",
+      "link": "https://store.steampowered.com/app/1172620"
+    },
+    {
       "titulo": "Cyberpunk 2077",
       "loja": "Steam",
       "preco_atual": 59.97,
@@ -63,13 +72,13 @@
       "link": "https://store.steampowered.com/app/1091500"
     },
     {
-      "titulo": "Grand Theft Auto V Enhanced",
+      "titulo": "Marvel’s Spider-Man Remastered",
       "loja": "Steam",
-      "preco_atual": 74.95,
-      "preco_antigo": 149.9,
-      "desconto_pct": 50,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
-      "link": "https://store.steampowered.com/app/3240220"
+      "preco_atual": 99.96,
+      "preco_antigo": 249.9,
+      "desconto_pct": 60,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/capsule_616x353.jpg?t=1787838689",
+      "link": "https://store.steampowered.com/app/1817070"
     },
     {
       "titulo": "Grand Theft Auto V Enhanced",
@@ -81,22 +90,13 @@
       "link": "https://store.steampowered.com/app/3240220"
     },
     {
-      "titulo": "Resident Evil Requiem",
+      "titulo": "Grand Theft Auto V Enhanced",
       "loja": "Steam",
-      "preco_atual": 170.43,
-      "preco_antigo": 299.0,
-      "desconto_pct": 43,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/0731e32e73a1311c20a71199f4e4fd78ee9e9411/capsule_616x353.jpg?t=1798076642",
-      "link": "https://store.steampowered.com/app/3764200"
-    },
-    {
-      "titulo": "Stardew Valley",
-      "loja": "Steam",
-      "preco_atual": 14.99,
-      "preco_antigo": 24.99,
-      "desconto_pct": 40,
-      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1786554168",
-      "link": "https://store.steampowered.com/app/413150"
+      "preco_atual": 74.95,
+      "preco_antigo": 149.9,
+      "desconto_pct": 50,
+      "imagem": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/4c8d7ce5142a528bdac68c093bd1bcc720e2baee/capsule_616x353.jpg?t=1781187782",
+      "link": "https://store.steampowered.com/app/3240220"
     },
     {
       "titulo": "Baldur's Gate 3",
@@ -119,12 +119,108 @@
   ],
   "ofertas_canal": [
     {
+      "titulo": "✨ Termômetro Digital Banho Bebê com Visor LCD com Luz Indicadora ColorBaby",
+      "loja": "Shopee",
+      "preco_atual": 14.99,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/XlbPTio",
+      "imagem": "https://cdn1.telesco.pe/file/pqRJ5jKP5TKydoQ8E82VCyP2115OXW9O4_hlSMzgGFPzj50TJVCFxQ8cz46_KTBQWnWckGqVr1wWz3V8a6kO90N13ekdEi-oQlf7bT-gE946LSkOItg9tNBxdl07T9eGNtPBi64bQOkncccvoxbxjfypKVnheR1GyLOTEt26U3SZrkZazn8W1dvdAU8U1UAYtjsxRfI3AOYIhHbBLxB5a8-B_jntSmG6Ax3P-C9YTI91lvVj_Gw91uyk7n7io5J0cFKg7Is4ov_IKsFEjT7yjkS0Hr_msfRdj00e8F7vV_PezMvCkZrl6U_WdqRxgUnzo8oe6A2BoxgGwrJyZM1Gqg.jpg"
+    },
+    {
+      "titulo": "✨ LG UltraGear Monitor Gamer 27\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, ",
+      "loja": "Amazon",
+      "preco_atual": 868.25,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/Z36SDGJ",
+      "imagem": "https://cdn1.telesco.pe/file/chGf2XqPlAM7-wb-490Q80JFoZSXaQ2cvOphjxncIMHGtdXawyR6qOMMN5SM0YcAIsmPm2hkN7dyJZvgo8Lq14hDuJ3xFJwmBLLXA0JZRsgx5UJ-UFP5Xtqdzg5xgUgr-znI85NAYpxTsUR5JNsi2T-Z_JQNs7NkrsGzr6KcfjZAOfc4sGQceJ2x0u0zROFSFmiav1G_bKbLDaLaS77JZRKUaKk5HlkEHUSpdR4gQiQmo0WRvEPMWFtiKi5TWbJG95x4Gs_bIKTHt_niF4dsKaneYTSgkwCssVO6Evq_RiHxHdz4WMq-hEIJNyge2zW9v0RfDaMgZbSFASz0gXceCA.jpg"
+    },
+    {
+      "titulo": "✨ Pegboard Premium MDF Setup Gamer Home Office Preto Top Full",
+      "loja": "Mercado Livre",
+      "preco_atual": 38.69,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/IdIqWLt",
+      "imagem": "https://cdn1.telesco.pe/file/BIg49CjkHtHYj1IRdhFQysCkSwd29PgQEeNE9RyUfIWAhqeeKIlobEZOG4u-fnpqCCTqX9_Ib0ZhTEvrq6W6rNe3Rfs6sCWWCRkQIfzuEdr1qMriHszYYOHRqqHGk5Vxl16MtgTr34jLUOo_OyF4TffjGszf70Nif2DHJy7ITY1_kFKyvbv8NrEV1BS_HxUc3c45IzYEQStFnEM1vcho-jP3UAeaxR_Fl0jHcpMgcoz7o93e15_ktmm9gohEuWdS9lH43CXTFNSqMe4_DogZLhGU7G0FuG0ASO_JlbtXZsgyQDkCUsIFVA_qY4N7yxzgAg5rnLm0ZTyurAJIFs4nmA.jpg"
+    },
+    {
+      "titulo": "✨ Copo Quencher Protour Stanley Slate Blue Techgrain 887ml",
+      "loja": "Amazon",
+      "preco_atual": 189.9,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/lB18ga9",
+      "imagem": "https://cdn1.telesco.pe/file/FLpCHCCpG_cGxks5XAGu9AEyZX692TxmjfLppBaMNvat-ylKUiMh5BcG1bD-76lthzYyvEd1QCHjo4wVbYZRZEBVRBVKWlyJ9nQ3uHEYdftrBIuUrplJYs-fOF0_5sl1znw3qWZ1ESsNhdtsuOFOYzn7ze_KFz49PrMTGTD0LkRlmsbWt1KVbZW8EYhEhOK6vp6hKL9tvRTnihsejF_kcIQfdyUWg1bAANFj-ePMp4VcPS-rmo7fDPVria-qqujQ3WMP3aq1Wd8bPVFyzih64sf0US7XLAFQhPl7MT1EULl8hDMN6HVqflePmaQtMd3Dyx9HXx9bSSDL_n_6KXbCSw.jpg"
+    },
+    {
+      "titulo": "✨ Kit Conjunto Aparelho Para Fondue Completo 11 Peças Inox",
+      "loja": "Shopee",
+      "preco_atual": 69.9,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/56h7lAX",
+      "imagem": "https://cdn1.telesco.pe/file/ueoRJSZzOxsHtNcYQS8mFor8_SLSXRU-3fjZaKlhoWissmYCX7ZAEpHFyoXC8Zw-fpCUX7RCqb4CYeDcJMBGhhoPFmeYpoHVmMpTeMlQ7t_FClC53KocmwSvVt39y8GGKDSneJ-_himP_pSshBbhNZ-k20PfLnN_Bo6YrXk9nkOow6FwibaRRxfP3yIyR3DSlls2iW7n2_m9in3zu0EtFnvXxtye68D9pv8Mc9n5tmMARvJ1npoG2mX94DA92wjIDZBs8fwzs0_r2JJ0FXPcN7RN92ju-6fk0g639uE1Rg3DOjz7maETKcULz1Brih-XX-tYTTFyfI9OVzM9Wy8kxg.jpg"
+    },
+    {
+      "titulo": "✨ SKIN1004 Madagascar Centella PDRN 1.5 Cream 30ml",
+      "loja": "Shopee",
+      "preco_atual": 87.3,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/nVrHU5x",
+      "imagem": "https://cdn1.telesco.pe/file/uzE9h0YVwTVH3DFq5MhsjREHpK1wehMO5o40wc8HW0qSiPQQrO19tchQl7XZ7i1eHo26jXVGmnbcxJfKuHPyXj4sCRoWaoIe_Efiw9RRg3rt1ttFrIijn7aMjP8KVCGpIbeYxh0dZNP_aV8w5Bzn1WDPoG2YuZbRh3pWxrf0WaHUHmOJKt9T0XD3Fz6vwQqg2Sj389jZMd_V3YRJl-2LmeIzcEXxyOKnoOxlwhvSpRjU8o5NSztsI1Ana5-mNL5OdPfacTG9lzQPaF0NOGVcIeiGWKIAiBAGEMuYPXu8Lh281ZVJLvGlojwwta3QUPJDVsaefwCqnxekCGVzTePrwg.jpg"
+    },
+    {
+      "titulo": "✨ Tônico Facial Skin1004 Probio-Cica Essence, 210ml",
+      "loja": "Amazon",
+      "preco_atual": 142.39,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/bWm1cP6",
+      "imagem": "https://cdn1.telesco.pe/file/IEmbp2U_feZ4YwVCV4lowEoHPws4jlE4iAHHa5a6gkMkuNgwLXDSNTk3zSK4yh28a8eyGGRzcS6JpkzdYOHasojAvq7suu2GS66PboOB2JA6oFecPMsy5iusT9sRcRLVTXjdctjYcv5uOwVfR5b9r7A3T3UQhm5uy47lgG4Q0pXPfxwX8UrpBI08s1FE6AoRmyDxJgUescowl3e9ZGKmojsxtvwZlztlLCHs5xNy6uzlMNrmIlbe1ocDkZdJuSqZqIjWuTQ2XIdS9iCv_OTCiPlGRIjLf0nepzhnlYpaoVWa5KNVp-ZgAVXNZtYX0vyDfamh7erUotEBIbp9AHPpJw.jpg"
+    },
+    {
+      "titulo": "✨ Escada Extensível de Alumínio, Fibra 39 Degraus 11,70 metros",
+      "loja": "Shopee",
+      "preco_atual": 162.0,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/nAZ1SJS",
+      "imagem": "https://cdn1.telesco.pe/file/AVAKz6Z7YLclcU0DcSrV_rrGtkL_v1x6r3s7BlYtKjRTw-sHRCflyYBT1rFP3QFiF7uHTjzz5P-8X1fTRZJUY6D2I0sO-qjRgZpvgg0Q-DsHyRlzaILkZ7PBkug3Y0cf9r3mIRXqDRGimrfkh6w9bYLV80yguMRfIMfgbByZhd_qHeLQANT3ETLOBVsnW4iL6BJQm5dFGfhy3HCiyH39RNhBklIQlaTN-D1Drt-rLm8OpaNL1qRSlnYAs_W3DpntSrVed4nNjxsuSjieVpZWl5MUH-cU2mLtvRjeA8s24s0aYPJiuyprzmio10Oc1ilhZ1RySLGl8pLVlepUxMFTUA.jpg"
+    },
+    {
+      "titulo": "✨ Produtos Fitness em Promoção:",
+      "loja": "Shopee",
+      "preco_atual": 123.5,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/XmCnE2F",
+      "imagem": "https://cdn1.telesco.pe/file/ZPkvmjfJB1qsALJ0MeD_b8PdZuo4fxGnTEJh9oapYaykPA4XQB99VQFFsykW07WYSUOnT9nvaepG9mQFESVMDBcmA5TFIzSFpiVomL4fP1OrXhc3RPsN2SxinCXXoTUE8817YfNcyL2lYsbwVubJHy0NM6hLO-ZJOC1Gwi02mhDs3wODmecQY_yXEoy1B4UEVcLQd_JV_eVHYODYN0AjcLnRqQnj9tQbumPc-rVWQ6LtWxDaZwkx0GJtid5uB27V26piAZ2cX-W5qbs4FJwH0iovJeYHKr7Iu3_lM_wmpVR4tmDBGBLpscA_4JLeQdAVcwIdFMy6xskJmCHMZEvGng.jpg"
+    },
+    {
+      "titulo": "🔴 Ofertas por tempo limitado",
+      "loja": "Amazon",
+      "preco_atual": 67.0,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/32ZHGxq",
+      "imagem": "https://cdn1.telesco.pe/file/jJIO-8bYmUACXN8c-59Vj1gNPi49ZQLCQTugEaYd2u23JXRWpc7nW2dKpptkHgmiSzRMVg67eYnW1av4CR60zLE2Hg1KxpqfoLLqVYo-QtoOJCd8z305kEp9XKhNWtrbi6lWBHQTbZgQ8w5zGPS3k3gdKWBDbcZGzy38_Qfq31waFc09dnEVtMekqj21biaM1g5AHm_i_8vZtH0a7qkWKjn2UpeNQAgFe6s-6hUltD07nBrrD76Yxf6tELkw2ZLHrt9it3YqGyAsRkZgSNlLR5vjszQAW-cjHSE4mbvJKG5B0V2DHMUwzytiKXnNXknPVezT6AkaL4_i1MjZ-hpfBg.jpg"
+    },
+    {
+      "titulo": "✨ iPhone Air 256 GB - Dourado-claro",
+      "loja": "Mercado Livre",
+      "preco_atual": 5414.0,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/rhe9Xa2",
+      "imagem": "https://cdn1.telesco.pe/file/sOFY_vTB-IpudKJVdHvokSLYb_-TrfKvou8_vfpiLjQacDqt7UihqgGHJcktzM0G9ExsUjzGW0gcwYhyoSD2TJf5kLXJs0EL8Q3xbvxJg3XErioQE_8Km0vLe9fJaD9lu7Wm0_KHtSeT9umtom_uTA2BzC4YHl-DShhvZfF4czdM2mFyWcq4fKI6MBMeUA1ejZOuvGyr7wv_nDoJoBvVZZRpx6npmI5xmDdyS5CpJyXiG5kQk0qHbLc9LtTrgPpfP7_XpxBOg2GXu0k_XHllB-eOf8fbAqwDjQdPzjNtD85zwiwZSs3l59YKxqrE1ANFT6ESaZQIetQ1RoN0_gZzjw.jpg"
+    },
+    {
+      "titulo": "✨ Sabonete Líquido Granado 500ml",
+      "loja": "Amazon",
+      "preco_atual": 27.39,
+      "preco_antigo": null,
+      "link": "https://fxop.cc/QZenCqX",
+      "imagem": "https://cdn1.telesco.pe/file/JbQU6JIXGLoCcRfIXGTWfdJMxOkYKmtI9Yf3NgzvFZdey0JBNP0f2zusOUG-bl_a_UxbwdVyvuRPl7Ra9OBzekJ2sqM4UNYgWagvSgU7VVf_JXoAj-9hCmioXlJPN8BLnMGxhHsbCIbe-uzatgT5Z8vBgUtzaujBSinGmmPQ8I8qrsld8tLWoL9X8lzYS_vhWqXMMJFTKdSAQOY2yhsa80Alx4k4XiaaHM5Lnqpy3ERqL-iqVJCikU6G0jIX1uC8UKRK1vjayFC63iQ-wgw1t9Vy0xdkSv-oxfK2Hd0z19jZH08LcFaqRbmBAQYpCarWazT0AysB0d9gdEUYFV4KPg.jpg"
+    },
+    {
       "titulo": "Promoção limitada, sujeita a ajustes de valor e disponibilidade no site",
       "loja": "Shopee",
       "preco_atual": 65.9,
       "preco_antigo": 98.36,
       "link": "https://shopee.achados.me/0jkfLlF",
-      "imagem": "https://cdn1.telesco.pe/file/vBVmofSZkabjhjqM1fTANsydBV83dYKX6We7JpcnLAVgIvDEnTHaY6uZqfeLvZVUvllEgREThhdJRMvxL8PEh5LpEwvv4xXbwazNhFPvPQVvyOcD-hXu9qSuuIZtAhaLHcRReNsR9uShj4aQ8qjnMuCPx51_NNV_ODMpBjer_oU_JENMTHKBWx8-0tmO3-1QbAe_uKxZxJENedZp0JIlL9eJi51-xyRI-mqLvx2Yhe34vzQrigmNT8byV972F6zTB1w_FuDiwr-tMLZ7gKhlC4r6uvoOXmHU4v1pCmUAy4tArEG2UfhaumsiuKks_46I8cP5WAgOIEPDWiEUBuP-EA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/ZO2AGaOCjASroesMz1OqaZOSWtv49RQ46jZ0BV8l7cOJFxfFI4o_n8-Z-3q8JVjU3NFr6-AamNHSso3ldq4-A2AgWBeqtXNZkHyz6dnu47Vk2T7weaN7hrrb1j-E51mv4BwB94e0oMQ4_s6vK82vlFfL-CPG5Jw_bd84gfsMmeNXzsNwSFty4Yag5Wcqij_7JIscehbDoeJMCA016RlYBP66_W0Gxb5Tr99Xo3uAwpdfJCqp7HmJKBXJT-Xob4eG-_vDPMLWKnDb62Bwe1qeUP1lAXXjNafNWSHuZvpjI4pJCoBkiVQtfuVb1J8Kb7WiXMiwZvavzIHmlDG1OZi04A.jpg"
     },
     {
       "titulo": "Blusa Moletom Mormaii Masculina Interlock Com Capuz Original Bolso Zíper Conforto",
@@ -132,7 +228,7 @@
       "preco_atual": 199.9,
       "preco_antigo": 312.34,
       "link": "https://shopee.achados.me/z9XlmYb",
-      "imagem": "https://cdn1.telesco.pe/file/hCUFkyltIku9V6J105jmqqpG5NniUBZif9V7QqVDB4lwvNpFjE5NKJ3jHxCAm9eqM4NeyUu7fIJQfPMESuh_LU2ueo88yYbGIqejU__vADTi3-D_nzfvkChGFX0pZSWBPHbhryh-lMGzoITsMRwMaTL5qDZRr4iehsMPaMyuYq-SULIglb4kR80b_pC55317eX_iYO__ZyezVGw4VsR0lq75RP0ZTpxqzlqfHwxUPzD5ofaHVOk-GLw_1RDXq3ct_vG9FNXhp-DruMaoNcCDdfgGSYH8om7TMpNIT27N3X8r6fkBDNgJsJxbkdnW4GQcdFMMm6TJ7bMteQmKEGkRvA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/U3EHa54chQa_Smw4DMJzRUFYIE5510ThUXZP4h6b4J3T8fS8syXoYXMFD882bK6MwXbQgArilaERGpHKKa9ZdQmFy9oZGRla72wj3ZeNp2HQhf64RIJzJcozHn02d01eBmQz_7Mo_81iaCSO9UicqxZlTcluDQrru8L3Ni-yc47ycMtwcWSkL5_B3CCakFZ5UxXNCTT7uxeiH9eKSqjzQ9UHxmW8F2Zsfx7WPXPrmXCYnMc9txH_NFnA-I5e1hrVYtsl24sWc5RbTSzpCAeulV3ySVxa3xxOPFIzNKsDTf99RGhaCU2WeM2atPcFTn9jojOdjeRvzgJwcgLzidVC_Q.jpg"
     },
     {
       "titulo": "Macacão Feminino Aladim Tomara que Caia Tecido Romantico Elegante Caimento Solto",
@@ -140,7 +236,7 @@
       "preco_atual": 79.98,
       "preco_antigo": 150.91,
       "link": "https://shopee.achados.me/kIZz6pU",
-      "imagem": "https://cdn1.telesco.pe/file/RmB_F38LCI4LQi7phXtl69dCzBmpeqc9ph_XgwYsAuB7nuQEKQ5lkS32iizhaY6D_vIaUTDAEh_oA3J9XKNLhkH6nHc69_VNWsZ21j8ynr8MTp05OGshZuWtXTEKdigizqcERF8jK3Zp1EN7G3zDtCpssWygej7arbbbgdzznJ1xTgXKR-a4xq2znc7IKm5yqjkkw-m1X9ByQvm7Xr6CSeVTY7dL-PAtTMB5Rq1e1JtLdrMF2EfCmMTOrJHqjZCEr3MhLVYgRg7kU-UUBJFAfkDna1ffPLG4G1Oi74UzxQA49_3jfO6HCEgV0nder0_kJK9AO2_0TrsFPGA-KUBMGQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/s-igyTRxGo2G_7CZOBo1K346QGVyFnwngK_KO4uwIgpVlo-L4ZH6BVkUDvnkyZhdLxPg9CDt71_fcrAhrabjdqwoU95bacPHkUyR8pMUZeNRYPbVYXu-ba92EN3QZktpP9j3ULpXzQmM_pqn46paFBeXxkb0GQXD3X8WMc7sfIjD__guQ8v-ydVmU6dcBWxQ2648cF506s1kfGHI2N6w3Bfan7FNp1tB3MNtWaUEEBChFHvaAUYFSf0JqzssEa3hiYjugtSNbXN6NbC9Oo8vthLxRpwzvM0JZjDoj0tnoNpmE-zXdJfnIr_9zY1Y0G54JTs-x8nmY_JEBFeER1SxHw.jpg"
     },
     {
       "titulo": "Suporte Porta Papel Higiênico em Alumínio Fixado com adesivo",
@@ -148,7 +244,7 @@
       "preco_atual": 22.46,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/WyvDNNe",
-      "imagem": "https://cdn1.telesco.pe/file/Il627xzqO2y1h8o19E_gbIGOJVdwVfbVaBFTvevgWRW4V369LYx7ARYHmELZ3dQdNKIoZMxf597eTITyHaiD5HqL7RcJPrDjhN_Tf-Qj3B-Pv7HDKjzJyypD-ov93tHrKrVzq0tRU0TO5g8jo_dZzpcAZiGUbK2bt3o7fILHbTxgpZ8BBiPqX9C5vY5L3Nri907RfpUTOxU72ZH0hzapSGlEIXoUuAJ0V82LiQqMXiv5sxdyHBjHkOknOTgVC38emZQQkfVOnCUEndB-yQsykUgrGZu301yveTT_V73w8x0cntM6NPOu17dX7KxhW2x6GFb-I87v5-Nt8YWTTa_hIw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/Q_8oP-Q626SJhZmc4s2_upnyQlmLyac5HlJ-x6u2XHuMbmDV2JtAgy3W2es-HbCTHE3sGUNNkZGYV1Q9iO3NvSdFE6ftw4PixfP7QWukCqayEFQbA7ZhSjjqL4E_TAQ7vrWIbi2sX6sTpfg7pZh7WpgsRqndJVHVPSX2e0XWbnPpwvKePYgl2MTT8y4apDu-LUY9Z3t82JMfxa53azZ1Yw8t0R2glS8iF4KzJaekbQPA9uPUZooo60EVS-Ds7xHzXWsiCiKzvXwegd-zPQWCCYj_P7y_t1CQJIUY3DJShszfTowTDZyEnCGSJLI-tQ7GWWf0mpB4BTp5HH_BZjwyng.jpg"
     },
     {
       "titulo": "Mini Jesus Sentado Impressão 3D Decorativo Para Monitor Mesa Prateleira Nicho Carro - 4cm",
@@ -156,7 +252,7 @@
       "preco_atual": 10.9,
       "preco_antigo": 30.28,
       "link": "https://shopee.achados.me/E3eUkcQ",
-      "imagem": "https://cdn1.telesco.pe/file/cMlnouV3Y6HteJLZAY_dJpGT02EUNevLmrQnYgaK3gE0_hKiPCDxXtzSeDnKkrGEdwEkBG-SL1ULxZARjCaC3JyEtYL8gsqFTMY5EnFt_oPvkwu1OVMH9_HRxyhf8MPNRnlYcc6CoYI2BSBsAOM_p0XgQaLpS34cMNICFMVB1F0V8bcIZtqdbkfVCSiE5Fg-xmmFzSly91LnuqtiBRnY95_f8rqYzv_21ay4_nIzfbNt0T4LnZhaZeLcj-UDzf05NW6UutLoPENM9piqF0KHa6m_uxBqRHL5m3oWb6U54OaVSnwttKkFAtVCFsZxyZ6p38zbYwW9lxdbPcOnwu3wlg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/dU-csNu6v13_jPnfnB3CVbJ3J7QvoF-22EE2ZFokIhzedBOzJ6B-LEAOrhbHGlrnCbA4r2HkNgoCd5Pa61gXaRvjBNyZmD3_OORMpKnlqdygVcOwHtTiFmkrzhSHBbLG74cTxz-2glaRAVzIl-GAqwVC3zJ-FTaiuFdeeUQlYJuswxZwzIIcUdXYrKpIfKR-lr0odAXZqxKmQSnA0lpjEY85FWWhVq5j3vT10clAGlsdXJq8sYIhEUvWQqPp6z9je7-HcBRBm5JGz6Qggk7IEjBGMP3d6o4k4jxzbshLY5wBItYZGpMct66INmx2gZbHgSW2AI7TUBGe8buvSAiCqg.jpg"
     },
     {
       "titulo": "MIX PREMIUM NUTS Castanha de Caju/Castanha do Pará/Amêndoas/Nozes/Cranberry/Uva Passas/Amendoim 500g/1Kg",
@@ -164,7 +260,7 @@
       "preco_atual": 29.09,
       "preco_antigo": 39.85,
       "link": "https://shopee.achados.me/pDswtIZ",
-      "imagem": "https://cdn1.telesco.pe/file/MBygsjM5FbXILRWnLGIgEMuL-h-JhSvIOfJktUU747EmF6-pV9WfAKifjZzS_XGcFt6NhgnJZZx-hXCpIKTQJ-UtyulB0tl5C4egMToxLutCwo2mLkfxCVM81DHsXBgX2GilvOQjOpLCdwAaklbUrn3Uv3HLYuWWHGPyKTu7MOgJJ-c2FFaJa-xfvUlmlGZg1KJPqcvYGuixNCDd2y8uWHwbtpZZOiYLRDuAtp_eWeqaUimbWeOltSy5FSCW0I3cWbxdybnG4gKlw78nnQ9g6Z66THE8ROIOclhBmIlA4xcCggKkWNwY_iRUKJfWxFSl5GjeCfAN7ywl9pmoeAsp9w.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/H2vvQgekA0CKX4EloBoUbNgzHjO086_bmvO0z73KM-s8sVAfkzoxyllC88VNJ3Xw7A6b3FQ1hOLpCHrCVwNKlkorYEwNM-WaCIHHsh0C4qYR8UKhKLjrX1gYBOJDdVzaUwo7awl30qcWgzyyVgOztigFwldQB45rQzRuw6ErGURG0LnKGCRaqKDN3uhwGR44f_maWumi0qzPCt8DhtDj1GaG2Pf4h6b3D8eOe6-QW2Hqs4Bv5Y3KHVALDX7wPLTcMjoRm8C2zxGueGYNqNyhsSLqcjdXOGOilUaMa_52V_Hx5A36xlZoR9uo4rHPJIuPhft-gikdd8EUacgo4ucEYg.jpg"
     },
     {
       "titulo": "📦 Filamento⁣‌‌‌​‌‌‌‌​‌​‌​‌​‌⁣ Impressora Masterprint⁣‌‌‌​‌‌‌‌​‌​‌​‌​‌⁣",
@@ -172,7 +268,7 @@
       "preco_atual": 49.26,
       "preco_antigo": null,
       "link": "https://amzn.achados.me/5B9AHPv",
-      "imagem": "https://cdn1.telesco.pe/file/C-9D0QrB0UnTPPDk6bMFg4VuhA63PzwXVeTg3FghGMopeaTWwQi-Oi3U9xaqtPXyradR2uF6YtJHHAfIjnaShqJl8W06czz2-M2B9nsna8SBiibFoPMqe35TGuPKQlVUy9ZZhyb9suYNomu0EepQsq46UpBAd1H0BxLYyAaXEjvJA74OYXJ7LNBK_7LXkL_mFjX-towl15isDu8J88Sp-9XTv4Hb6FbkIaU8VnbT5KTdSgddu0kGS57vn_EsX6Zmc6Hq3ylOxETpL_CCqfUU2IPwcOBEUhBfDzlA9DbRrNhVEP3pXp1DlPRRZ_a5Yr1QY7ceAHIcBMVX3ub3mTVVWg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/dbsC4E4i0gPs0FIVZX_bQmgpemyFyOaPYbet_MP0d_6koLE9xPRXCrlFGv34-e7ggr0idY-u6sBgtG9eliKGIgRmUkpgZQ7mX4AoKq1UV61n9EFM7K7Sj4k-dUOCvP2x6Teb33R-xPjYPPo9wrCn1_fTO_lq-DMXcOvbtERLVETOB6pZ1aiCxmdn4KWImMAdlhrGLTj3j-q83t6_77-uYkkq5rZEAhEhv_-XOXhTmq_3nbE0-1mTehfwGq4_jaZx-L13uwl0nwaAslfbNGqxcQyYd1JzDKlfPgQDK7I5zm0alIXCZiGD8y4N43oD2D6bM12y9hCKMDGM-g6d8c47uQ.jpg"
     },
     {
       "titulo": "📦 Conjunto Infantil Menina Regata Ribana e Short Saia Ana ruga Confortável e Estiloso",
@@ -180,7 +276,7 @@
       "preco_atual": 29.69,
       "preco_antigo": 56.02,
       "link": "https://shopee.achados.me/vmPpsj8",
-      "imagem": "https://cdn1.telesco.pe/file/AsPhDNEuYEQSZ2cgIWYurisU-mHpkWqG3n6kZxu09U4aW0CaTZ72w3r43o2DJEdSD6sF1DDPPYGb3Y5SyckqaYIxWPkK5vIrc5ohhvuR6c8ljfIzbg3rUcxYARMMPYZhgTEDxKIsSQ1DZUlO5x8XX21bzEnktWwj-bt9ywmAnjocAv2AYj5NQWLr3f6JI_Jyo-mfRhpDeGEx0TcFexQ-46uvkSwNG1DgZweWZkT-pdQ96vb7GCEhYy7O-AK9uI9Om6zrZgGtnzRxB53m2IFBQ6Zk6tHgje1VVt26BwFG1NeSNxP1mec3CzsxByOP_RDJZgPAR3w_8wg5-yDytMm6JQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/uOGkoq3Atnqry06GprYJQ57We29N8NNjJBivWFv6WYGdWpYbnaTYhBjLpccXcBiu7eIWzWsFk920qH7ks5fZpzYHGx180jbrR0GIvMR6KIcjz8rAjdwGqYpj6Uzh6wGuGGfY-Rc2BVim7vB5dVeMP1w-G3woiFkVBllZUOzbAmdN30jrlNcJ8ddsps0v8qftlFdmjAnuewclm2c6ScGSfCPA9J4rug-V2A3cHWzHXHJROD4xYiWneAnjT0e41NNI9IpQGgmSi0VUZLeSFVAPD_IWR_AaEqriuKevKpf20T2qrNawPu0jpidmRsGjnpXSMqABAjW0tODJz6xH_Zh3ow.jpg"
     },
     {
       "titulo": "Oferta do canal",
@@ -188,7 +284,7 @@
       "preco_atual": 29.9,
       "preco_antigo": 35.9,
       "link": "https://shopee.achados.me/c744w0T",
-      "imagem": "https://cdn1.telesco.pe/file/Zo77Z3GUQE7NR3blDYnsPnmbxrPQDUG1q6aruJvhPTcGznayu5SLuGJLKis7PchyfSMaGu2SsOAI3QFtQRMDjOckQdhY-PAB7z6sWB7kbGauRuhni4AljrrH87COLbmIRLhGdgigP7kfRWrT2ABPkWVdlhkOQlcKX-2ofA-SvDsN4R60tbF7G5q0EI68c8djnE8N7QGYZOLZXXAmbXxkcT_FVvCeVFbEptUQZn2cFfGk52fP7j91opyXImfX5ysyHTjJYdw9B_nkuYkaEmKJi4g4QpuAjl9vecnJkNq2LRRCVap_uJst1f614L9TOEy8EvXh3f8EIVgDyDZrMVP5eg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/fgRKQoyysIojd46P61E3hJZz-pJ7y9VVIajOw060R5TUSbAr4TBuB-WuCI1Jj7o6CMJotKPTMB44ilpvC0rTH0tBjKi7bjFfg7wpVmMWl2_xQ5WiKLmzdvHPFV0o_LLGi5ZwH2Qd2rygd3Qu-TJQgBhfUxlATEg90g3YYbMJm3i9ZAMG0ILyzQx6oIHFXcWRIpG1gYDauuSms7UITC_t-ygviR3dj2qeNUhbeHKLtAKWFidDKhgZWUdN9AGpC9f9g7w35ogixVDWSIf_7iwsGIlX4yAJDgJEljINpWVqznsqvTYQm6-I5Gu1_ZZWTbR3zStm-Kxrco-q4AR5q3ZGzA.jpg"
     },
     {
       "titulo": "✨ Cola transparente para reparo de sapatos de 60ml!",
@@ -196,7 +292,7 @@
       "preco_atual": 9.9,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/TW7tW3K",
-      "imagem": "https://cdn1.telesco.pe/file/lTmQtVf99QVqF_Qs9olAWNO9n5U1MSAlA-Uj3W3Qzm21GCQMNCTSRLshGSIrbgOTf_05xWZZ61-zuFJFhHILnJQsjqsilOnPCQ-7z2_vB4FyMlacbEE4ubfMl-1FGFTqyLVceIRnrgKLgyj1jX86KcRwqd42-IRkr8wt1TMHS-LMRXtBjhVmcw6TBMf0SIWGckoTScqNnYQzPp4BWzGlhN401-hQ9ko4Z0LuaQwIcLoCIBBuaAmiicCHri_7rVQcutQI5M_Sh975Xd6uOYF8g7Z718F1d-EH8tgC_mleWbMUfInVF0ynJQotnsIXiikwd3rqCrKRGtlQD8sn6578fA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/r2I3_hj6k0MIrTVNjetqcR1dH2NyWQwkLgZMAXqd8toh1Z_ZQVhiw1qtkq3FThJkm0NgbkaYkmP0-PbhwfUS3dCldFZ3b-cq6GWD_fmC5c5hR4W0Ku_KLinftVPj6SNA-naQqBuQ4qmyxkGCbTx1Jpwq5meaNuE9Punz4MznPoGsue8JPJIUHIjErDhVfwEQUNfUnvFhyxtvHHDNYcuBiOGcS_1aBh115dnYA4shhEdOTLaAQTNfFAf7VVsPZZGBAzrIzpnBDb-30bkON10AUVNzzL4bdHRbi0_6idGOKh0ISVV6II6BM8wUCdYta5bO2zXt_-0Uyf8sAaQy5xesIg.jpg"
     },
     {
       "titulo": "Oferta do canal",
@@ -204,7 +300,7 @@
       "preco_atual": 62.9,
       "preco_antigo": 249.99,
       "link": "https://shopee.achados.me/XPTe9gp",
-      "imagem": "https://cdn1.telesco.pe/file/iy_N0EcAX-Hm1OcI15DKquDXEEOMQPTUvd04fTCgMRSVffT1CECURqz6ZnHVDgjwykVKke2vOj0xiogaqcxEltBgffbJz-KmMGJOYUqc7z46FHa5v2-Zanz5LG2QRKo4Li6y9TM7xCoe4Znr3rILF4lleqHlU6-aNTMIIwIJnhLvCxQ1RCRlhclc2Szhvb2Xpwyvg8kBRtpMwoERMFC6txNbQFRyLOArcTYgB0KZA7zFQ8rS33aJL96H_Ohtw5_YDMmEkjQLjD0RkNeBrMZ1cM6-JVJgFiImeAeZDaQfAvSU_iEMu-TVmIgWWj7jtaezBmIGJP70nWl_29QlpdEV4g.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/gfesROFz5C_iiSY0WcQj1ozBk2PuzOLOg5ivItcXPpYT8hPKT4VaGIFwJJNSZJh_WQZm7tQCCoGxu-1hTl1ZtxZ5wRS1YVNvmUetIcQovPM8DoQzLM0HOULQk3Hjx9pOq4psC_GiyynjERI4aWqYkYrpV7I_X8MuXZT-Axmzb7r57yGIsd8f9LXQRzJTrTOz52oHmH9Rj877CWupOBFhGqMfTcrm0K_qzWeSHAJEXTR0YTmg9v9msNzAIEGYA-MNN9ZOR94iLmuRVp5p5_qQGzgk9FsIzbvkxEH81jQBxlXi6z0mGxIHO-aZ5nC0C-HbbevaLQeLKNNvbgEKztkdxQ.jpg"
     },
     {
       "titulo": "✨ Régua Filtro de Linha 7 Tomadas 4 USB",
@@ -212,7 +308,7 @@
       "preco_atual": 34.99,
       "preco_antigo": 49.99,
       "link": "https://shopee.achados.me/7aeJ8fF",
-      "imagem": "https://cdn1.telesco.pe/file/egSClVymtsf7hptQoBcZ5txYsykTNS_w_gSVob4DdFcikEE6wJmrynEJ1RTF_Mh3fS7PzuQjygOtzr0nShmOnk2CgRDJMmISx40zvRu_wGO_TFdj0osVYJ7RbPHmLhxOpmt1QmCdkTbWQfehXsOZPDawV1V4TzT4IbgH9nYcypVgwkvMq0Un2smRMC5lohfO9j_Y9Og-PIz7He_pRUqtsVxL93p-BGdm6RNgiMunkjMubbRqUiHFrQ1BAdJ77R5hHNxmST1r00LTaQ3-SjKV7kTCC8goJl3dMzAluheTWd15MqjkjFNDnbva-uufdBS10xNN4-I7H8VUsNxGv8yneg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/icIj_SxneimFWs2HDnbB-hFyG0RIQB305PH_gY-1Q9xwSWsC_tyKHPezbHvaVM1WHo-Eb6xkaQMED1cTsgm99obxoBHLFjcAqXTtbrCCROBnPRm7gQftuudXtfuU9Z8VZlPBbT6AlzQDMYwm8tBl4MgU7LU8zkLJ2zKoDUgF30EK-m84w1ucYWoHSrbj-P_6P1skzjWUmJex7DaI7mc2v7t460xEZjg-W5rUvwR1_k7Bcq8IOEv6dXBQULbA1ZZwyN5lSaI5FYefJ0xBll7N5uWgP2pBVXzzCFDo5DKT0xxf7dymrktudAYPr8knWwSsPNEHGBsDtShdCkga4ZgEfA.jpg"
     },
     {
       "titulo": "✨ Kit 6 peças laço de cabelo pelúcia",
@@ -220,7 +316,7 @@
       "preco_atual": 29.3,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/SFYtrTK",
-      "imagem": "https://cdn1.telesco.pe/file/bFs5T55MY-AJQ2sJoOLsIQRi_E6ZH1k_JZO0LGP8Pn2chnZVn_JtzaJR9ere4EUt3THsgUR0Gctk0R1wihT5P99R54Vn5Acz1O57S2Bt4O4OvVcarDCVj4d6KnL5FoHOaGcxZ8ELN2hxi1ux6CfQ2SqaYuMunUqXYqO225GGMH20OAoFcdz4vIWVTCQih6NLwtl34jgFgptwzKJHMq-9-Fba4w9jCAGmNKSFqy_abBc-h_tz6m_PQ8-gmyv3m8pNE4keKL1lAkQVCuDHjeae3Cd0VHG5G0eap0eXCRmF3CoXFf6i8TqeSHs6c_0VIp-w0_Z62v3CwEUA0QumHAxaww.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/teBn4V7XYYLVxeXrDkwMu5ZMdV8Vas7y3gyVdOCL4C1TamIvG97O0YZ3aOaoDTbO9jeVKAUN-4k8aYtu9IJA_GgHBo8XG4_xF6Mv1pOfgQgkF6fxzj4r1PmfF9Md7vA80Yg6y4ejZbqZqONcFu8nNqvxY_g3nM2JTAxvHNiEiz0XrbsZL5z0hTwqA9fB_-G4j_XAdvQxy5pbR_F-Mmf0YE82xEjuficZYZ3bytavI6FXdD2-zr0PPfOewMtE1vbeJ2xYVfgyLFrHAdtkd9Za_5bpoGkxH0L2GHbcv3S8fT0ClpzBINneGKq2UnOFAWDVtGLGo_eUMSADWI-Xupb2VQ.jpg"
     },
     {
       "titulo": "Mesa de Cabeceira Monet 4 Gavetas ou Heloísa 3 Gavetas com Porta-Celular para Quarto | QUEIMA DE ESTOQUE",
@@ -228,7 +324,7 @@
       "preco_atual": 157.0,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/wL21zIX",
-      "imagem": "https://cdn1.telesco.pe/file/jfJsnu8MteYD3D6qYCQvixdwY-khA8CwtNP8rSJSNhd9Txx7OeR_SfBI5TDc6s0mCR0LRY3EcOP98lJjfEjVpOIY3rsAVkRAavowDjGxb_rEDs1uOfiTZgETeXlU2crmJS9IH2MvWxkbc9FRreid4DqBQGMGJnYovdIFM9MtyEc484dKL5oIE4ebLKUiV3o5Ib0ft-GRD4_ca8v-T8ZP-0mDhraGEOM7_hC007zaWYwmK1LBQILBe9AxKeLo1slb2N5ELdEgz2CnD0H1dZkQBA135YX3KdrOwWbVHSENLbniElFG6l5-dUo0x5TGxBptchzqE5KI4S54bsfIK1dQzw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/VDD7fc3ik472ZxEvRc4pKHnkDreJGwmvz8l8BCezSM_fSA2XKhpEV10O8PcJgg1vbsEaD3N5pEbYAwhD_-Y2uxSZXkkiBS9IvvkUolwejNDxMbTcfaGwzzjAZNNOwKxRM2ODktggMIF6JPDOQu6kWPHnh5rBu_K8RLoVaXTNEpsNhqJDEXFsszT68YdwSiWFUySQYFUDDzagWzrvdm79TWs-rL2YudhA_6uWr1dBw_gcqA_NYdaLCymxrXVyA7DfCjeWgbfU6QWzz_KSpDfOnB0NmWYIM_TrF6wLcJNvt7lXN0oYNHAFPm3LKaE8OaUQpK2aJVAtMHxVaBPJSfrHLA.jpg"
     },
     {
       "titulo": "Promoção limitada, sujeita a ajustes de valor e disponibilidade no site",
@@ -236,7 +332,7 @@
       "preco_atual": 64.9,
       "preco_antigo": 90.14,
       "link": "https://shopee.achados.me/gu3l51P",
-      "imagem": "https://cdn1.telesco.pe/file/rq1VYRMqkHJXwgG5BuCuMIivoi1C0qePGYOIjT6UKBYJQvmoAkEDMori9jw_BkGVY6wGMLJU7bxWPDdhthus0YVJhIGCW2cIUslAqN9NSCdRFC0gBG3zg7zI-MPFitQCjZOv72HUAm5qhCRYiGHzNgQFL7PLDgr89RVq_rBfKnM9Gw8k2e16sUx_Z-eXTV-RVLg5tCx4pqqn87ZKjHDyaZ5lK_M-50upfGeSbyAjU10MRB4kAmmlnOUVZPETczlwS_CXnCK8nr1c9G5pdQGHeYmUlg17FBbe6PiJUPafyLrvBaMLrKQkFjku0x7SDe-D144gsNdt5uQnZ8jyiacxvg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/kmN27B9XxHVT_YI00O5MQFc5T2LAu7CfRps5itae5ckoA9JQn5Lw9wS3WdQjMuFkpcA9Wio2cVq4RB_C0u9AVJ6-P3ezV88_VxaEzXyS6ftvA4EXAVbqbscI6MsiebI7D-CJzG06OLLzwUXAqlm5zwVLshKGcHFgfsyI0s-XDIkquMk176Cb4qrfYmyA56LD5nEzkJLBJdFh4nVLWYe73AY5D923RwHGPRFMeWSTC8xz7ZU4JRhw7Q1oiIRT7PY3G9Z6x-L3YPWYS2jbAb0i74P7DPKrLONoYZMMHR1C1tGBYTD5mdWTkzz5YrTUa5yXRkqP2LCaxNLLOW0VrMk1tQ.jpg"
     },
     {
       "titulo": "pct com 10 ou 20 xuxinhas de cetim",
@@ -244,7 +340,7 @@
       "preco_atual": 20.0,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/0MJTem5",
-      "imagem": "https://cdn1.telesco.pe/file/TKooFvQv0i7XxDhB0QJRIRB7KyOOcSSYp8Vnz1kxHWbAPQ6rSZUXF8ROJxmbsD_fvqMRX_6dUFjFzbtpmKR3SoWlKJkcvo5IvDHH9-crLGdtMpsX0M7wv59STntKTq2rkF1uHq7ulEHLtYdFBpabDums2jdxhtusTZqyXL5wHB-I-bO8p6_olmo4s-69jc7xPDGnhqh90BtpdKoROckbvynIyqYXxseDG3CqdQKJYcueCpuj3BdvMk_OXi_RKarPybqKGSvSAnnREvCc24cNB5xKyLetgsZtvEJ217ip8fxMMGBz0cEbr1QyK5jnpPeGJ4CclG7nJGRm7CWoOtJxQA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/MwhQ5_Aojb1xPL1EgBNAZHKuWMd3GuuqdfMbAHsq1EF6E--_9T8PSNTU-qGCxMvphI94HiCIWS4X8vpv1o2fL2cpUeTrNRL8il02-lDbWihbJYnno-pzI60OOPT7E_bTItfIz2jBAYBiZL39t98zufc27MAcjlkRSWIpdbNSD_t5b5zsOyck1DPQcNujeu3va1rLnZrlbOob0RI2t1me-tusfiOOnd5KL4axZ9ren2tBCtv43Z3B7thquQ0hmrcMtbsPuCiDSt9AGt2UUfrgvHETtxenoW3UFW3uCaP3LA9W0X3GBrHAzoVesusfYzRUkZ80HyxsB7jjZ2MxIgFjkA.jpg"
     },
     {
       "titulo": "💛 Obrigado por acompanhar nossas ofertas! Ative as notificações do grupo e não perca nenhuma promoção. 🛍️ ✨",
@@ -252,7 +348,7 @@
       "preco_atual": 7.18,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/CpyInZP",
-      "imagem": "https://cdn1.telesco.pe/file/d7e6fnh4Yai2d-wBYAGkjorrdTzOa68GluOsi7wbQw8hMYy_1WgBjEKtz7aLAvO47PfYOrcT1-sRIrESKeypUUUQ8Cx9YOGwL0ABNG-5i99d2mOYgGZEY_NZ4cagYtvCE3NLgGu2UpW6YB-D3ocXuFsgrgyaovYtSTrdUEQq1OJo9lry3A4h3LJPb7CDF2LX03lsk2dlwiFsjZqbLvN32h52coEoHUw_AOJ1k5sJnMOWfrs52QPKTAi9Pu9ZPOyjKNbgLbths9MZKGEHn5gnACO12n51BP5per8lh_yTkiezXYsEGu2r4YfnkKNLGRHHEba4aFFIdmNnCWFMFG5_kQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/gnghA6T4pc2IEpAhD1vTDDu0Aq7YSbfLA6I7fkjI5PrHD9PQXtUTswvI9whCZ4cqCzSz48y7ovQZDTzJjUssp-tRuILOFH6XfZSa49AMfUE9z8eFQ_G4VoStNWrGz4pHH9cvVOdokn1-MyAWpgA4iy99XRNj16f4i9k5F4Z6S5z00hzlzX2kc0X6OW24q_XXlS3BqL5h79G43HOU898bbxBRARuVg1K7fDr9fv7ZCC4AkefjDWHpemZ4o6Ym4IZDtgoNkKCcwFuoS8gTP6DHMerC78oy_lqpsWVw6MXKi8NJCYEdBJR0xth0DRBzzmHvtP5wtJ6NFA6tAxh9hbZhmA.jpg"
     },
     {
       "titulo": "Link p/ comprar> 🛒 Comprar agora",
@@ -260,7 +356,7 @@
       "preco_atual": 59.9,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/UCfmeTG",
-      "imagem": "https://cdn1.telesco.pe/file/bvVm3V_WFKPyxPY0xGK4tdZw64H9QNklJ_GHUZ_mGnLQH6PjJnPwJSdbJW4WB2tuJVIkefOSC-lh6WqdmaGD9JH27wNVtIbImpfBBMIRKPy0VqSYVB_I8DCvvidBf-GmI2W2mdUuyjGCNe6RWWBzAeabW83T07CLcWl5-32z06YBFueBoAkLKeY5WuIh5CSpG2IubJC8x6QuvMKUDBhQgo5LWxpUD3S-W3Iga3iCm57alesFkByfxspT4IWr8PIr7rGGGmW_M2c8db9yjVqJMTO1y_L-ytFzAiy1X847u8zhT7wbloPs8nleqFOjw8-EHytYDiJJZDgEe1f37Q8cgw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/RbA5c9cLkUsLGAgw0bJdiulfs1iLbVC0G98NpBHutCKRlIrxU8nx_V0RyUsIOh6JH51n0uj8_uc1KxljqsCm3r4-NWyS8u_wfsvgPqBKDf_L5Nm8HJiiVXVdDIu28jUqAdtyDoZgayG_QfLj5q4iOsLOT36BdgMu0y8yPO-1wRFGrzzPCG72fZV0Ggx32Yq4gfBSu-6ndR2SEr5eIEJId-Z6EJD5UP2QFiv4zar6uQXRXTmwUMDw-rf_FoaCk92rTN_BtXY30mtaOumw_7SK57YkOSrYEOqaaboXsemJbABMwD9o34cIisZLj4Dt-F-Ihzk0noX8jXq1CWyC_Nnwag.jpg"
     },
     {
       "titulo": "Conjunto Fitness Feminino Legging + Top Academia Suplex Zero Transparência",
@@ -268,7 +364,7 @@
       "preco_atual": 74.9,
       "preco_antigo": 121.0,
       "link": "https://shopee.achados.me/M8T4sKT",
-      "imagem": "https://cdn1.telesco.pe/file/drw9Wf8-wZkiUJqjJKTc2qxL60U1coctBAwjZgTW9yCD3I_vem5qTaCRISnsh28UY9NMh7bWN5dOt0svdJlV59JDpliTIk6DrRsZpJBlbENVHvzzWWUDt7m2iNWZojHbWEnajOHsPFTUgdktBTvHNYOAYWY8ESPS4T-KkGnS5sdVs2YbuNy4XBcQJNZ_YryY7kGIF5LKTPlBDLAb0zBxTSBbtZxPPgSbtM7i6wYJqnu58vSa8CFlnC5bUereyOF1gl46yjjOxpmt4ThqZJOeRh0emc3aJM8dJPOvafE8yvy7PWvL_cem3aeSLf4K06JWVviXTcaBjMVwqre-YqC-JQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/gB4qZ1RlD2OcncR9ssvIRZCBF6Y0t2mhSRGbwydIBnIis1gbUrB4-N1FN6x9KmK8uLgqpOrko32_yTfhMUkgO2Vl4J_SrTcrHsv-5CFOtgVNUQoK5l6cZP1LkKtWO-g1KS5gFm1uJmLd1QxTBjM-OI0h1c4PM-2c-YlJWexCvZORe2HG9ca14AaYM5rXbgTL-ZnTWMxMFOM1b2soh97iVtdTq8pWG44I4TqzogFTEyJWxh7RAYz1R4tSbnTWVAeD3NdPncEkYWpXN50CyqXb6ZAYs3XGqeQ0mOQ_xxYCKy1IOTfNgnJgiNM-obTmlUOrb0ENoY0pXT_TWD8pgxZ18w.jpg"
     },
     {
       "titulo": "Cesta de pesca de camarão Cesta de pesca Gaiola de pesca Rede de pesca Gaiola de pesca de camarão Rede de pesca Crianças",
@@ -276,7 +372,7 @@
       "preco_atual": 40.03,
       "preco_antigo": 68.62,
       "link": "https://shopee.achados.me/KSqmIbz",
-      "imagem": "https://cdn1.telesco.pe/file/dmsZWHyyWktOFQ80vtGmWOyLYZYKRaqLbwBBn_jEzENih80ulkjH48S_NYGcjclolbs75PQ24-cmjSDdFLKz9nvM8F0Gy-ipaDc83HbXuW9mmdssYeV3C1Gr7aIVLBxolQdlFjliSA_Xt4Y3sWq7vMlJaQEKgcz34dgdpKnUWih7pV3q8GyG2NLVvGXmsf7fTWTxBH03r_e_IVRDBgWaQGzzUH8Q7Yzucrx8pkyYdKOdWYRzwMmdba_fs3HCYlXlZLAMpnxiuPyrRdO4yukB7rp0GgBKhVbmR8zdZTI4N_uqCMFSTesjCdt9pLSZVxh3pQ9U0xqlyvb5FRNmLMUX2w.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/WTBaxU_vhb_Mh3_Sl2dh-Rr5p7M4XKF0DHvlefcgudpBnulc4DYZ5sJL4eZM7gbDEshK352uk9Kcz3nb_CH8Tgph9PzLVUNwwBRrpo7-Y3oZionFgEnWh5OIUb5FGiBXVQiHjItIi0-EWtb1X-5v13vSG9DAb6wsqgi4aJChzfIuT2EoFZyBPUu_OSDBsGxT7RVGzSvusY2YGFFCfr_imMg5UZhG5ZXLJRdfLmIqEhVXPHVYaf2l5Sql8lWAPC6lmxdNZ79RWoojlvgp3ZAAEakoqhBBme52KhkWcJxXKOt6gyIrFz0xzR6ZmIiI17zhPBIqIH5eLUGedJFca8FRug.jpg"
     },
     {
       "titulo": "Smart TV Semp 50\" LED Full HD Roku TV 50S42R",
@@ -284,7 +380,7 @@
       "preco_atual": 1789.0,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/4L4Tf64",
-      "imagem": "https://cdn1.telesco.pe/file/uisYuY5xfrLWvtXjR2zCo4J0HCEbDokQZVSxnOCj-o8M3TSVP08BRe5wQuRBRgpI7ew4va4bfkbxIqQfngsYuyLMVRfTTzmPczxdc9lG_ibGYKzCKxZ0V0gE0cxmOHrrVjKHB-mTiedwvwjM-sovBpmaJDXN6GNpDj3uP4ZKJmKhY3mAn5QEw9aErno3sLGcNumvVhaGKXRMk5WHwaZYpqTK7SDTBIqOIXDvd4H5Qim7U7IF7_oJ--Z7uJWyw0pv9ZDPD4NwFeUqAJw3eUQlxM2PZSfJCoPZNpy8FfWEyFcukkusOQ2ZRjzyAPMtg-ctpCiDMN20mMJu3Co2ZWtL-g.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/N6gUnoOGQ_rKMbeUEjO-SiWGi1lJODapKZ958xwaXhXMdFq4w8da9n6sEjFjblwcNLAGUANXG8yMPa8hc_CqBxrSup4Hz-_BEtKeL5UGd27Ht232Qa_E_mkZ37dwoVvrf0NBG6L_FC5XKjCr5eprNtYdVMZm4ROPabSKeGIxts9u5R_NQF4ZTTf6fiGyKQQ94Fxnz19fj1sirsqiG-9QDCgdjpSFJu6VcWC0VS_MeEU_-Wq8JWt03e56D8ryIVMc2KtasXSUeX8due8e7M5_c6CKhKKfSK6sLzoPfpERoFoGvwE3zmqZCgL4aVDlE65EyYVooK_BBfD__fJv0uQbxg.jpg"
     },
     {
       "titulo": "✨ Kit com 10 pares de meias Lupo de algodão, atoalhadas e de cano médio",
@@ -292,7 +388,7 @@
       "preco_atual": 93.99,
       "preco_antigo": 199.98,
       "link": "https://fxop.cc/u73BHyd",
-      "imagem": "https://cdn1.telesco.pe/file/NAgEX9HWeKeAb-djnz90tLlItxeerhO3ZxGutUtLfy2PWAo_Dx6-slw6LSDCYJ3aVYPzZaYPJL-gSTL2mFp7BDVzH5W81lH7ab0riV54pLoB2l7O0mMDZ2xjmblm6Q_QVrO381gzNqEHOnnuBKfE-b4OZr2ICxTgVzyRvZV17Hzoep8k4A_kmqvBTKqioZt8Me1VmpPBTOVeVC4VI3M7KB736tHQ3gr9MFu2p2-erKC56tE9wmbEFhYwmfCCs-7pucrQ8NULqNVzU_OqtHtB4j7lppJ0Kfe5_vRNAICqKxKot55u4mOqhpMQjPAfa9Jw6ujjNk8a7UEXZ63Zm4kOvA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/Wi-Hwx_TG2ULmCj1_rr9NHgi1I92BusS0995RiAt3OtAUqriy9W_RQTHXHBba8Z7KuZl0KGTC13BkwCKxRzXQiOvews_4L4oNnGsKkLWHC7EiH7ZpKQdgi8G2yi4aBDfcZw3KPN-yigI4HDwiolAddoW_sAEahK6q_ySOd3so0J5DlbePl89RUiSB7T6uoSL0eJInjTBoSQ610yxb4PCGh2gNzJYsEXu0GQvAvYf_kzievZz01JsmaKSdI4CPEu4-wo-uDXofhGAHD1eZyebBS7jPH9WSD10Ak1NntHvOlzPhwpiWGJGAJM3lHiahWtHB6olOb3T9Lm22FefA3WRbQ.jpg"
     },
     {
       "titulo": "✨ Kit 12 Pares De Meias MasInfantil De Menino culino 0 a 12 Anos",
@@ -300,7 +396,7 @@
       "preco_atual": 19.99,
       "preco_antigo": null,
       "link": "https://fxop.cc/EwFdI1n",
-      "imagem": "https://cdn1.telesco.pe/file/Iq5t0TTFtzzafLxyDd9kQlTy5VchGmw5UI6FnlJ7g6l5gN3qoXUaBL36siSIyS36Y-aoyAPzRRpiBFArmI6H0K4LZ1wPgLT0bPZFNQTstF1gOOS89ZrglJdHrcj-y_hIQWazW48jOi7oqbhUa0eB3QOOrPIwXYqvAlFZymgTK_ntd2v_b8OmmvA3NGrZynNzKPzAtcGnM849UNmPhXDMMWr09dFLS4z8YOMO_m0EKJw9j1vz6J2gshNpQ7cKdNRvWyh9i5KUe8yEghPmO57T_hXd4xdrEcxiEigNhR_nrsGMOVWLfVilFIo8WzQAonJyrDP09kB4yP79vSjz7EBTYQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/m-0ULaIt4I2fy8sIbaGNK8fxBWNueL1lGU0-_jYVvxP9MOAUSdK6Rpk81s6eF6_l3anSBo7aqPVatYxgpdoNHVlGoEmCo69dmfbsp6eO6vdrzD_DDKOPHL6SVNn9La_c4TU3hC3pqXDIEaZ8yZ0QccYLaq0sj9Y7mp7tLtGgeCrotKQnB4SpphPyO1znLxS85NdycN-icuWruc3KJU-WTPk-_uMSOCnDNmnl8xibscAeAp9rsvYco0Y_OCeKYjDaJm_UlmKFvehjcED3G0gY2VWrk-iRa_74EJMChYUvoPml6iVdx1JsMPWGA40khbz9rHH8NPwoGj5WW9eHDw7dAA.jpg"
     },
     {
       "titulo": "✨ Dyson Airwrap ™ Multiestilizador de cabelo - Kit Completo 127v",
@@ -308,7 +404,7 @@
       "preco_atual": 3999.99,
       "preco_antigo": null,
       "link": "https://fxop.cc/cSQpBhc",
-      "imagem": "https://cdn1.telesco.pe/file/sz0VKnaTWDjrAVG63YZnsYMOwBFPEGE8SIHBTj26mcSllJAYnySHbl48xiu_xx1PQKdKLcKy14cWo7MuIQdOHJ_W7ZxvWfl4YDSwH1S2srD2VQK5wJN66JT3cPdGe2Vx1qQEfXCIXTS6p6zDDn7E1gdHIrqFQ9JLWEWW0mY1l17rm_4MBoEtzQqwEq5XpdlIJJTqfPj0QigOR1T4Zd8Fn-68-m0E19mDmpmKdMf8ZMtQPDluMMf_q7uazkFEhAulsJehC_uQrnA-O2bseedfWa3gyKpgj9DgBdpg6YyIA4j1br9tu9pc_K51COBxnt8LtIHkNJDoxyA5X_kecXdpQw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/RLfN_L4EkpvGtlY6FxAgTHMr15CIBjCvr8sG4U_Ko15ATX27Rlubg0znF-CR0lMgrVwSn0Lk72YPT4fJhK6ysriNemcRMhqQ67Rb-O2SXYpHMcJ7vA4byo0D4Z8T7zFvqhLHrIPDxbX6ZQ4gpRcSgD0DyxI727bHlBaCHre8SykCtxeB0caAccfLwZXxbyQ3u1J0VMiH6C2L1hGgeZiRoobLWl2eylCvvVXqn3N4zJNkqgyrhx678pFGcoYtJ-hGzbnzZKVyPsDeWsSu0o7-SkEdleM9Cpsi_ipbxLzIKLlbpUjPVcEBg17V7WmG36CMagM31SntchrXgcNmt-CL2w.jpg"
     },
     {
       "titulo": "✨ Mala de Viagem Samsonite Fiero 3.0 Spinner com Cadeado TSA",
@@ -316,7 +412,7 @@
       "preco_atual": 687.98,
       "preco_antigo": null,
       "link": "https://fxop.cc/4cNUOQU",
-      "imagem": "https://cdn1.telesco.pe/file/cGjoKU5FizlapBum4yWPxNs19Kp2OA616A7TReckZvWYcbOo2ElCt7FxLEpPDfZlGBIIWtIMRsLJ2RQZ1LBXdoYaXKf_OHHGmCLVuW925deNGF4TQD1hpgiY_LifgLR5l1b_dgX3KOi2Go4z2QXA1rByL7WMgmecRRmrTzs-FxDF65opAFcEp0uhKeD6ALIAzqiFPrZ0B_IksFzBorUS90LwuklavSOfXrT_b44TuvzGL9vgbcRVW9zpBr1_7OkOuAWozsoJlthyVpUSrUsb5lx5xh5GWj9O5-NNugSSc04wQt5X2pRBTCdXUN6i9yXUncPrURyrpQwXDpIBI9n-Hg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/NW11Xzmxa1W-njQzOceOJVv2iMSreoTqedXtpHrq33UUpmLdTcKmpZNZ5ERdR4OovpXrSdyZ28BEpfHxhzUGcJJoPruOvlnRrDZlIub2LekSXGCMxbF_f7kkY3h_44uisa_L-IfO2NmehRsVsehZLNCPBt1DkAlkMxQBrgaQQ6y6NycT8WNlOle-G62isrsAkbo-S3B6Rwq0gmsmP9V6a1asggglrGZvamM7wpuNHgK5OjcIUFaDpAzDrS5iwv3idhERTch4_bhZK5AkxSm7uxTG78ftqvGeKdbWwBVHbE2tVisq6n9xf2YQpdTU1SLmWdDWfv3BTM6vgm95LbZobg.jpg"
     },
     {
       "titulo": "✨ Growth Supplements - Creatina Monohidratada 250g - Growth Supplements - Sem sabor em pó",
@@ -324,7 +420,7 @@
       "preco_atual": 34.9,
       "preco_antigo": null,
       "link": "https://fxop.cc/Vskm0i1",
-      "imagem": "https://cdn1.telesco.pe/file/lyJ_t0ManijF7sMonT-A5vHql3Ik4gfXZ6f1cIRiqcOsYaj-DqOgXrClHHejrBrvhoY4k6DAWU6ximmrRLCndcqrUc8UZGgZH2ynli8FlVgFYelsue8B95BO3kCXhhmDD7E900BSsZUT-ZKT66wk6GlALrrApcQhMe0aYs9-jf2TKNqqUsFt_ruwmMkWW8wPLCItvVg-kWHJr_b8gbRTWNdgs3HKAU2lC59jFXzSPeLsnrUaj39eU524A-e6geNAT8Nr5Xl5QPcAagxt4rn61jmTJYvNUcDzFzgzRbYDMoLoKxzjb9Im1i2_Ij0s6Pqp6XyTfIZnUKy-FIaIMvaGhw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/RxaYP8oiF2ChjyOcCCn_Sk6zRm_AUIT3N_bAE21INL8PPW_TnCHVSB4vZn8tgSIq-MuPrLmOAiGv81qnbOc_dxSHdrKa3GBEKWYn2KqYVWik0EMJ3ler_NAFjrtuR1HJeRpPIS3fgcL1U2cmOdFZympq95pXiThxKUAnoRYp4_kR9EyjhVDk7oQ-4uV8mtz6sl2Rb8IKypjwGFzL7Z5RgavP9mtn6BIq0B63ef5KuKf6Rf-nRazIy_a2vIlBpaiEAUHZnXux8xwxWImb9xZMh5_CSUDJMMgLdpkl22H6GI1MRXspbCnirQvVfb9OzOVmhDNVNi0b5wymF9IAXozYNw.jpg"
     },
     {
       "titulo": "✨ Kit 3 Potes Bebe Infantil Conect Papinha Lanche Minnie Baby",
@@ -332,7 +428,7 @@
       "preco_atual": 26.5,
       "preco_antigo": null,
       "link": "https://fxop.cc/z9K5xwJ",
-      "imagem": "https://cdn1.telesco.pe/file/DwQJV8rQsibdYOALpi_EPYzA0IINNpBDDER8FCD9FfzZDZIjnM3jh7xXpkbY-RuGGuCwZ61_gIy4_GR7rgGxLyb2h78-uSNBsXUPZSuaNpfWbN-x5TluUtRaaGMQ810pCV0rGATdZo-nI0Ns_6tQ2iNQ5T1P-BvsiTQRnuTtLTdJIwisqfvRNFVf0PG6SoPDdPK2qti9jvY02s67OEQmATvIkV9NDu33I1omSAejcBNCHruYxqQePOsXytmpinQDijhgVBP3QO39rjZyYMBafo2zM7DtIzKY0-Wp6kEqrfS2SqoYoXjsQN_G1kBbd0Tas6uaCCE5L3mZrMj5B3J6hQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/HfWJIQ98J6UfQyWZzOKwyCz5wP6UCxUiGUgcgLaq8evcZqTYIfypQFktrVe2gEffA7_BarKewAaTuEetaKdmni1uX0-bb-K1PkILVZDsLx58qwKGcC02_BRvlEYuhZjHMGaDWjrj5i7GLS6cRIlCR5l7f9sZAFJlPKbZ_rSagJPjGt3XW6u-IqOW31tVsnsE3-ptgRR_vUbWtuxKFiHp3bMIScDyx9VwG1RRHdVga1qlFUHqC_g0NCZtJjcE6kCluESJK2pjZEl3g6s4LbKa2O4PznuxiidUSTdauTR6ry8oBkggwzXMQOrKHJ_GNun55h97M9HEkX026G-TVwqnxQ.jpg"
     },
     {
       "titulo": "✨ Aliança Casamento Noivado Ouro 18K Banhada Original - Avulsa (16/17)",
@@ -340,7 +436,7 @@
       "preco_atual": 19.0,
       "preco_antigo": null,
       "link": "https://fxop.cc/cZwPBza",
-      "imagem": "https://cdn1.telesco.pe/file/kM6VJ__O4eJsB67hY7BqUiKp-ubLBPuRnVx0uB1t6YGS8lbAWzGrumbL5qvtaVAfeNqdde3Bpa9TMcjA9vWFZFZhV-nAhctvsvKa_y-MnnOQju8J7hSqZapRKFVxnrl5ktWYH069vDeEGDNwS9Tf16QzcCb6uNpHa1A_afKHFyyWmudDH3TcQucxYXLYb-mvPGpa6L2RNRJPcwOSk_OaKrCwoaaMHwUX0c4aEKGXoEW4Z4K6tx7dccKpX28RUdyLWszogzM-tiQwSs9hkDcOwFI4N1KTWaxb8n0VrlJlbq9oBygmeqak5nsp0Z56UVDqDjAKc0ekgJX8INXZ3_dhPQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/F4IHjT4csMKNq136CK_LhW2QclyzulUspI49O_Cub6WU3Gn2XnMrL2OgStTvi-qJ-G4lsa2j-VrWWPkuiunxwKgM43mNBTTufLLQVjiXgz9UpjeRe0KNVvCDVo5WpOhUZaDPkdqS7dcxkzQBSmDgse1GCbxQasChmRDGBOFSjMlw-NOzexHVCEhxWhMuBz2mCO0F1MnoG-Bex0BioaB4rIMNiClrnl2c5keqAXqt93GrEyt0iYCWTGz6LOD6n7iqWLSEeBYi5aN9HJqpO1XwWhFfOS9FBB-8QErsCiJJ33CB2GmyA_iTIUHP4bORDMqcVTdXB3ZzPd8k8sS86-tfLw.jpg"
     },
     {
       "titulo": "✨ Gopro Hero Bundle - Kit Câmera de Ação Compacta 4K Com Acessórios, 12Mp, Estabilização Hypersmooth, À Prova D'Água",
@@ -348,7 +444,7 @@
       "preco_atual": 1499.0,
       "preco_antigo": null,
       "link": "https://fxop.cc/lc1SqM3",
-      "imagem": "https://cdn1.telesco.pe/file/MG2DdZIV4GUjup14XxVY4rRyA8yBOIPF-5EAvr6cCnxW2JWEunqhDpG3aZ3WZQD8GCkD2A3XNAq8coUawMOZ8J-gd5SuKB33GmdJwEQltGVAph7x81ipY_Lwp49Gs4Yq2SVcUGQ5TaJXgU1qLd0Nv9_PsO5j_Hk3YDj5Ie_P5wUrv2qAvpHfnajsw4xBdgYftmNXtmh8VBHf50MwAnXyk1TbA9jnUZfqyckqZkfrngcEbmvG2nzYtEVe2HQiEx_8rhDA8TZ2HAZZBxbyHJmUUQgvImr7iy8kKNg_kHS5B-ObepZueSw1HJBblhFaNWiRu2tpqpZVimW5bYQtDnLiFg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/A4eqLV46xvvnmuwJJLzUId2RGI9bTdcykHU8W40Dvs0oxGdEPS9DkS4mE3xvhCtMFvHZ2jkW-snz5Md_QHF6345s5tchQLSGw9-bjw3RZ0rnMshLTcHeA_9WtM-nM9GHUk_uWv7waxyFSa103TbqnPTovfhSbOnDcT1i34sUS8_ara3jJIxJV6PrJFTt2o7Wa-H2iO7sWrKi9fiV4tq7GRLyc48pTnH4HD7nnjytG3aqN6GAHD67TgxdJKDPd4LmxhcvPT2j8Uj9tN-D_PuZ4L1JCmFSzbyTXYLU__R-_Luw9QdGDYN8dDCYV9F9-6AXGGsD_LjhwIhO30OnCNy2cg.jpg"
     },
     {
       "titulo": "✨ Whisky Macallan Double Cask 15 anos Single Malt 700ml",
@@ -356,7 +452,7 @@
       "preco_atual": 1799.91,
       "preco_antigo": null,
       "link": "https://fxop.cc/Fjp2BCl",
-      "imagem": "https://cdn1.telesco.pe/file/BinlvVSr8_GN2CQSY6cg4Tkbpbo82BmQsoLm40fXfedBNhUp-hzETIaMh0HuG9y4WeiqgGPrfdD1dJ0ZCecznIe9j7rN1qrBNMBYbc72_JFoZ6s_jBPLYeEElCpZc-xpR8jULqSpPsRtYIQYEwcdutjTP5oGAmH8PvY_rGvyTvtuKPhSTUz_jFpCqOZuEuL9EvnR-66FNaYnYZC0oEFmaG9kge4Vyi6dkZxeMVp0gS8YcHXDb9xIlebfubVVDSGBb9Z4OtIKx7HBcuUw3kxoAEXCkiEJ4d4owBK6aaqdqHUnbhsPlXQLdTMSz_nKKF0riVaSvc6tt2YpIaG6MeIz1A.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/KhcNoXMLCHJ9zF-DmR-ake2UvydEHcKymqI25b-h9Vvi623Ofx5Z-Ks8A4E7hlLreaK2NsWHHjaaWgI5ogxXt8WqyKZsjcSouh4-YcvZ_lGqyLXaYDGm8yEnVVmZK39cuSreC-xT-9rmyHi7Nd7qRagETgiPOD5ZqnIfUpS8H0JmtDdCp7cnAFQbaxveJXXOW03X1QH4Da0litD7Jm9eNHGebfuDAKYQBF6Xar78VXXfvX-PmIdi9TYLczUTMjGxCpWu1Z-ctaTuOt_yeFaTPODEdmiN3-VUuhmxHxlWjjsCttk4aghULkfWTOx90rUvWEv1aJ6xL3dG2rkyra4nYA.jpg"
     },
     {
       "titulo": "✨ Câmera IP Wi-Fi Jortan Segurança Interna HD",
@@ -364,7 +460,7 @@
       "preco_atual": 72.0,
       "preco_antigo": null,
       "link": "https://fxop.cc/YEfbx6A",
-      "imagem": "https://cdn1.telesco.pe/file/vSMSKnZJgZ3i0h4RQARIjVdQCp5Yj5NXRjICZhtXsNUNb9UwNHbz6GFydgoWhAQTXD1DGHH3ypf5k9vgS5kUGCI67egE6xpRPM1i5L-UD6Mybliw1XNvDy0lUgGpPhzai-w_ZK4HYCDU6IGRegm-Sz7_BJWq9S1NDz98tkI1O1HoJ8v8FIM9isBIfYKNJe8XjJXy9LqOXygTCvAEEr6of0JHhl84BJjC4DWk8YdrpZsFyj35emQINPJXlLSpJDjPMYyVatnWahIwb42A1P8N1DLFVReZFgA9m9LJh4zWEPjyYfDBbqJCi8w7efYw7lhGgpxOZNFY7cDZjn9lZByq7w.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/RkJs0DdIxUuuA34wUo7hSGd4WsJfg0-CQBsXsL_xGLLYXxVC3aFPTM6Y2MDqmvfz74tEf9CWu1e5ko_JTDXOXDhpJeOl4JmuYw6qxRjRr7eBM9uk4qrcMBNFegMrkUWwiy2ChMRAbns0cT9VGfV8z4NVqTu9Ul5ef4jiXACr_8B8t7gEdYtU8n6ZwqsNF02SwJ4ALq1ec-JC62yR3WP_qtZ7aitMfQl-WSUaaIo0gUUHStVC0HIcv02teldyt30LiHQ6U4GSRaJzS78SL5ysQc2uXgBSIR-TN-w79909gqXrJgWOHDe0BDMX8nQshVxBC3EJLmVJpQwAtz0iZwAlsQ.jpg"
     },
     {
       "titulo": "✨ GameSir G7 SE Controle com Fio para PC, Xbox One, Xbox Series X|S, Gamepad para Jogos Plug and Play (Azul)",
@@ -372,7 +468,7 @@
       "preco_atual": 251.77,
       "preco_antigo": null,
       "link": "https://fxop.cc/bVS3s6n",
-      "imagem": "https://cdn1.telesco.pe/file/a4sKxIewvk4FhRffELPif4EzbXKjcozz5Q7Z7Xx1S4kxwoTAe8gkWZUI7G2LblfkhheWk1koIF9lXw92p-vR5rvJIBXuwgGvTUG4toxE-kb0t7rEXWvzdarQUz-sXLJQ8eo3abncLjhkU1bowgPWUnDHpwrIXLSb9het5Q9yl1Q2W4DuIDoBFevPuKK0b_KUNJH5gHeo6Dy4v6SlI9Jw2g5aeGaDU0UsEUss_EMF0B-suZrcco4G044XzdHqe7kgT2utXPgO71G6QUkiRxTkGr996c_fo271CaH20OjarsUQ1QANcfX_J9CM_NBrvS__7IbafFMcB9Hg-m7-wOqv8w.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/W8lOr-zbEu1CwUpQ8XyhRQt5uJgzOpHTMx2WQgYTi_nQGvISKLE7D4YxXJpPGWsZj7hvqsbhoi9yl8cnA3em8U_W3Al8RcsXWpX7JSrUCsLmCP-qH-J-2ss3lGYm0uWH-r7roDIVgtWDiDq3-h0eOR1TQK3oBKyMHsG-fqeREEzHqGRayaGX1rkRvuSAOQY6WqDGwklmYqOTuLAFEnDmQXhvbbtk2Q9h8Il02QN4Jf8tEBfx4Ivf73Ma6FUsdXpsafTCFab80mmcxG3yt4xJj8GZ7ulTEzyKS86W4EjYDA2z8UNGTXrJZfVvryxWrpjf4azISfZosdIBDOzS0dUZsQ.jpg"
     },
     {
       "titulo": "✨ Micro-ondas Electrolux 23L Branco Efficient com Descongelamento Assistido (ME23B) 127V",
@@ -380,7 +476,7 @@
       "preco_atual": 459.0,
       "preco_antigo": null,
       "link": "https://fxop.cc/Cv0hjuE",
-      "imagem": "https://cdn1.telesco.pe/file/BzqriVH32XkicR_-kC0-6amrYaZrkLJqgJsi9J9S3jxFCGe677EI6O7LHQd2NJw0laK5_Kumz7E0NVBp-UEUbkooMWJoIrU4AvAOLkLrg4EBa4cL7Pds2ZvVCGnp_NLNWRkMlB8a5EhsfJBPF7E0aF03ZMcAF1F_0cOQkvJSibNJZPabHlBxgQwCLKXQOLhOA9AMjcK9sb1NmoEdaBA2lXHw-w0EypzoEb_skHPQi58liK_gkEBXGiyx1lV0MNH1k0zfh8IF1_gUcsdOxQWiHBc0u4fv_SfW5QPY5cbShl7RvxjE6l1gCv_iht2YFqGSKcqtlQ7ukTvwUXj6FRJjPQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/pmaWnQbASKHsrlycWIFcJW_JHDmulLYij7PhgfITcRlVPyLJlb2KFn9yKe-oGAnBqpHrsJluk3n_xS7Q2cQT-p5IApRaAq87KE7V1a4ICPl7FKhaojziVJANF7Nk9FuQzkzSaLEFB7a4tqWqU1_3IHRthu3F4Mt18j6dRoDhC_3XTfWrZPvz2Sg6NF9LloddULILny9oWaY2e4VmEUwrCqACuVPby00MY1ixR0aOQFYeCh6gs9KUyEDzZieBU8Q3bUUNYO6k0MCCXcUEXJom7o3m1bxyuEEuCYjTBU-T901KmS7GDh2RD5L90XZHjy950U13ScChIR0y1xeP7k_56g.jpg"
     },
     {
       "titulo": "✨ PlayStation 5 Slim Com Leitor 1TB - (Shopee)",
@@ -388,7 +484,7 @@
       "preco_atual": 4677.28,
       "preco_antigo": null,
       "link": "https://fxop.cc/llNDTWl",
-      "imagem": "https://cdn1.telesco.pe/file/K4HAKas16qMHzmR7OHIxxeF4-uezYqbd3Mc8R4cluMalMrLA3L52kvvSOxZwaJjPuyO_8NlMWAEHYyTSy5h626fJIZjjkh69XWJniMz5RQE0vOSwmVnrzpGnhNuQ5V9A4mX5_Q7FDLrfljhEetcQ8ioeF9Q2Pe_rxediSVrjg5OexEeotaTIaeC3G5trQpwP7MS7WauGLDIJYfUL6oZdZl1mPL43E3pn4hZ7gXaegV8mKPlUJC_7e-vFjtzZB0YE2srKtFonyT_LjgRhS-zBa8vq34aMEKeuzfd8uReDUoQ3ZI5nGRAwSemGLnJYPZHozyHAkSbswdGxRp0vNiJXMw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/a3HW5J6j6NveO_S6qXAgA62_hrWD0hNyNpd8-Rp-0tqHh-eW0-gbOIF-CJ2tqbWhQ1VG13vOa0QWU1V9sqMa2IQTo6ssHPvv3cdNVIyDtthrF2-rHccYZiNtVbWlxFWtzHrER2OZon7L39iJcqgrNan34rtg9YGa-Ki4uoc91WcdcQLCK0iqDFIoA_pCfFWMwVXFpNC8Tb9uin1WGMnlgxJFR3ND59IdDdM2dRInwtnWAj1nPoJFuZ1-iGC5ZKu6KmQ3IiaKjuJ7Bl_1lxfyHqtJOC3mSQsZBZxnzxwJGeriy8sucCmlYkOB6_l7mR22o-XCnS05vYeDW3VQDVJizw.jpg"
     },
     {
       "titulo": "✨ Ventilador de Coluna Mallory Chronos 140W, Silencioso, Com Controle Remoto, Hélice de 6 pás, Auto Desligamento Program",
@@ -396,7 +492,7 @@
       "preco_atual": 229.9,
       "preco_antigo": null,
       "link": "https://fxop.cc/teSexo4",
-      "imagem": "https://cdn1.telesco.pe/file/dsyC66LuanSwn6O2hCa4UInX0yRs-viod_0BiGYcSxUY0ObYA_qJYgltqqWQvT-2a3xvsUqj1_42tM3zNoT86PGRck0HRZFjPhfRryp5T9FXn8Y685iIHwBLYmFBX9Tjiqu6laAEwdv46A22o_Ki7VoEGqzliNXpFZoz7V26j3myuWEfBsJrE3U3yBsXJNVkDoeYQdDZ2_kgxbmV9_gw7rTcO_ElVc42ga_wea7D_8IUerBKXueNwAC-0tRUZ6dwHg_daW6EZVenH_aJRvkqbNonNFuERmdylDQpVT7XzYBxADAHHNw41TsgPBXruiXM09XA_FvlKAQyt1BilpS9mg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/p6Vl76YpCwb33BtdZDZXNYoVGWTtKtZir_8gF4H9Xj91ypZc0SOma2v_zkrJHLJukYuW7_FKkt0OuinIjzDpWMvvq53lKSNgf0W0M9gF5bQdljLEyzhzldSWsOLjBapSp0e_z11Ifeb9-yt_mzXAeGVSnYa72TQ_A3XyS2y7Krqm6KMJdS1gEBymuaz_Ryvo1iBm6Pw54uTNtg297VUKxF_LZM5evPo6YZ5lHx4KtegdCKJ-JhdQ4xHkmzDiPZAEbfqnKDqlA_oUC5iH3IeMIZR5aTxAtws7rKTn59qv2PJcnOyOY-XaQ5z9ZCpjPjSL6ueGZpbGhOet2PuBLKDIYA.jpg"
     },
     {
       "titulo": "✨ Kit 100 Cabides Pretos Plástico Adulto",
@@ -404,7 +500,7 @@
       "preco_atual": 49.99,
       "preco_antigo": null,
       "link": "https://fxop.cc/az3LAqv",
-      "imagem": "https://cdn1.telesco.pe/file/L5B9LNCPt3c1GC9hsEwqIrR1rdoeliXzBC2x1L_cetbxOJlv7IU5TD5mSMquQrRb4_MGiUdcXSx4trhdBVWHN2zn8BXHHb37knU74t4XOggzwEltLRoixIkCLkrs4c9cI0Ws4UIyd4WY_D_FqArv0ZFOA4LpRRvVLGSCjCfMJeR9X3eaMIHPTDv3zle1gV9Jel0th7BoZw8NnnGfdQH1pF8DypgOGrWClFMGsO1Zaa1lt5nqKx3x3RnMAocclB45_ZcPZc169Kf2l1vrlqKTH_AvqQdLNcn-6T58dlrTafzaiT8CjoBdYFvPqaXK1FCwNBW4huH5bQq3JjZV5yEMOQ.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/hVD6uVb9GFwanz7_oS-a4OGKyuGbTZpblm_wQ9z_NoM6D4lcdsbpvdLGdKzrV_1pBXnT6ZNuD6VJgpS73hNKPOY6NyaXYl3rl2gMYpDqMzMdZRh1I42m_MCHrPF3vpVofvaMx8MYrA0z6qJcUsd3Hylbd0EZfKqAfAu9me8xbEvf-p92di5Ty8gjp2InwQc31jykMfwyA5RJKfMu7RrzriUSS1j8g4-nT-izOnjAV6aK9URkeK9V9t9F7HKMQ0tV7WMNeF40JTJELR_kwx6nqybFaPCavJTfDD-wUtJFx4GTMJhQHhcHe-WWp6BaSLIDuMPufVPdpjr8ZoV9HajFEQ.jpg"
     },
     {
       "titulo": "✨ GameSir Nova 2 Lite Controle Sem Fio para PC com Hall Effect nos Analógicos e Gatilhos, 1000Hz 2.4G/Wired, Botões Prog",
@@ -412,7 +508,7 @@
       "preco_atual": 199.0,
       "preco_antigo": null,
       "link": "https://fxop.cc/Jjt1HHU",
-      "imagem": "https://cdn1.telesco.pe/file/WZbbzxea7Jnhi5ckr2693z_S0tZf5RN1HzmcHZ4tQXbq2ayHbu_8197rjCz69rBJvnIPW3QUHj44vWj-sUW0l6SytzbU-PEOnGxUdP-rm6Ehs-cbe8ZKcUrBzH4Cpc_QFAa7-XYVjmVjiBOEzv4-PpsTzWOPET7GPGBc-Z3Xf-z3xAKRjverDCTrdYTuLXm1Fi5K0MhfClwRowQ0Lm2HDC00NWruHzq-N0CllD8cw9xZ0bbCbN1ix-01xCmsUJbBVQPspWt8MFzEwYC6er2Ju0xXe9lshqOT4d41Xj_4ayUpIm7IoogyL-sqQ5MYSuIJpa027ztk8dpM5aN8xKFsOA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/mlxKfy3uhW5p0LK5bi4oKYsdnmsmW2i9vtZDibHbfpxE_Tg4WAG5M7ByWclpf__IK9Ud7bTbNR3xu2R2ZiZZIw9RjrE97LBpCD0u4QRsTkpmwfclwl2ZwOt7IdJE_Duzn3W0okdbZM6BQD15Sf8YXRTjRSkScITwddwzAeqReUgvyrdVIW7CfHhoEpQ-X64nmlDGcZw7pVYZQfO8zh6ydXHTFoySrzg_KTtfFMIaBQ0ad6wIO9z0ysvMXuSdALavFBJ3bq56KQIWCt_WrYw6LKILc1ji7j0zJ11BoCDLTAy0m1Y9ju3zmxqVNsGe98-x1OpdXFF_QvfpvCtZKd4uNQ.jpg"
     },
     {
       "titulo": "✨ Headset Gamer Sem Fio HyperX Cloud Jet | Bluetooth 5.3, Até 25h, Preto | AJ0T1AA",
@@ -420,7 +516,7 @@
       "preco_atual": 314.99,
       "preco_antigo": null,
       "link": "https://fxop.cc/ZxZ7tWQ",
-      "imagem": "https://cdn1.telesco.pe/file/nlJhMYp_xRr21sJn7LmdvXjjPtfkXG92Rov10nBhR7q5Cu0_36XtJrE100m1Y3-sZfZfaadfkVlqgwnnT2yXdSaBbQDSUm4lIsAUqY98TkMkoBT32NZ05Vp0lCn3SczFZi5fp8N6PICViGINcoKY55-Btm64BF-Gcsg_gf3km1EWomrxBtrPU-zGIgtfBhgdq3Wadnv4gI5c6RLXTZ-Wtky8_8Rc1KrP9KAczvYKrjmRfS0wk2iy_twZbEJItATjxudIzP4upuvFLOHEeIrEEBNiGXgAU8TQwZWhGPwv9rvWYKfTMEmrxZW5_02XjkIxEjKDuug3Pk8KWwYVDb1aGw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/SEjPuboyTQogjefN-3aApyj_JN7xZjf-NYpupDg_BLYdlp5_JQ6256AbsgCeGSYJi9QOtWaRiz3S0JPyqRC4MYUuTflR88B60BfbQcpQNIoei3s1THoF8fldLpz0AYrJ9w1Ihmsgei2mPdz_L65u3rQeZjOhJhBadndZizJWP_U0xfhl-Wj85uoy-uuDXeSJUsK6U2l0GXP2kNT5jBeEKvH3zmgRHDTQtZjvCwqWxT2PJDMJKlE025j5huZ1NWD-ZqtCgDb4XwitSnTGbO8zZR3SubHC_wppP4ZnPdseC1X-N6mWGe6U7lDWgiu-VQZ1VQAoXBVDrZg8tF20trVVQQ.jpg"
     },
     {
       "titulo": "Kit 6 Tampas Panela Silicone Universal Reutilizável Elástica",
@@ -428,7 +524,7 @@
       "preco_atual": 10.0,
       "preco_antigo": 30.3,
       "link": "https://shopee.achados.me/HNzszuY",
-      "imagem": "https://cdn1.telesco.pe/file/CizECGH8VFqhxDGyep2h6xjKz6FZoXKspHd3GIq6sX-1226mBarosjmjA646AficUKuyh_Mt8yTzOh1F_Xfc7Ix-oo3IpfV95uMguyypT2WnODy7sTKjV2okJo0KBWN0-i8NMsc5iXfkWHajv31xbNPxz4SHrZSAi-Erliau5bgP1tfxXYx9KVFc-hRB4HgLYAmF2Nr8m-kkoBgPPm4Mw4qDIpTo-i2-eAMPyoztXLbKdvWDiDgsI2c1VTwJ24OwLT6YAwFz4rJNIrZTx22vMVrMcux1MuECAuvnsHrxXQiVsX4oxmXR35Ib5dvzLSfnQsVvoEbDi_12ZkQRN2sbWA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/HYDGVAAlIa_KKiNHwjAjnBQqoGXn9pfW61mY2BTK4yBioLLAeewxs_qwMgCrauYA00uWD1iNe8WAkv35hXMxXdlqeRB71U2UnQRtqprOpWC_yfZEsAELwHuh5RYKHrze8SEQ0h_nuEVlQo488voSKmpBnORFpaZ4mVy24sR_xesGfWI3ekeC0OZ_YvXnS9b2Gq0M76aMkAEX_i2rnXkwJXxLAnkaffuTXZ84KYvyDxx1RVs-NnCPWZKuvcQYLk_mDRRbVhmozO6-4VK9OlAm753rFpNJuABuUgv0Mkh3gbGcuws3r2rG8OGnAovZgtbwAL-eiC5y92uOt4vhX8Zi5g.jpg"
     },
     {
       "titulo": "🎁 Tapete Geométrico de Sala Tamanho Grande Vários Tamanhos 3,00x2,00m 1,00x1,35m 2,00x1,35m 2,00x1,50m",
@@ -436,7 +532,7 @@
       "preco_atual": 59.0,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/7YdYyw9",
-      "imagem": "https://cdn1.telesco.pe/file/J_BYIRExedi1rdJCIYfSwm9ibIS1m0CLyzUXZZ6cmerd4Nk5ohfn1dHj8KGP6MoWsF1cQIIVNjdl9F0AlGzEFEgR1HKutAeA0g-pxzCh3Ws5hmudE83DSzONKYMqQE8wBv7q4C9BQJ8lpUzJvWQqWZHY6Pj39lFsyOuOY2K3k0qoI83aTXXxC-MGCCqANdgZgeWekcphXYNjwUqQoUEqZ2dqcdGoL4VVJDykPoSfrhzjgITlFdwiaIj95cUpXu6ZvaFlXFAR9HDvsFpnqSzIKs0qgz0x4pUj1HTBQlaxfDBZywD6wS9sgIcrUaurXm6RsUPG7Px2VXdujOKNkQ0Gdw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/ezy07iFLD6_YlMoyfqfaEx8626TU--rvtIhCDKotWOiWHSAJTYwfMxnFlR0HlFFQEXTQ-tzuxmnGTGh95knPq14w9ckWHwjX--Xmk7LPo98Y9M0XZ0h8f-EkxiPJ8gHU4_ZfPnh-uLeB4DW0bPl6UPzaejwRoxbBXql6En4cRZu74hNh9HcRyTt7kADLZ8nmhmHPWSPm0sGjRhCNBP4HSUVS8RJGtCMjGDETwYCjk2TUPOEy-1vFKHC2RJ-H4nexvmdT4uzoOT5IRH1ELeHEWxeWjvpNLlQP6PPXBboHldsDVN6Lky5FGAq8CWTxWPKV0Khg1ZwHUTIjESMnx2r3Jw.jpg"
     },
     {
       "titulo": "Aspirador Pó e Água Potente 1400w Soprador Pequeno Portatil Barril 5,5 Litros Wap",
@@ -444,7 +540,7 @@
       "preco_atual": 259.0,
       "preco_antigo": 301.16,
       "link": "https://shopee.achados.me/HkeoYI5",
-      "imagem": "https://cdn1.telesco.pe/file/NjHCDmRUfEIoCIW5SQDwjlFbEZ5Wx2OC_EeY7PQKj1gBEnWpn7IF3pFlGqnYUNRmv89z6jK9Lw0Plit4yHlgwsPXGlvdHhZGe4IW5GWCBp-IqBGIHUS1g4epW3N45cE6ZH7iExK1e48mxs81JK5N8XRgIhCAu41qvamNAgcTXAy854qnX9FrB1SO7GNT752T2zrOVgAqnuivqRyw_iOjPjDTq-EX87aFiQHHW03-m_D98KMRYEKKfSLIcDnrKh8ofb3tKH5rmaD_NPvqR357nF0QHwOkEgjL4_DGys34pbaD26udbe853T7pq4avC07MUZBIzVTJY8Ecqi9vtAi2Vw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/ManV1fcWgyLuOJ42YqdgxmxIfESDUOwEJC8U4hVLxnEFHGcab4QGlGdbT4fau1w__uGqji3WdIFN_FXYRycmfkxaQRCo1DPN_0pt2ksdIUMrDVNR4lrCoWLRTm63CQdE54wYQY_J_CqF39H6EZkjrzMMMRZOfxt9rUm1HiwyF1twtrCnI-YBsTvcqcXVbR1Ji9GoIOpYPI6kxVWo_mP-MsEKlqlzkmua7G9sTdMpMjWeHEthM1PKSNcUaTdKzOCZ_PR8A2ZYWbt5IYxFjglst195gMOWgiNxbAd2EZlQ6dTh9_bEMf1-OAu6E-ZZ1L2P_KlCGoL90LtW7FxmRizoUg.jpg"
     },
     {
       "titulo": "Vestido Feminino Curto Babado Alças Fina Regulável Soltinho Crepe Duna Elegante Confortável",
@@ -452,7 +548,7 @@
       "preco_atual": 49.95,
       "preco_antigo": 89.2,
       "link": "https://shopee.achados.me/YZkBXPk",
-      "imagem": "https://cdn1.telesco.pe/file/ABfmAESjO5t8YZX11Td3DhA7vlnSqP1vaYsovITaWEofOWFTSzJ-aQoJjASiQ8tAv8sduJORU3UGgUN6nqgQqsJ3X8fKF4esJAeE2yhz7hRweCHYozThCn1lK_TIoRbkqNtHDXNTRq3LVaGOOeieFcP68uEIp-sKE_6ibPrZkpk1COopttlfqv235wVWijMwNETs_DHbVZrVFz9V1GT9d6i1SZUaFHJ_1WgLFcFXUWlPbP4Qo2Ckw7o3H664-HX7QmqECqCvoEDzgyRKy5HAjKrGMjewIYQBIRNoBXc9ivs-K-7tj5Xc57RdwuMRd9K8cHFAl_YBKHQOAi3JZ46X1w.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/RLaM66Bl1pgg222CZhPIUaMUhGih0V8Jrexsb2zXTBxRwA6GqKhYZu4LgugCOsV6j-4XybZZd-Spc5kVw6WqXNVzfS2eELXgCN39HE-rE-o4A9jl9GXEHLJOUsfsjsMbmF-5WzFX0XxlwuOUuWybvnTb0YuIJzZRNGSIdgWzCLiCmpM59vXp5ZC27Eo3KNoIZ2SlDFWc5SlYX4m9NK9POItemvLttTRdMme-hoaA6FyamDgQF1NXMcl41_WnqPxJ9dnpT1WyzOhef2M9o0yvS9L1EnrsHXcFQoDtM5Gr1Tqcp5svduXYz8yqac_jCP6sTCStUwIPvM1Js_wVN-jFYQ.jpg"
     },
     {
       "titulo": "Kit 4 Formas de Gelo Redondo 33 Cavidades com Tampa Molde Esférico Bolinhas de Gelo para Drinks Sucos Bebidas Frutas",
@@ -460,7 +556,7 @@
       "preco_atual": 11.99,
       "preco_antigo": 47.96,
       "link": "https://shopee.achados.me/ZHgMnoT",
-      "imagem": "https://cdn1.telesco.pe/file/WQ8hNq5jSz6TlENyGRsCadSDXEX3Ui4KAZW9Cv7fKzFRr9u6D-Rqgi-ltUnWjQ4V9abiFbY6tNcTi-29pgMjEgubDJXzZjRo_N_-biQJuee73lcpUDtKDB5iDxR5vnnTrDjxgWKwHperM-J_iC5k5_hHuxC165TsZj1-r6glE8MElPUJIpIRAZpWRvSl4UmIKlxLXROAs_uUrx2Wu2hgbvHBtitDfrYWZdcwqtpkeeG0oLk80FRpnwC7fdOIwcqOEY8JFSpj-Xv2W400OImvIvHExPe2I0MWTR-pSIiPg-8pbZ-m075y05H6JZ2EqHfocz_DQRV1-cn8A1KCmuEtGw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/hTlbj5PzyKv4a90PtSV2V0KkwyhspYVZ9L7J8Mi_nwEEjcTLV3Ig-3U1j5cRTjsscEM8X0IPZQ7gwe4797rS0zxWYsgUW4BkybyHF4o6QfZExMZNPQhIH3Zy_chQEESD-rA_Us6XeQU8tPtSPxvlW8G6WcWUK3XR2dRHeRSNYd1-R3gyYypiJLBLKakm-rODq42UJ6ei_R5f4z7PTtoCzfhFXBWwrRCdQ-EBAllu-7IQC2BRLEa0cjNOazbD6efe3J3o8Uw8rxZg9cMJIM9Mm1KF8YV3-e97DxDTZ2XB33MHaTolTrtah4QP_RA4X6Ho3ss7VwopjF88-8Y2Oy2Nzg.jpg"
     },
     {
       "titulo": "kit Descanso panela travessa quente mesa posta de cozinha natal",
@@ -468,7 +564,7 @@
       "preco_atual": 26.9,
       "preco_antigo": 33.62,
       "link": "https://shopee.achados.me/FaJp5vC",
-      "imagem": "https://cdn1.telesco.pe/file/jxvO9_1dJD8tRBvugbTB7j5XO99nUgDEk7Sqm0BZfLDpTl2uNqHNtINNEi7_CEgf5GvVObOP16wvQSDhhoc8woDABcgV4H0VO6_WuoPHHSZ_ye7q0BelzWVhSDX88N3XwLsKz7gKT53B-7f8qa-jihZo6ATEI9M7_mwyDOaaOqwTxPgOAy2nO9r8HL6sIj5m3bZssf26fG3aC1IPaQyddf8_Rkle0AGKFZguQ9PFSlCgAvyTufc3Ef7w-O3V3lGObGHUEeKcMWEMUGJUtpE_Y87dkeYK1AVHfunU7kws5DQMGmZ3zuH0YxAOKdBTgmOQ0I1_E3A9dHGQFoPkBkwLSg.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/jQsaF64xgeizWURC8YShYujbb_bAxYHYK6sDH0yfPVNczS_owDJqTBofYvmBy_LeaEO1XWgh0hiY_iaNW1MZwae35U7BbyUS3lou0_rvB1Woorbytznf-2PT51FyPpFiCPUo3xK0dXyREJOqq5mAaBgv8SFly0XTQ9YRX29L-dIWqFPLmKmJVvbEPUgJbY1cj-HiGXQBZJk9Z0UZe9FdoRhgxj497heIIP2m-fQeMdoVxtz7Zlci04TgP9TGx2o4mWy2mTO-uRUtrI3qdmlh6wnL732ae0KwHWVO25Tm2eAmcjTqUtAL-IKQAGvb5WiOp53jIev7agR2Y5p6PzgMPA.jpg"
     },
     {
       "titulo": "⚠️ Tempo limitado — não espere para agir!",
@@ -476,7 +572,7 @@
       "preco_atual": 69.9,
       "preco_antigo": 117.9,
       "link": "https://amzn.achados.me/boMA3x8",
-      "imagem": "https://cdn1.telesco.pe/file/hD4Iwbf4tZOn8i2reqrXRWjIwmoZysJwW1coUmtISmW-DM2yM8vABQvTi4WQ9sSrYKTjj6VDF7Tlcu0J--z2jBLn8Luhmxyc6T1F_KDNEqdPxlu9IoBYdF8LVuwXEj7usaagLO7JjqA63M5bbLxEFoL4b1iLvN1WvcHg7jGAuD45XSr3_myLFrzfBaREQMxJG6e7Rnmf8sNkCEc9gmsQ3XbbBDEwmQMi7fdMsuaRPcs6AH_2e2yaTH96cyeCUjsVW3F6w-89qDFCjMAfUMvhovCU714-SK9ivVhjIFT9EMXlyw6xZr6bOft9inlD5QMTI0eodds1yGyIKrSjIJTm0g.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/Ej27eIVYPTHf-_XffRV3vQIiChPIkVea_UDtRcxf0iXZ4FOYgsyMt7cZIYcnPOVtP3zUvZ96KsqYtHaNYYUi0pjfw4O0Vb-LesYaSxJsb3Q-pi73kef1-qshp3Na68Q-i3g0pdwY5IPljUZxx-u2Ya2pxCZkysX59xGo14lDvwN5ZkysOsZEqyd0tK1p60giVtTWt60Zi3Ck7lb4OQwUXrI6B3FDuofti9h-YX2ptfMHktGVNZK2f7Io_B7829nHJxfy7SEREzzPdBnA-FwSCC409R-F9MO6ujggULBxtJdTSHSKOYq9mH7xifONExdcw5WIPQ66lCEkGnygo1TZlQ.jpg"
     },
     {
       "titulo": "🧡 Jogo Jarra 1,3L Com 6 Taças 240ML de Vidro Cristal Estampadas Elegantes Lyor",
@@ -484,7 +580,7 @@
       "preco_atual": 179.99,
       "preco_antigo": 230.76,
       "link": "https://shopee.achados.me/GdPBlwe",
-      "imagem": "https://cdn1.telesco.pe/file/m6IXST2JgsPtUNZBmVIojWpujvBA8qc5KQdLf8nbLYM6NNBD2r3dhaeaev7FYjO-rBqTCSbxyPOlE-zwbkV8ONkeV_MY3o-71egeQgJp9oLWMsPxx-XU6N-jLsQOdARRjp7OThO8Ga27LRdiU4lX0dr1QtmkMgGcfbATqF8pwFrRg4yDij7pEkE8a5BLBIuoYEHCyx4AOY47EIqTX_yjtaTcMHx_kclGovGI_E1v7kCK2orHep11s12A6_TjXr7nBFt8dYuc28tAcE8pIyg8EDbzoUWjZfGSnCQHlyy--TZ0bmvXrJ7nb0c1DgLm4pASkiErfOkX75BiE-aCmm02SA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/hF10LNItgvu1wVMR5_eX9vftsWtxfsGKFJVmYjaljebgyc9mDntMlGwJo_zfkom0zj4jeBFlEl4y1CeHl8-Y1K28ngivoIZzaPaPONmqlaPL1fYLbkC7uO0c78zcepthOX1HHpDFHMdoqYNnAYSOtHQL3e0SDJpfgkMvVIlPLpIxq2vS_lW_bmE7h5xudNPVmcSogPzQq3jSWyrKC3NxYp-XVlkrn3leNU15zT03jfy1Q5QfhnArq1-xyM0IPR7vnxWpZcniIIb2n58OQnc_FyECKifzlsZeFHwHR0tYaRpcF9vQ8ekHs4uLQkXLpFeKGyeQ7kD5wQEY3Ua14QKlig.jpg"
     },
     {
       "titulo": "Conjunto Jogo Taça de Vidro Diamante Diamond Bico de Jaca Cristal 340ml Com 6 Peças Transparente Luxo Bela Flor",
@@ -492,7 +588,7 @@
       "preco_atual": 34.9,
       "preco_antigo": null,
       "link": "https://shopee.achados.me/ZrBC8MU",
-      "imagem": "https://cdn1.telesco.pe/file/j_rTQ02tXcvrn1XZ-GrZz4G8L1M6evYJsjF-gkh7EeZFParO7v58DScW1K3owydmgWaYy1sSYHHQQUQUoGQ0GVyrqN9wHvJZ5vwQIb6ym9Fm2ycLMBqw_jxthNeWZe3sBDk55Ic0Ocm7RcvrYduVqEMoKH5Uv3BNuoLQQLmEFRCQRqFCJ2bkw2irCQyZ92Md4x1vr7QYzn0nY_HPtvHgtHoHyIXrT_-5qOw88xDLvqgBp7JZkRPiaufNr1drQcWC-p3Mkidozd-01SHCQkibN_gPTpkpZvqWL7TyGYgvLyTuE51hp19dk0svXOHnSNTPDN2YFtcSXvhhuf5W1o7CMA.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/abvGuxrkrBlLtrJCYNiJGUYfQfpxN_zQKovriYwV_PbPxdb8MV0xjUdS5nyDJm8sdVYh54tdXjh9QmayXL62WSztg3eyO9EW2Z0J63iX3u8Jbmrwyakt69Lnjo8H3dB6oRflNhv-2NoX4_LIdTv3c1UDAipnKZzjIHZYzBS21imyLvtfig0gqMqfYiYnNLW2bNiPTTriHmKYq1HNX5QolVBXLy23X4Lws9_nGkU48B0ZFcNKfYP6I0kNh56uCQZwLI1eFNAnYnvEkVVQFuonNEW0A6aUtedX6m_GubOzFWs_X0BzHO0kbfZe8C-EBsX7ANPfBT8B3IT2ZyJ2s4_L9Q.jpg"
     },
     {
       "titulo": "↪️ No anúncio, selecione \"Programe e Poupe\". Cancele quando quiser",
@@ -500,103 +596,7 @@
       "preco_atual": 48.86,
       "preco_antigo": 158.9,
       "link": "https://amzn.achados.me/ZhvI77T",
-      "imagem": "https://cdn1.telesco.pe/file/lO3xYohsHD-vCLEraCqJB9vcESCEf0Hk4MNhO-RtPz7INWxjvbdOdPRMakDEgj3cQ1ly_nGCpyKksS-b19i3Dhqr453P90lxFSZfhYxCeoSQiBUnP3Qw5qr_x5pcsQPeNwdO2TvV-6xdRpbWwfRRhTnnRmKc09hgDqk8adF2SygCp51DQZIBPQFUEiFqUlnWZgnYL89c0XEMarTSJDzQAolAUs1btmPeFGBYqa3pNJ4v7ci81e_NPNa9jdC_KW3jfYY-1jSDBsVIL8dX2QI_gttOxcEMFozUyuEE8U93Ukd74G5BHcoyH31F9SrkuIRkmcwdRzCMboyTRP_hUJF2_Q.jpg"
-    },
-    {
-      "titulo": "Cooktop Itatiaia Essencial 4 Bocas Bivolt com Acendimento Automático",
-      "loja": "Shopee",
-      "preco_atual": 325.28,
-      "preco_antigo": null,
-      "link": "https://shopee.achados.me/2MZLLYa",
-      "imagem": "https://cdn1.telesco.pe/file/WOo2wZrAe8Xd2e_XkDrsh8PHZqA6ihKeha9TGpjT-L9CF3YrY9iZWyeKY5RImudCNHdv49eXtXOq702vgS5v-2adF6ImsL_12dKaWbIBdBb5CPMH8F-OzpkPXk5tjAClaOCZCC4M0yProEKGh314pKYh_yPisRYUMG38CS1XTDWMrxjRYMmINNUCXW35bsGqm_JT1QFB7w0akVvg6Q95Fttqkx1JbQzWLVcMPQ7WsZ0Y92uze9ofe7hX_w2C391ZsKOnouHfpSfVNsiKOPe4XZSL-KjdegTsGs1dExYfP_AcxeHgvlD1IKeCGnJd4yxA042dHmaYJ4Ga0Y9xJjItJA.jpg"
-    },
-    {
-      "titulo": "Carmed Gloss Labial Harry Potter – Edição Limitada, Sabor Menta 10g",
-      "loja": "Oferta",
-      "preco_atual": 19.9,
-      "preco_antigo": 24.9,
-      "link": "https://amzn.achados.me/o4ANuCC",
-      "imagem": "https://cdn1.telesco.pe/file/bybQWv1V5CUYtpix53HlfZ827RKKwXA4pnUf59W6it-VKT9JLM9WEmVBF1g79YBjHfH_nBNH0459PrnUxebhnECSUiX6Bds4Njm1gz4qUmWzxIKP2Qh98iW6jIirHyqg163e56yo4-odw-bfEpjpYXmUYRsu3WL9eILyuUTe8F48Yx_P2LACC2hV_35sSzlkCz9yenwVxQwiWU1L2SIMFrOPg4qmw_fq1tSrsFgnrfLr62KoWm3yJPJfIOklY9wfrnCzDc8ao8OqcnSlKANzPbISUaXwTedLVXMRrnK_UZ4gHzAIyo7DcJYboWZ-mQeJ29ul2iZNa2rCykgR-O1srw.jpg"
-    },
-    {
-      "titulo": "🤑 Chegou o momento certo pra economizar de verdade",
-      "loja": "Shopee",
-      "preco_atual": 2114.88,
-      "preco_antigo": null,
-      "link": "https://shopee.achados.me/5udqHAA",
-      "imagem": "https://cdn1.telesco.pe/file/VQMZeEQWT6KrL4P92Ovh07VK8dwaj0pWHhMguaO0Ka2xKUQdZfYlDKbLRQ_O9oKZa6lp-kbrSdt-IEOKt_wJ9qfBO8i4W4ncIugZ6V-VrgB0iSQfzC_oWgtRqG19eGBfaxOggHS-qHc5fVPeO-lxuSO0e5E70gT09HQIRGUNW0sKSbLk9pF1hviEvAWUUSu6vym0gZ3PnhNA-lBHOCMhzyhZvxwMeZmBlXGnDx61Ca7p9SJuFY7UGilCitttbUsXaM-ZIjtKbgcNOj5vliF86BvW4ACPDIVhnFILn8aJ1KHdNERLsXCtrTx1a7lvPdLw9LejIUDxqo7_2-Wizh3D2A.jpg"
-    },
-    {
-      "titulo": "Kit Eudora Siàge Hair Plastia Mini – 3 Produtos",
-      "loja": "Oferta",
-      "preco_atual": 39.9,
-      "preco_antigo": 78.99,
-      "link": "https://amzn.achados.me/bRJdtyp",
-      "imagem": "https://cdn1.telesco.pe/file/PSqTX1kibXlsGk60bs2uPvqaXopLfnRu4BnqJN_Oy4sABu_YO7U5NoQZvTQsRGfCMPUfzF7tCxQ_7hN19pPJAT4c01IfE_t4cCuYKWnwHSxOuXhLzUPcrxAB0iqHhXmm7TRWlY3KGbBDy9duf9u7Um_A2glIJTb1gD8e8CzAzOLpeCSH9omvHlZjhKTOoGsEJ0vm_1dqUkPafCg7mHJ7WVO4ibLd-s5jzXv2usEEh7YssFqkxfaIz2Ja0PzCPQyz52tRpgtEaHSI3TMtRPTJ41Gqel5pvpPibTrdlIvfvj4cGi96Eaoc3Ic0bIQsOSF_gkifkFkhqEB9RMapJzU8zw.jpg"
-    },
-    {
-      "titulo": "🎨 Mais cores disponíveis, escolha sua preferida! 🥰",
-      "loja": "Shopee",
-      "preco_atual": 53.9,
-      "preco_antigo": 119.9,
-      "link": "https://shopee.achados.me/JFgHqze",
-      "imagem": "https://cdn1.telesco.pe/file/Ne8igIbYc3PfaFn5e3L_bmNHkO0wFyIozarY4JbJr5VZrtNb03e5A8ZMxKGdGCGikItupxAt5WRUoJ_Z6kbHQF4zECG1fkROfo1gi0_K_TXsFCUfUyOoyfsWt4qAhkijUdnXjQhBNwARoBDNjsst-muk96YRGJO3JrBZPiglkpsUvkDkX2HjpgxJNNihtIb6m5ppK6Sa6OTUYZQB-JaoromqhMMmgaagntsLoAf_x5UJkD4sD9SPnnRTI4h3_YOCoI1aRaH2FBa549t2QlYzB1cacp6WbCT20E4xiI7H7_PXyqzwFb_aVr0WTDpNS-mQAa9ELhbcoPuTHqXhVQsfSA.jpg"
-    },
-    {
-      "titulo": "Preparamos algo especial pra quem não perde uma boa oferta!",
-      "loja": "Oferta",
-      "preco_atual": 34.99,
-      "preco_antigo": 50.0,
-      "link": "https://amzn.achados.me/83mh2YP",
-      "imagem": "https://cdn1.telesco.pe/file/pYMMt1JsWWv2VjSbjP7LN7Xbn6E4MXFzbpdTfwIekwsD2inY8GacDyOYCMQElZqBarnt9JDp16jzp1CCzupW3z4UehRQKVglc-XWWGjYU76WoH2yCGS-dnyPyaj5ub8vqJqguS4vLGrEJVvh5MhQz0WNALshQ4l3dhzASRC23i3pj97KPPde63aPBjUDgcuhbNH8gtL7h20DokYaqpSWDbjouytb72KyxThFgC2L_AqXXadsCAxL57dN3KLnRuv5G_v6PtVWFVxdLVcS6-wOPUQ6nhoceQpCnmTNWakEvtOweRG-pcJ0eeiPyK3aMJx9X9A1DtbNy_7kXpspxQsNJQ.jpg"
-    },
-    {
-      "titulo": "💰 Aproveite enquanto ainda dá tempo — os descontos estão absurdos!",
-      "loja": "Shopee",
-      "preco_atual": 28.0,
-      "preco_antigo": null,
-      "link": "https://shopee.achados.me/vCG5NzB",
-      "imagem": "https://cdn1.telesco.pe/file/kKhUtieFqdoKEryOCC-1wYCkzkgNSZUtdXFIKVoFJe-sifXR9AH69XWMfmn48T8wL0AzNYSwl8eugV7xwmxLknBqiAWnSWNC8aNzpb_oVu81jywfJpJGeZZjPUuZo4FQO6BiKNOkBKKl9V5n0-uL8Xo_eenKBsStqpri_YK6qHzrsu4wRZnHGuU1B_Z0yWtDCytzz1zndcGYTEPmUwJeZKDw06MiwtEbJPBIUecRQ97MJNRLf3Ji2mLEveM3rX1LmSoyQcQqn_kl7LUq8dkTvw03Q88GV_CczpU5mWmp2J110uqAl2hHJu8bs-OZCOV4AC9_CFHBh59prwHEQTzDAg.jpg"
-    },
-    {
-      "titulo": "Jack Daniel's Tennessee Apple – 700ml",
-      "loja": "Oferta",
-      "preco_atual": 79.9,
-      "preco_antigo": 144.9,
-      "link": "https://amzn.achados.me/kJcxWPF",
-      "imagem": "https://cdn1.telesco.pe/file/KHi2SZ_psl1vSDOntfDaaCoKBQPZKngkdZ7STSARMFxftylcWu9V-IRSc9CRMD7P91-W5GHl9dQRxi2oRMTS0J0AMEGyWy1QbL_-yGB2mgQOFaFC_Svce-nWtMnhemn4oohpHcoUJLOjjzwFvVk7g67RxugGumKYCbX2fzD8E8lZiDSoNfkvvS2OK2FoUcQLQx12IQkYef9LG73KJPMi8IAdCytJAcuIGJIFhL463okufiReePdIpouaxrL0vihNKrkidEISeuq9wY2RI_reXD4Yp4EOpvV1gC-GVrrEuvSXNq_7paqWvsjy5ncBIfj5H6uqXyY2Bv56wmW06_cisg.jpg"
-    },
-    {
-      "titulo": "Conjunto Mesa Alvorada 1,80m com Tampo em MDF e Vidro + 6 Cadeiras Rufato",
-      "loja": "Shopee",
-      "preco_atual": 1799.9,
-      "preco_antigo": null,
-      "link": "https://shopee.achados.me/A35nlJr",
-      "imagem": "https://cdn1.telesco.pe/file/DwE6KtDfG81qvjEd5MFCsNS0EF_wI1XEADU3QmuVmZLrs3OvKB79nRn9fr3VpUPNUPwnBLVMAuPe0312RxcSGYUe4nPHMJO_qAYs-81gLGeSL5znXFdEwotFdg4fc3olR__u40FUOb46DXFfvvGaAGTg5UMaw84OKSaHq-aWCsHzu4glAhcxX1wJ7qEJXP3rsVevdn0UMGHkV_Cci92XFXokfER8BTABJTJZnCmts1vDNrS8cAGklhK7UrP7UcLsIRYDiDT2tuOS2iAtq4UN1s8UruqcJ-SgK3pBmSwKdHjeRm4DIBvBJVWJjp5lIxoI5ENjBazBbCWLpCL9mNP-3w.jpg"
-    },
-    {
-      "titulo": "Promoção exclusiva e limitada — aproveite agora!",
-      "loja": "Oferta",
-      "preco_atual": 24.99,
-      "preco_antigo": 35.53,
-      "link": "https://amzn.achados.me/8rdmZeK",
-      "imagem": "https://cdn1.telesco.pe/file/unzH2-OesE-Ex2F_xo8pQQ_qXnMa0pgYoJHFXbmBIMFXAAe6vJRSX0nFXzuM2ahoWBZVgBEyGAKIfG1TVazjeDeEKUB7-f2TS1RlW2auq37dmIB9lpcXSgEEbxH0_DIyGXXWr9H2dJ4p8ubh1om-t-rqn0p-cnK3tHldJrngWfh4A__BXx-0GAyieTTlIGPoRm7gK0S3HFh4HhVuRilPuwjtLbzqS1HXs0lbO_dfvy8YB_RQYGEvHESzmif7uvVOvUmfizNEGHZNVFD2PV32lohLrmDsi2CgsUQhkweWvsU3OdlDRH_F7DPIR47gTfIK9rr2F2ZjF8oOtZJziUWqvw.jpg"
-    },
-    {
-      "titulo": "✨ Teclado Roland GO:KEYS 3 para Criação Musical | Teclado de 61 Teclas | Alto-falantes Estéreo Integrados | Suporte Blue",
-      "loja": "Amazon",
-      "preco_atual": 2564.14,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/LjLdz05",
-      "imagem": "https://cdn1.telesco.pe/file/BU5tqzQ3XMQavPnMzxwPtajLW2p3OWpv5TjN0IgOPMe_VRMaauyJkENKIt_5a5IjDPbXPqghZkuBNlVXNnPNQQE9HAqRDTows8charlPHUPfS86ARFVkOlZBoSvR9VR0Te_I1ZYj8TOTE7u5926NoRNJdmuu59nVao9qJPMv6MJbv-IX2wTRwRi-Q6I0SbnvbldifuLDLQax0tYhdyKEMS8jcKmPMjDNevta19Ya4xMMx8WhzZQyiJsqDsIRQw01l5PiDWSPJ3KRo7NO3SY71ZYt3yXWJMkVpzp3vH3zf4t0QcQxxBRnKXhM-jxQpZWBr2bMxOE95qYgR7TTf0AouA.jpg"
-    },
-    {
-      "titulo": "✨ MONDIAL Ventilador 40cm Super Turbo 8 Pás, Preto/Prata, 140W, 220V - VTX-40-8P",
-      "loja": "Amazon",
-      "preco_atual": 179.9,
-      "preco_antigo": null,
-      "link": "https://fxop.cc/bRFupgp",
-      "imagem": "https://cdn1.telesco.pe/file/VFfmz-I1NzbZ4TBmav1tQV_KQNRuWgBVl9KaZy0FZZ3B_b5RfFXklpU9SVlXWIUlF2PJBZft5MTHlZ1RDQ4V5esbcW6-AYmVKzIvtnxeyr3udLAb4kPBLhmf9bi5Af_8BxQiMImwMCe2dEfrCLG9hO-zF3cwlWBvjSSRVI48JAEdP3jYZFWCkbq3BnvspmbMwmTJZNNEUYodMRn-LoUsXjBLTRIQYD_z0OCRJnojuo-4Q9TEJNHwnwXBzYn90HNX4XV0RGDStvOpuft-vRbWGHyKb4CZ1PqWLSr2g3VC6hDjgxZnh6CqXXYG_cSboUZ6nLEPlxiWRWXKkCHSfHjPYw.jpg"
+      "imagem": "https://cdn1.telesco.pe/file/G6ktrogdX2KvfsbbZz2XxOoZIjyijuYK8jhThHIwBlxmS9RL1hGANeBKHH4Y3wdNx01s8nbzE2EFfoobKBS7UlyPVVmBC2rprrCHNamPOXvrz6RCNFz7IH8zbxkkJ3uaVpvMgaGjh3REQZ8_-rwUsbX9JbA4FM7G6LSh3zn20UcG4VYVCrn13wEYAfpGrB8WtLh1RRcPkEpzAA1Zno2gGpZxioF2eNj9C1G_HWE6wv5UogWuqXfwqmrjBpc5du_IAiKvHByYsIjGgvlJbwLP6A7cUjxHItH83VZE0gOrKuUPEc_TxSrPtZig6wDST9wFyGRTas_qv2htsvy_P8b8PA.jpg"
     }
   ],
   "cupons": [
