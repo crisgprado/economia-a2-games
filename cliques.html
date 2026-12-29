@@ -10,48 +10,77 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{--azul:#2563eb;--amarelo:#fbbf24}
-html[data-theme="light"]{--fundo:#f6f8fc;--card:#fff;--borda:rgba(30,58,138,.12);--texto:#16233f;--muted:#5b6b8c}
-html[data-theme="dark"]{--fundo:#070d1a;--card:#101a30;--borda:rgba(148,184,255,.16);--texto:#eef2ff;--muted:#a3b4d4}
+html[data-theme="light"]{--fundo:#f6f8fc;--fundo2:#e9eefb;--card:#fff;--borda:rgba(30,58,138,.12);--texto:#16233f;--muted:#5b6b8c;--sombra:rgba(22,35,63,.10)}
+html[data-theme="dark"]{--fundo:#070d1a;--fundo2:#0d1730;--card:#101a30;--borda:rgba(148,184,255,.16);--texto:#eef2ff;--muted:#a3b4d4;--sombra:rgba(0,0,0,.45)}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Inter",system-ui,sans-serif;background:var(--fundo);color:var(--texto)}
-main{max-width:900px;margin:0 auto;padding:24px 18px 48px}
-h1{font-family:"Sora",sans-serif;margin:0 0 6px}
+body{margin:0;font-family:"Inter",system-ui,sans-serif;background:linear-gradient(180deg,var(--fundo2),var(--fundo) 320px);color:var(--texto)}
+main{max-width:980px;margin:0 auto;padding:26px 18px 56px}
+.topo{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.topo img{width:76px;height:76px;object-fit:cover;border-radius:20px;box-shadow:0 10px 26px var(--sombra);border:2px solid rgba(255,255,255,.35)}
+.topo .tit{flex:1;min-width:220px}
+h1{font-family:"Sora",sans-serif;margin:0;font-size:clamp(1.5rem,4vw,2.2rem)}
 h1 span{color:var(--amarelo)}
-h2{font-family:"Sora",sans-serif;margin:34px 0 12px}
-p{color:var(--muted);line-height:1.55}
-.topo{display:flex;align-items:flex-start;gap:12px}
-.topo div{flex:1}
-#temaBtn{border:1px solid var(--borda);background:var(--card);color:var(--texto);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
-.totais{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0 6px}
-.total{background:var(--card);border:1px solid var(--borda);border-radius:16px;padding:18px}
-.total b{font-family:"Sora",sans-serif;font-size:2rem;display:block}
-.total span{color:var(--muted);font-weight:600}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--borda);border-radius:16px;overflow:hidden}
+.sub{color:var(--muted);margin:6px 0 0;line-height:1.55}
+h2{font-family:"Sora",sans-serif;margin:36px 0 12px;font-size:1.25rem}
+#temaBtn{border:1px solid var(--borda);background:var(--card);color:var(--texto);border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:24px 0 6px}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:18px;box-shadow:0 8px 22px var(--sombra)}
+.card b{font-family:"Sora",sans-serif;font-size:2.1rem;display:block;line-height:1.1}
+.card span{color:var(--muted);font-weight:600;font-size:.92rem}
+.card.destaque{border-color:var(--amarelo)}
+.paginas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.pagina{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:16px 18px}
+.pagina h3{margin:0 0 8px;font-family:"Sora",sans-serif}
+.pagina .nums{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.pagina .nums b{color:var(--texto);font-family:"Sora",sans-serif;font-size:1.15rem;display:block}
+.grafico{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:18px 18px 10px}
+.barras{display:flex;align-items:flex-end;gap:6px;height:150px}
+.barra{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;min-width:0}
+.barra i{display:block;width:100%;max-width:38px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--amarelo),var(--azul));min-height:3px}
+.barra small{color:var(--muted);font-size:.68rem;white-space:nowrap}
+.barra em{font-style:normal;font-weight:800;font-size:.78rem}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--borda);border-radius:18px;overflow:hidden}
 th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--borda);vertical-align:top}
-th{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+th{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 td.n,th.n{text-align:right;font-family:"Sora",sans-serif;font-weight:800;white-space:nowrap}
 tr:last-child td{border-bottom:0}
 .loja{color:var(--azul);font-weight:700;white-space:nowrap}
 html[data-theme="dark"] .loja{color:#7dd3fc}
-.vazio{color:var(--muted);padding:18px;background:var(--card);border:1px solid var(--borda);border-radius:16px}
+.vazio{color:var(--muted);padding:20px;background:var(--card);border:1px dashed var(--borda);border-radius:18px;line-height:1.6}
+.aviso{background:var(--card);border:1px solid var(--amarelo);border-radius:18px;padding:16px 18px;line-height:1.6;color:var(--muted)}
+.aviso b{color:var(--texto)}
+details{margin-top:36px}
+summary{cursor:pointer;font-family:"Sora",sans-serif;font-weight:800;font-size:1.1rem;padding:6px 0}
 a{color:var(--azul)}
+.rodape{margin-top:40px;color:var(--muted)}
+@media(max-width:560px){.topo img{width:58px;height:58px}th,td{padding:9px 10px}.barra small{font-size:.6rem}}
 </style>
 </head>
 <body>
 <main>
 <div class="topo">
-<div>
+<img src="assets/logo.webp" alt="Economia A2">
+<div class="tit">
 <h1>Cliques nos links <span>Economia A2</span></h1>
-<p>Quantos cliques cada botão de oferta recebeu, contados pelo Abacus (gratuito, sem cadastro). Mostra os itens que estão nos sites agora; quando uma oferta sai da página, ela sai deste ranking. Os números são públicos e aproximados: qualquer pessoa que conheça o contador pode somar cliques, então trate como termômetro, não como dado oficial. Os totais aparecem primeiro; o ranking completo leva cerca de 30 segundos por causa do limite do serviço gratuito.</p>
+<p class="sub">Banco de dados novo (Supabase): cada clique em “Ver oferta”, jogo ou cupom vira registro com data, produto e loja. Histórico de verdade, sem depender do item ainda estar na vitrine. <span id="atualizado"></span></p>
 </div>
 <button id="temaBtn" type="button">🌙 Escuro</button>
 </div>
 
-<div class="totais">
-<div class="total"><b id="total-ofertas">…</b><span>cliques em Ofertas</span></div>
-<div class="total"><b id="total-games">…</b><span>cliques em Games</span></div>
-<div class="total"><b id="total-cupons">…</b><span>cupons copiados</span></div>
+<div id="aviso"></div>
+
+<div class="cards">
+<div class="card destaque"><b id="total-geral">…</b><span>cliques no total</span></div>
+<div class="card"><b id="total-hoje">…</b><span>hoje</span></div>
+<div class="card"><b id="total-semana">…</b><span>últimos 7 dias</span></div>
+<div class="card"><b id="total-mes">…</b><span>últimos 30 dias</span></div>
 </div>
+
+<h2>Por página</h2>
+<div class="paginas" id="por-pagina"><p class="vazio">Carregando…</p></div>
+
+<h2>Últimos 14 dias</h2>
+<div class="grafico"><div class="barras" id="grafico"><p class="vazio">Carregando…</p></div></div>
 
 <h2>🛒 Ofertas — mais clicados</h2>
 <div id="lista-ofertas"><p class="vazio">Carregando…</p></div>
@@ -62,77 +91,145 @@ a{color:var(--azul)}
 <h2>🎟️ Cupons copiados</h2>
 <div id="lista-cupons"><p class="vazio">Carregando…</p></div>
 
-<p style="margin-top:32px"><a href="ofertas.html">← Ofertas</a> · <a href="index.html">Games</a></p>
+<h2>🏪 Por loja</h2>
+<div id="lista-lojas"><p class="vazio">Carregando…</p></div>
+
+<details id="antigo">
+<summary>Contador antigo (Abacus) — referência da validação em paralelo</summary>
+<p class="sub">O contador antigo continua rodando junto por enquanto, pra conferir se os números batem. Ele só enxerga itens que ainda estão nos sites e o ranking completo leva cerca de 30 segundos pelo limite do serviço gratuito.</p>
+<div class="cards">
+<div class="card"><b id="abacus-ofertas">…</b><span>cliques em Ofertas (Abacus)</span></div>
+<div class="card"><b id="abacus-games">…</b><span>cliques em Games (Abacus)</span></div>
+<div class="card"><b id="abacus-cupons">…</b><span>cupons copiados (Abacus)</span></div>
+</div>
+<div id="abacus-ranking"></div>
+</details>
+
+<p class="rodape"><a href="ofertas.html">← Ofertas</a> · <a href="index.html">Games</a></p>
 </main>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtN=n=>Number(n||0).toLocaleString('pt-BR');
 const temaBtn=document.getElementById('temaBtn');
 function rotuloTema(){temaBtn.textContent=document.documentElement.dataset.theme==='dark'?'☀️ Claro':'🌙 Escuro'}
 temaBtn.addEventListener('click',()=>{const novo=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=novo;try{localStorage.setItem('ea2-tema',novo)}catch(e){}rotuloTema()});
 rotuloTema();
 
-/* Mesma chave usada no contador das paginas ofertas.html e index.html */
+/* Banco novo: chave PUBLICA (publishable) do Supabase, protegida por RLS.
+   Visitante so insere clique e le este resumo agregado. */
+const SB_URL='https://llojpsvuthbxymxfnqae.supabase.co';
+const SB_KEY=''; /* preencher com a chave publishable do projeto economia-a2 */
+
+const NOMES={ofertas:'🛒 Ofertas',games:'🎮 Games',cupom:'🎟️ Cupons'};
+function tabelaTop(itens){
+  if(!itens.length)return '<p class="vazio">Nenhum clique registrado ainda nesta seção. Assim que alguém clicar numa oferta, aparece aqui.</p>';
+  return '<table><thead><tr><th>Loja</th><th>Produto</th><th class="n">Hoje</th><th class="n">7 dias</th><th class="n">Total</th></tr></thead><tbody>'+
+    itens.map(o=>'<tr><td class="loja">'+esc(o.loja||'—')+'</td><td>'+esc(o.produto)+'</td><td class="n">'+fmtN(o.hoje)+'</td><td class="n">'+fmtN(o.semana)+'</td><td class="n">'+fmtN(o.total)+'</td></tr>').join('')+
+    '</tbody></table>';
+}
+function mostrarVazio(msg){
+  document.getElementById('aviso').innerHTML='<p class="aviso"><b>Banco novo em validação.</b> '+esc(msg)+' Enquanto isso, os números do contador antigo estão no fim da página.</p>';
+  ['total-geral','total-hoje','total-semana','total-mes'].forEach(id=>document.getElementById(id).textContent='0');
+  document.getElementById('por-pagina').innerHTML='<p class="vazio">Sem cliques no banco novo ainda.</p>';
+  document.getElementById('grafico').innerHTML='<p class="vazio">Sem cliques nos últimos 14 dias no banco novo.</p>';
+  ['lista-ofertas','lista-games','lista-cupons','lista-lojas'].forEach(id=>{
+    document.getElementById(id).innerHTML='<p class="vazio">Nenhum clique registrado ainda.</p>'});
+}
+async function carregarSupabase(){
+  if(!SB_KEY){mostrarVazio('Falta preencher a chave pública do banco nesta página e nos sites; o registro novo começa assim que ela entrar.');return}
+  try{
+    const r=await fetch(SB_URL+'/rest/v1/rpc/resumo_cliques',{method:'POST',cache:'no-store',
+      headers:{'apikey':SB_KEY,'Authorization':'Bearer '+SB_KEY,'Content-Type':'application/json'},body:'{}'});
+    if(!r.ok)throw new Error('http '+r.status);
+    const d=await r.json();
+    document.getElementById('total-geral').textContent=fmtN(d.total);
+    document.getElementById('total-hoje').textContent=fmtN(d.hoje);
+    document.getElementById('total-semana').textContent=fmtN(d.semana_7d);
+    document.getElementById('total-mes').textContent=fmtN(d.mes_30d);
+    if(d.gerado_em)document.getElementById('atualizado').textContent='Atualizado em '+new Date(d.gerado_em).toLocaleString('pt-BR')+'.';
+    if(!Number(d.total)){mostrarVazio('O banco já está no ar, mas ainda não recebeu o primeiro clique.');return}
+    const porPagina={};(d.por_pagina||[]).forEach(p=>porPagina[p.pagina]=p);
+    document.getElementById('por-pagina').innerHTML=['ofertas','games','cupom'].map(pg=>{
+      const p=porPagina[pg]||{total:0,hoje:0,semana:0,mes:0};
+      return '<div class="pagina"><h3>'+NOMES[pg]+'</h3><div class="nums">'+
+        '<span><b>'+fmtN(p.total)+'</b>total</span><span><b>'+fmtN(p.hoje)+'</b>hoje</span>'+
+        '<span><b>'+fmtN(p.semana)+'</b>7 dias</span><span><b>'+fmtN(p.mes)+'</b>30 dias</span></div></div>'}).join('');
+    const dias=d.por_dia||[],max=Math.max(1,...dias.map(x=>Number(x.total)||0));
+    document.getElementById('grafico').innerHTML=dias.map(x=>{
+      const dt=new Date(x.dia+'T12:00:00');
+      const rot=dt.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
+      const alt=Math.max(3,Math.round((Number(x.total)||0)/max*105));
+      return '<div class="barra" title="'+rot+': '+fmtN(x.total)+' cliques"><em>'+(Number(x.total)?fmtN(x.total):'')+'</em><i style="height:'+alt+'px"></i><small>'+rot+'</small></div>'}).join('');
+    const top=d.top||[];
+    document.getElementById('lista-ofertas').innerHTML=tabelaTop(top.filter(o=>o.pagina==='ofertas'));
+    document.getElementById('lista-games').innerHTML=tabelaTop(top.filter(o=>o.pagina==='games'));
+    document.getElementById('lista-cupons').innerHTML=tabelaTop(top.filter(o=>o.pagina==='cupom'));
+    const lojas=d.por_loja||[];
+    document.getElementById('lista-lojas').innerHTML=lojas.length?
+      '<table><thead><tr><th>Loja</th><th class="n">Hoje</th><th class="n">7 dias</th><th class="n">30 dias</th><th class="n">Total</th></tr></thead><tbody>'+
+      lojas.map(l=>'<tr><td class="loja">'+esc(l.loja)+'</td><td class="n">'+fmtN(l.hoje)+'</td><td class="n">'+fmtN(l.semana)+'</td><td class="n">'+fmtN(l.mes)+'</td><td class="n">'+fmtN(l.total)+'</td></tr>').join('')+'</tbody></table>'
+      :'<p class="vazio">Nenhuma loja com clique ainda.</p>';
+  }catch(e){mostrarVazio('Não consegui ler o banco novo agora ('+e.message+'). Recarregue em instantes.')}
+}
+carregarSupabase();
+
+/* ---- Contador antigo (Abacus): so totais de imediato; ranking ao abrir ---- */
 function slug(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
 function hash(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return h.toString(36)}
-function chave(acao,loja,titulo){
+function chaveAbacus(acao,loja,titulo){
   var l=slug(loja)||'loja', t=slug(titulo)||'produto';
   return (acao+'--'+l+'--'+t).slice(0,54).replace(/-+$/,'')+'--'+hash(acao+'|'+l+'|'+t);
 }
-async function ler(chaveContador,tentativa){
+async function lerAbacus(chaveContador,tentativa){
   tentativa=tentativa||0;
   try{const r=await fetch('https://abacus.jasoncameron.dev/get/economiaa2.com.br/'+encodeURIComponent(chaveContador),{cache:'no-store'});
-      if(r.status===404)return 0; /* contador ainda nao existe = zero cliques */
+      if(r.status===404)return 0;
       if(!r.ok)throw new Error('http '+r.status);
       const d=await r.json();return Number(d.value)||0}
   catch(e){
-    /* Limite do servico (429) ou falha de rede nao e zero: espera e tenta de novo. */
-    if(tentativa<2){await new Promise(r=>setTimeout(r,11000));return ler(chaveContador,tentativa+1)}
+    if(tentativa<2){await new Promise(r=>setTimeout(r,11000));return lerAbacus(chaveContador,tentativa+1)}
     return 0;
   }
 }
-/* Servico gratuito limita 30 leituras a cada 10s por IP: le em lotes de 24. */
-const LOTE=24,ESPERA_LOTE=10500;
-const esperar=ms=>new Promise(r=>setTimeout(r,ms));
-function montarRanking(elId,itens){
-  const top=[...itens].sort((a,b)=>b.cliques-a.cliques).slice(0,20);
-  const el=document.getElementById(elId);
-  if(!top.length){el.innerHTML='<p class="vazio">Nenhum item agora.</p>';return}
-  el.innerHTML='<table><thead><tr><th>Loja</th><th>Produto</th><th class="n">Cliques</th></tr></thead><tbody>'+
-    top.map(o=>'<tr><td class="loja">'+esc(o.loja||'')+'</td><td>'+esc(o.titulo)+'</td><td class="n">'+o.cliques+'</td></tr>').join('')+
-    '</tbody></table>';
-}
 (async()=>{
+  const [o,g,c]=await Promise.all([lerAbacus('total-ofertas'),lerAbacus('total-games'),lerAbacus('total-cupom')]);
+  document.getElementById('abacus-ofertas').textContent=fmtN(o);
+  document.getElementById('abacus-games').textContent=fmtN(g);
+  document.getElementById('abacus-cupons').textContent=fmtN(c);
+})();
+let rankingAntigoCarregado=false;
+document.getElementById('antigo').addEventListener('toggle',async ev=>{
+  if(!ev.target.open||rankingAntigoCarregado)return;
+  rankingAntigoCarregado=true;
+  const caixa=document.getElementById('abacus-ranking');
+  caixa.innerHTML='<p class="vazio">Lendo contadores antigos…</p>';
   const [d,p]=await Promise.all([
     fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({})),
     fetch('produtos.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({produtos:[]}))
   ]);
   const secoes=[
-    {el:'lista-ofertas',acao:'ofertas',itens:d.ofertas_canal||[]},
-    {el:'lista-games',acao:'games',itens:[...(d.gratis_epic||[]),...(d.ofertas||[]),...(p.produtos||[])]},
-    {el:'lista-cupons',acao:'cupom',itens:(d.cupons||[]).map(c=>({loja:c.loja,titulo:c.codigo}))}
+    {titulo:'🛒 Ofertas (Abacus)',acao:'ofertas',itens:d.ofertas_canal||[]},
+    {titulo:'🎮 Games (Abacus)',acao:'games',itens:[...(d.gratis_epic||[]),...(d.ofertas||[]),...(p.produtos||[])]},
+    {titulo:'🎟️ Cupons (Abacus)',acao:'cupom',itens:(d.cupons||[]).map(c=>({loja:c.loja,titulo:c.codigo}))}
   ];
-  /* Totais primeiro: aparecem em poucos segundos, sem esperar o ranking inteiro. */
-  const [tOfertas,tGames,tCupons]=await Promise.all([
-    ler('total-ofertas'),ler('total-games'),ler('total-cupom')]);
-  document.getElementById('total-ofertas').textContent=tOfertas;
-  document.getElementById('total-games').textContent=tGames;
-  document.getElementById('total-cupons').textContent=tCupons;
-  /* Ranking em lotes, mostrando cada secao assim que ela termina de ler. */
   const fila=[];
-  secoes.forEach(sec=>{sec.lidos=0;sec.itens.forEach(o=>fila.push({sec,item:o,chave:chave(sec.acao,o.loja,o.titulo)}))});
+  secoes.forEach(sec=>sec.itens.forEach(o=>fila.push({sec,item:o,chave:chaveAbacus(sec.acao,o.loja,o.titulo)})));
+  const LOTE=24;
   for(let i=0;i<fila.length;i+=LOTE){
     const lote=fila.slice(i,i+LOTE);
-    const valores=await Promise.all(lote.map(f=>ler(f.chave)));
-    lote.forEach((f,j)=>{f.item.cliques=valores[j];f.sec.lidos++});
-    secoes.forEach(sec=>{
-      if(sec.pronta)return;
-      if(sec.lidos>=sec.itens.length){sec.pronta=true;montarRanking(sec.el,sec.itens)}
-      else{const aviso=document.querySelector('#'+sec.el+' .vazio');
-           if(aviso)aviso.textContent='Lendo contadores… '+sec.lidos+' de '+sec.itens.length+' (limite do serviço gratuito)'}
-    });
-    if(i+LOTE<fila.length)await esperar(ESPERA_LOTE);
+    const valores=await Promise.all(lote.map(f=>lerAbacus(f.chave)));
+    lote.forEach((f,j)=>f.item.cliques=valores[j]);
+    caixa.innerHTML='<p class="vazio">Lendo contadores antigos… '+Math.min(i+LOTE,fila.length)+' de '+fila.length+'</p>';
+    if(i+LOTE<fila.length)await new Promise(r=>setTimeout(r,10500));
   }
-})();
+  caixa.innerHTML=secoes.map(sec=>{
+    const top=[...sec.itens].sort((a,b)=>b.cliques-a.cliques).slice(0,20);
+    return '<h2>'+sec.titulo+'</h2>'+(top.length?
+      '<table><thead><tr><th>Loja</th><th>Produto</th><th class="n">Cliques</th></tr></thead><tbody>'+
+      top.map(o=>'<tr><td class="loja">'+esc(o.loja||'')+'</td><td>'+esc(o.titulo)+'</td><td class="n">'+fmtN(o.cliques)+'</td></tr>').join('')+'</tbody></table>'
+      :'<p class="vazio">Nenhum item agora.</p>');
+  }).join('');
+});
 </script>
 </body>
 </html>

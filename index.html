@@ -273,10 +273,11 @@ Promise.all([
 
 </script>
 
-<!-- Contador de cliques Economia A2 (Abacus, gratuito e sem cadastro).
-     Cada clique em botao de oferta/cupom soma 1 no contador do produto
-     (pagina + loja + produto) e 1 no total da pagina. Ranking em cliques.html.
-     GoatCounter daria painel com historico, mas exige conta do Cristiano. -->
+<!-- Contador de cliques Economia A2: Abacus (antigo) + Supabase (novo) em paralelo.
+     Cada clique em botao de oferta/cupom soma 1 no Abacus e grava 1 registro
+     no banco novo (pagina, produto, loja, link, data). Dashboard em cliques.html.
+     A chave do Supabase aqui e a PUBLICA (publishable), protegida por RLS:
+     visitante so insere clique, nao le nem apaga nada. -->
 <script>
 (function(){
  var PAGINA='games';
@@ -290,7 +291,17 @@ Promise.all([
    try{fetch('https://abacus.jasoncameron.dev/hit/economiaa2.com.br/'+encodeURIComponent(chave),
      {mode:'no-cors',keepalive:true,cache:'no-store'}).catch(function(){})}catch(e){}
  }
- function contar(acao,loja,titulo){hit(chave(acao,loja,titulo));hit('total-'+acao)}
+ var SB_URL='https://llojpsvuthbxymxfnqae.supabase.co';
+ var SB_KEY=''; /* preencher com a chave publishable do projeto economia-a2 */
+ function registrarSupabase(acao,loja,titulo,url){
+   if(!SB_KEY)return;
+   try{fetch(SB_URL+'/rest/v1/cliques',{method:'POST',keepalive:true,
+     headers:{'apikey':SB_KEY,'Authorization':'Bearer '+SB_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},
+     body:JSON.stringify({pagina:acao,produto:String(titulo||'').slice(0,300),
+       loja:String(loja||'').slice(0,120),url:url?String(url).slice(0,2000):null,
+       chave:chave(acao,loja,titulo)})}).catch(function(){})}catch(e){}
+ }
+ function contar(acao,loja,titulo,url){hit(chave(acao,loja,titulo));hit('total-'+acao);registrarSupabase(acao,loja,titulo,url)}
  document.addEventListener('click',function(ev){
    if(!ev.target.closest)return;
    var copiar=ev.target.closest('.copiar');
@@ -304,7 +315,7 @@ Promise.all([
    if(!a)return;
    var href=a.getAttribute('href')||'';
    if(!href||href.charAt(0)==='#')return;
-   contar(PAGINA,a.dataset.loja||'loja',a.dataset.titulo||a.textContent.trim());
+   contar(PAGINA,a.dataset.loja||'loja',a.dataset.titulo||a.textContent.trim(),href);
  },true);
 })();
 </script>
