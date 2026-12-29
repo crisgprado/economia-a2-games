@@ -293,7 +293,7 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
      {mode:'no-cors',keepalive:true,cache:'no-store'}).catch(function(){})}catch(e){}
  }
  var SB_URL='https://llojpsvuthbxymxfnqae.supabase.co';
- var SB_KEY=''; /* preencher com a chave publishable do projeto economia-a2 */
+ var SB_KEY='sb_publishable_jwLdWYa8JMcaKWVrmRkV1A_M87qOWzR'; /* chave publishable (publica) do projeto economia-a2 */
  function registrarSupabase(acao,loja,titulo,url){
    if(!SB_KEY)return;
    try{fetch(SB_URL+'/rest/v1/cliques',{method:'POST',keepalive:true,
